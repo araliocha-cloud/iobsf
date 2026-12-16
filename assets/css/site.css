@@ -2297,7 +2297,9 @@ html[data-second="zh"] :is(.w-crumb, .site-nav, .wbt-sub) .bi > .s[lang="zh"] { 
 .wbn-lead .wbn-t .p { font-size: 27px; }
 .wbn-t .s { font-size: 15px; color: #c9b089; }
 .wbn-s { margin-top: 8px; }
-.wbn-s .p, .wbn-s .s { font-size: 14.5px; line-height: 1.65; color: var(--ash); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.wbn-s > .p, .wbn-s > .s { font-size: 14.5px; line-height: 1.65; color: var(--ash); -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+/* clamp only the language on show; the others keep display:none, or they print on top of each other */
+.wbn-s > .p, html[data-second="ko"] .wbn-s > .s[lang="ko"], html[data-second="ja"] .wbn-s > .s[lang="ja"], html[data-second="zh"] .wbn-s > .s[lang="zh"] { display: -webkit-box; }
 .wbn-card:hover .wbn-t .p { color: #e6bd5c; }
 
 .wbn-pager{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:28px 0 4px}
