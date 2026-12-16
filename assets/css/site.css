@@ -2299,3 +2299,9 @@ html[data-second="zh"] :is(.w-crumb, .site-nav, .wbt-sub) .bi > .s[lang="zh"] { 
 .wbn-s { margin-top: 8px; }
 .wbn-s .p, .wbn-s .s { font-size: 14.5px; line-height: 1.65; color: var(--ash); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .wbn-card:hover .wbn-t .p { color: #e6bd5c; }
+
+.wbn-pager{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:28px 0 4px}
+.wbn-pager button{min-width:36px;padding:6px 10px;border:1px solid rgba(127,127,127,.35);border-radius:3px;background:none;color:inherit;font:inherit;font-size:14px;cursor:pointer;opacity:.75}
+.wbn-pager button:hover,.wbn-pager button.on{opacity:1;border-color:currentColor}
+.wbn-pager button.on{font-weight:700}
+.wbn-card[hidden]{display:none!important}

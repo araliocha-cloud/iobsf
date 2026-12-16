@@ -389,9 +389,11 @@
           (x.image ? '<img class="wbn-head" src="' + esc(x.image) + '" alt="' + esc((x.title && x.title.ko) || "") + '" loading="lazy">' : '<div class="section-head">' + h2(x.title) + "</div>") +
           '<div class="wbn-lede">' + gb(x.lede, "p", "wbt-lede") + "</div>" +
           (posts.length ? '<div class="wbn-grid">' + posts.map(function (q, i) {
-            return '<a class="wbn-card' + (i === 0 ? " wbn-lead" : "") + '" href="post.html?b=fire&s=' + encodeURIComponent(x.id) + "&p=" + encodeURIComponent(postSlug(q)) + '">' +
+            return '<a class="wbn-card' + (i === 0 ? " wbn-lead" : "") + '" data-pg="' + (Math.floor(i / 10) + 1) + '"' + (i >= 10 ? ' hidden' : '') + ' href="post.html?b=fire&s=' + encodeURIComponent(x.id) + "&p=" + encodeURIComponent(postSlug(q)) + '">' +
               '<span class="wbn-meta">' + (q.category ? '<b>' + esc(q.category) + "</b>" : "") + esc(q.date || "") + "</span>" +
-              gb(q.title, "span", "wbn-t") + (q.summary ? gb(q.summary, "span", "wbn-s") : "") + "</a>"; }).join("") + "</div>"
+              gb(q.title, "span", "wbn-t") + (q.summary ? gb(q.summary, "span", "wbn-s") : "") + "</a>"; }).join("") + "</div>" +
+              (posts.length > 10 ? '<div class="wbn-pager">' + Array.apply(null, { length: Math.ceil(posts.length / 10) }).map(function (_, k) {
+                return '<button type="button" data-go="' + (k + 1) + '"' + (k === 0 ? ' class="on" aria-current="page"' : "") + ">" + (k + 1) + "</button>"; }).join("") + "</div>" : "")
             : '<p class="wbt-empty">' + gb(n.soon, "span") + "</p>") + "</div></section>"; };
       var byId = {}; n.sections.forEach(function (x) { byId[x.id] = x; });
       var stories = (c.stories || []).slice().sort(function (a, b) { return (b.date || "") > (a.date || "") ? 1 : -1; });
@@ -400,6 +402,14 @@
         '<div class="wbt-links">' + stories.slice(0, 4).map(function (st) { return '<a class="wbt-link" href="chronicle.html#' + esc(st.id) + '">' + gb(st.title, "span") + "</a>"; }).join("") +
         '<a class="wbt-link" href="chronicle.html">' + gb({ en: "All stories", ko: "모든 이야기", ja: "すべての物語", zh: "全部故事" }, "span") + "</a></div></div></section>";
       put("#fire-news", (byId["world-barbecue-news"] ? wbn(byId["world-barbecue-news"]) : "") + (byId["world-barbecue-report"] ? sec(byId["world-barbecue-report"]) : "") + (byId.news ? sec(byId.news) : "") + (byId.announcements ? sec(byId.announcements) : "") + chron + (byId.press ? sec(byId.press) : ""));
+      var wsec = document.getElementById("world-barbecue-news");
+      if (wsec) wsec.addEventListener("click", function (e) {
+        var b = e.target.closest && e.target.closest("[data-go]"); if (!b) return;
+        var g = b.getAttribute("data-go");
+        wsec.querySelectorAll(".wbn-card").forEach(function (a) { a.hidden = a.getAttribute("data-pg") !== g; });
+        wsec.querySelectorAll("[data-go]").forEach(function (x) { var on = x === b; x.classList.toggle("on", on); if (on) x.setAttribute("aria-current", "page"); else x.removeAttribute("aria-current"); });
+        var grid = wsec.querySelector(".wbn-grid"); if (grid) grid.scrollIntoView({ block: "start" });
+      });
       if (location.hash) { var t = document.getElementById(location.hash.slice(1)); if (t) setTimeout(function () { t.scrollIntoView(); }, 60); }
     });
   }
