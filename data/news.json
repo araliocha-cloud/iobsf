@@ -152,6 +152,32 @@
       },
       "posts": [
         {
+          "id": "wbn-riles",
+          "date": "2026-12-17",
+          "image": "",
+          "link": "",
+          "source": "IOBSF",
+          "category": "BBQ 월드컵",
+          "title": {
+            "ko": "멤피스 인 메이 42년 만의 2연패, 히스 라일스가 BBQ 월드컵에 간다",
+            "en": "Heath Riles, Memphis in May's first back-to-back champion in 42 years, heads to the BBQ World Cup"
+          },
+          "summary": {
+            "ko": "2025년과 2026년 멤피스 인 메이 그랜드 챔피언 히스 라일스가 BBQ 월드컵 본선에 올랐다. 립 부문 네 차례 우승, 자기 이름의 럽과 소스는 미국 2만 5천여 매장에 깔려 있다.",
+            "en": "Heath Riles, Memphis in May Grand Champion in 2025 and 2026, is in the BBQ World Cup field. He has won ribs there four times, and his rubs and sauces sit in about 25,000 stores."
+          },
+          "body": {
+            "ko": "멤피스의 불이 라스베이거스로 간다. 미시시피주 애슐랜드(Ashland)의 핏마스터 히스 라일스(Heath Riles)가 2027 BBQ 월드컵(BBQ World Cup) 본선에 이름을 올렸다. 주관사 BBQ 유나이티드(BBQ United)의 본선 진출자 명단에서 그는 15번째 자리에 있다. 출전권은 2026년 멤피스 인 메이(Memphis in May) 그랜드 챔피언 우승과 함께 왔다.\n\n라일스는 2025년과 2026년 멤피스 인 메이에서 연달아 그랜드 챔피언에 올랐다. 이 대회에서 2연패가 나온 것은 42년 만이다. 립(ribs) 부문은 2022년, 2024년, 2025년, 2026년 네 차례 우승했다. 멤피스 바비큐 네트워크(Memphis Barbecue Network) 올해의 팀에 여러 번 뽑혔고, 한 시즌 13개 대회에서 그랜드 챔피언 12회를 거둔 적도 있다. 조지아주 비엔나(Vienna)의 빅 피그 지그(Big Pig Jig)에서는 조지아 밖에서 온 요리사로는 두 번째 우승자가 되었다.\n\n그의 팀은 예전 이름 빅토리 레인 BBQ(Victory Lane BBQ)를 거쳐 지금은 히스 라일스 BBQ(Heath Riles BBQ)로 나선다. 같은 이름의 럽과 소스, 시즈닝은 미국 약 2만 5천 개 매장에 깔려 있고 직원은 15, 16명이다. 대회장의 이름값이 진열대의 상품으로 이어지는 길을 그는 이미 걸어 보았다.\n\n라일스는 경쟁자에게 비법을 감추지 않는 사람으로 알려져 있다. 그는 가진 것을 숨겼다가 지느니 내어 주고 지는 편을 택하겠다고 말했다. 불 앞의 승부와 불 곁의 나눔이 한 사람 안에 함께 있다. 2027년 4월 8일부터 11일까지 라스베이거스에서 그는 100만 달러를 놓고 불을 지핀다.\n\n출처 : [BBQ United, Heath Riles: Memphis in May Grand Champion and BBQ World Cup Qualifier](https://bbqunited.com/fire/heath-riles-heath-riles-bbq-road-to-a-million)",
+            "en": "Memphis fire is headed to Las Vegas. Heath Riles, the pitmaster from Ashland, Mississippi, is in the 2027 BBQ World Cup field, listed at No. 15 on organizer BBQ United's tracker of qualified pitmasters. His seat came with his 2026 Grand Champion title at Memphis in May.\n\nRiles won Memphis in May Grand Champion in 2025 and again in 2026, the contest's first back-to-back title in 42 years. He has won ribs there in 2022, 2024, 2025 and 2026. He has been named Memphis Barbecue Network Team of the Year more than once and once took 12 Grand Champion titles in 13 MBN contests in a single season. At the Big Pig Jig in Vienna, Georgia, he became only the second cook from outside Georgia to win.\n\nHis team, once Victory Lane BBQ, now competes as Heath Riles BBQ. His rubs, sauces and seasonings sit in about 25,000 retail locations, and the company has 15 or 16 employees.\n\nRiles is known for not hiding his methods from rivals. He would rather share what he has and lose, he says, than claim he has nothing and lose anyway. From April 8 to 11, 2027, he cooks in Las Vegas for $1 million.\n\nSource: [BBQ United, Heath Riles: Memphis in May Grand Champion and BBQ World Cup Qualifier](https://bbqunited.com/fire/heath-riles-heath-riles-bbq-road-to-a-million)"
+          },
+          "sources": [
+            {
+              "name": "BBQ United, Heath Riles: Memphis in May Grand Champion and BBQ World Cup Qualifier",
+              "url": "https://bbqunited.com/fire/heath-riles-heath-riles-bbq-road-to-a-million"
+            }
+          ]
+        },
+        {
           "id": "wbn-faq",
           "date": "2026-12-17",
           "image": "",
