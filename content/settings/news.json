@@ -22,6 +22,20 @@
       }
     },
     {
+      "id": "world-barbecue-news",
+      "title": {
+        "en": "World Barbecue News",
+        "ko": "세계 바비큐 뉴스",
+        "ja": "世界バーベキューニュース",
+        "zh": "世界烧烤新闻"
+      },
+      "image": "assets/img/wbn-header.jpg",
+      "lede": {
+        "ko": "불은 국경을 가리지 않는다. 처음부터 그렇게 시작되었기 때문이다. 아프리카 사바나에서 아시아 들판을 지나 미국 동부 캐롤라이나까지 생존은 번져 나갔다. 이제 스포츠바비큐의 시대로 프로바비큐어라는 새로운 직업으로 돌아온다. 세계 바비큐 뉴스는 그 연기의 흐름을 기억하고 기록하며 대회를 통해 문화와 산업, 연구의 소식을 전한다.",
+        "en": "Fire knows no borders, for that is how it began. From the African savanna across the fields of Asia to the Carolinas of the American East, survival spread. Now it returns in the age of Sports Barbecue, as a new profession called the Pro Barbecuer. World Barbecue News remembers and records the flow of that smoke, and through competition brings news of culture, industry and research."
+      }
+    },
+    {
       "id": "news",
       "title": {
         "en": "News",

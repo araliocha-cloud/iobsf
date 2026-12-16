@@ -382,13 +382,24 @@
         return '<section class="section wbt-sec" id="' + esc(x.id) + '"><div class="wrap"><div class="section-head">' + h2(x.title) + "</div>" + gb(x.lede, "p", "wbt-lede") +
           (posts.length ? boardList("fire", x.id, posts)
             : '<p class="wbt-empty">' + gb(n.soon, "span") + "</p>") + "</div></section>"; };
+      /* World Barbecue News: the fixed header, then headlines with a short lead; each opens on its own page */
+      var wbn = function (x) {
+        var posts = (x.posts || []).filter(function (q) { return q && q.title; });
+        return '<section class="section wbt-sec wbn-sec" id="' + esc(x.id) + '"><div class="wrap">' +
+          (x.image ? '<img class="wbn-head" src="' + esc(x.image) + '" alt="' + esc((x.title && x.title.ko) || "") + '" loading="lazy">' : '<div class="section-head">' + h2(x.title) + "</div>") +
+          '<div class="wbn-lede">' + gb(x.lede, "p", "wbt-lede") + "</div>" +
+          (posts.length ? '<div class="wbn-grid">' + posts.map(function (q, i) {
+            return '<a class="wbn-card' + (i === 0 ? " wbn-lead" : "") + '" href="post.html?b=fire&s=' + encodeURIComponent(x.id) + "&p=" + encodeURIComponent(postSlug(q)) + '">' +
+              '<span class="wbn-meta">' + (q.category ? '<b>' + esc(q.category) + "</b>" : "") + esc(q.date || "") + "</span>" +
+              gb(q.title, "span", "wbn-t") + (q.summary ? gb(q.summary, "span", "wbn-s") : "") + "</a>"; }).join("") + "</div>"
+            : '<p class="wbt-empty">' + gb(n.soon, "span") + "</p>") + "</div></section>"; };
       var byId = {}; n.sections.forEach(function (x) { byId[x.id] = x; });
       var stories = (c.stories || []).slice().sort(function (a, b) { return (b.date || "") > (a.date || "") ? 1 : -1; });
       var chron = '<section class="section wbt-sec" id="chronicle"><div class="wrap"><div class="section-head">' + h2({ en: "Chronicle", ko: "기록", ja: "記録", zh: "纪事" }) + "</div>" +
         gb({ en: "Stories of the Federation's fires, told after the day.", ko: "연맹의 불이 피어난 날의 이야기.", ja: "連盟の火が灯った日の物語。", zh: "联盟之火燃起之日的故事。" }, "p", "wbt-lede") +
         '<div class="wbt-links">' + stories.slice(0, 4).map(function (st) { return '<a class="wbt-link" href="chronicle.html#' + esc(st.id) + '">' + gb(st.title, "span") + "</a>"; }).join("") +
         '<a class="wbt-link" href="chronicle.html">' + gb({ en: "All stories", ko: "모든 이야기", ja: "すべての物語", zh: "全部故事" }, "span") + "</a></div></div></section>";
-      put("#fire-news", (byId["world-barbecue-report"] ? sec(byId["world-barbecue-report"]) : "") + (byId.news ? sec(byId.news) : "") + (byId.announcements ? sec(byId.announcements) : "") + chron + (byId.press ? sec(byId.press) : ""));
+      put("#fire-news", (byId["world-barbecue-news"] ? wbn(byId["world-barbecue-news"]) : "") + (byId["world-barbecue-report"] ? sec(byId["world-barbecue-report"]) : "") + (byId.news ? sec(byId.news) : "") + (byId.announcements ? sec(byId.announcements) : "") + chron + (byId.press ? sec(byId.press) : ""));
       if (location.hash) { var t = document.getElementById(location.hash.slice(1)); if (t) setTimeout(function () { t.scrollIntoView(); }, 60); }
     });
   }
@@ -867,7 +878,7 @@
   /* WBT: World Barbecue Tour, its six branches written from the admin */
   function paras(o) {
     /* a "## " block is a subtitle; a paragraph's closing source credit is set small */
-    var SRC = /\s*((?:원문 보기 :|Source:|原文 ?[:：])\s*\[[\s\S]*)$/;
+    var SRC = /\s*((?:원문 보기 :|출처 :|Source:|原文 ?[:：])\s*\[[\s\S]*)$/;
     var one = function (t, tag) { return String(t || "").split(/\n\s*\n/).filter(function (x) { return x.trim(); }).map(function (x) {
       x = x.trim();
       if (/^##\s+/.test(x)) return '<h3 class="post-sub">' + inline(x.replace(/^##\s+/, "")) + "</h3>";

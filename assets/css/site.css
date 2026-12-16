@@ -2284,3 +2284,18 @@ html[data-second="zh"] :is(.w-crumb, .site-nav, .wbt-sub) .bi > .s[lang="zh"] { 
 .wbt-body .post-src { font-size: .8em; color: var(--ash); white-space: normal; }
 .wbt-body .post-src a { color: var(--copper-light); }
 @media (max-width: 640px) { .wbt-body p { text-align: justify; text-align-last: left; } }
+
+/* World Barbecue News: fixed header and headline cards */
+.wbn-head { display: block; width: 100%; max-width: 1100px; height: auto; margin: 0 auto 26px; border-radius: 6px; }
+.wbn-lede { max-width: 820px; margin: 0 auto; }
+.wbn-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 0 34px; max-width: 1100px; margin: 10px auto 0; }
+.wbn-card { display: block; padding: 22px 4px; border-bottom: 1px solid rgba(201,161,90,.22); text-decoration: none !important; color: inherit; }
+.wbn-card.wbn-lead { grid-column: 1 / -1; padding: 30px 4px; }
+.wbn-meta { display: block; font-size: 13px; letter-spacing: .08em; color: #c9a15a; margin-bottom: 8px; }
+.wbn-meta b { color: #e6bd5c; margin-right: 10px; font-weight: 700; }
+.wbn-t .p { font-size: 20px; line-height: 1.4; color: #f1dcb0; }
+.wbn-lead .wbn-t .p { font-size: 27px; }
+.wbn-t .s { font-size: 15px; color: #c9b089; }
+.wbn-s { margin-top: 8px; }
+.wbn-s .p, .wbn-s .s { font-size: 14.5px; line-height: 1.65; color: var(--ash); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.wbn-card:hover .wbn-t .p { color: #e6bd5c; }

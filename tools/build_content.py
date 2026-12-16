@@ -66,6 +66,23 @@ for old in (D / "kbri").glob("*.json"):
     if old.name not in keep:
         old.unlink(); print("removed", old.name)
 
+# World Barbecue News: the five sites (IOBSF, KBRI, KOOBA, Pyroculinary, TRIBUS) read one feed
+_n = [x for x in out["news.json"]["sections"] if x["id"] == "world-barbecue-news"]
+if _n:
+    _sec = _n[0]
+    feed = {
+        "title": "World Barbecue News",
+        "title_ko": "세계 바비큐 뉴스",
+        "publisher": "IOBSF (International Outdoor Barbecue Sports Federation)",
+        "home": "https://iobsf.org/fire.html#world-barbecue-news",
+        "license": "Free to republish with credit to IOBSF and a link to iobsf.org",
+        "header": {"image": "https://iobsf.org/" + _sec.get("image", "assets/img/wbn-header.jpg"), "lede": _sec.get("lede", {})},
+        "updated": max([q.get("date", "") for q in _sec["posts"]] or [""]),
+        "items": [{k: q.get(k) for k in ("id", "date", "category", "title", "summary", "body", "sources", "image") if q.get(k) is not None} for q in _sec["posts"]],
+    }
+    (root / "feeds").mkdir(exist_ok=True)
+    out["../feeds/world-barbecue-news.json"] = feed
+
 changed = 0
 for name, data in out.items():
     text = json.dumps(data, ensure_ascii=False, indent=2) + "\n"

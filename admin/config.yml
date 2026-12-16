@@ -179,6 +179,8 @@ collections:
     options:
     - label: World Barbecue Report
       value: world-barbecue-report
+    - label: 세계 바비큐 뉴스 (World Barbecue News)
+      value: world-barbecue-news
     - label: 소식
       value: news
     - label: 공지
