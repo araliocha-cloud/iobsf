@@ -11,8 +11,32 @@
       "en": "Fire knows no borders, for that is how it began. From the African savanna across the fields of Asia to the Carolinas of the American East, survival spread. Now it returns in the age of Sports Barbecue, as a new profession called the Pro Barbecuer. World Barbecue News remembers and records the flow of that smoke, and through competition brings news of culture, industry and research."
     }
   },
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
+    {
+      "id": "wbn-marklee",
+      "date": "2026-12-18",
+      "category": "BBQ 월드컵",
+      "title": {
+        "ko": "은퇴한 변호사 부부의 스모커 두 대, 식스 버트 BBQ가 BBQ 월드컵에 오르다",
+        "en": "Two smokers and two retired lawyers: Six Butt BBQ heads to the BBQ World Cup"
+      },
+      "summary": {
+        "ko": "미네소타의 은퇴 변호사 마크 리가 아내와 꾸린 식스 버트 BBQ가 노스다코타 KCBS 대회 리저브 그랜드 챔피언으로 BBQ 월드컵 출전권을 얻었다. 웨버 스모커 두 대로 후원사 없이 뛰는 팀이다.",
+        "en": "Six Butt BBQ, run by retired lawyer Mark Lee and his wife in Minnesota, earned a BBQ World Cup seat as Reserve Grand Champion at a North Dakota KCBS contest. They cook on two Weber smokers with no sponsors."
+      },
+      "body": {
+        "ko": "법정을 떠난 변호사가 불 앞에서 두 번째 경력을 쌓고 있다. 미국 미네소타주 블레인(Blaine)의 마크 리(Mark Lee)가 이끄는 식스 버트 BBQ(Six Butt BBQ)가 2027 BBQ 월드컵(BBQ World Cup) 본선 출전권을 얻었다. 리는 은퇴한 변호사이고, 함께 불을 지키는 아내도 은퇴한 변호사다. 주관사 BBQ 유나이티드(BBQ United)가 전했다.\n\n출전권은 2026년 5월 노스다코타주 사우스 파고(South Fargo)에서 열린 KCBS(Kansas City Barbeque Society) 공인 대회 '실스 홈 앤 하드웨어 ND BBQ 챔피언십(Scheels Home & Hardware ND BBQ Championship)'에서 나왔다. 식스 버트는 리저브 그랜드 챔피언(Reserve Grand Champion)에 올랐다. 그랜드 챔피언 블레인 헌터(Blane Hunter, Porky Butts BBQ)와의 차이는 0.6점이었다. 이 대회에서는 두 팀이 본선 자격을 얻었다.\n\n부부의 장비는 단출하다. 웨버 스모키 마운틴(Weber Smokey Mountain) 두 대로 해마다 7개에서 11개 대회를 뛰고, 후원사는 없다. 리는 텔레비전 프로그램 'BBQ 핏마스터스(BBQ Pitmasters)' 첫 시즌을 보고 경쟁 바비큐에 빠졌다. 2016년 무렵 미네소타 주 박람회장의 뒷마당 대회로 시작해 2017년에는 마스터스 일정을 모두 소화했고, 캔자스시티에서 로드 그레이(Rod Gray)의 강습도 들었다. 립(ribs) 부문 우승이 두 번 있고, 몇 해 전 워딩턴(Worthington)에서는 브리스킷(brisket) 우승을 거뒀다.\n\n팀 이름은 'BBQ 핏 워즈(BBQ Pit Wars)'에 나온 한마디에서 왔다. 돼지 어깨살(pork butt)을 네 덩이가 아니라 여섯 덩이 굽는다는 말이었다. 리는 이름에 아무 뜻이 없다고 웃었다. 100팀이 100만 달러를 놓고 겨루는 라스베이거스 무대에서 두 대의 스모커가 얼마나 멀리 갈지 지켜볼 일이다.\n\n출처 : [BBQ United, Mark Lee: Six Butt BBQ Pitmaster and BBQ World Cup Qualifier](https://bbqunited.com/fire/mark-lee-six-butt-bbq-road-to-a-million)",
+        "en": "A retired lawyer has built a second career at the fire. Six Butt BBQ, led by Mark Lee of Blaine, Minnesota, has earned a place in the 2027 BBQ World Cup, organizer BBQ United reports. Lee and his wife, who cooks with him, are both retired attorneys.\n\nThe seat came in May 2026 at the Scheels Home & Hardware ND BBQ Championship, a KCBS (Kansas City Barbeque Society) contest in South Fargo, North Dakota. Six Butt took Reserve Grand Champion, six-tenths of a point behind Grand Champion Blane Hunter of Porky Butts BBQ. Two teams qualified from that field.\n\nThe couple's rig is modest: two Weber Smokey Mountains, 7 to 11 contests a year, and no sponsors. Lee caught the bug from the first season of BBQ Pitmasters. Around 2016 he started in backyard contests at the Minnesota State Fairgrounds, and by 2017 he was cooking a full masters schedule; he also took a class from Rod Gray in Kansas City. He has won ribs at two contests and, a few years ago, brisket at Worthington.\n\nThe team name comes from a line on BBQ Pit Wars about cooking six pork butts instead of four. It makes no sense, Lee admits, but it is their name. In Las Vegas, 100 teams will cook for $1 million.\n\nSource: [BBQ United, Mark Lee: Six Butt BBQ Pitmaster and BBQ World Cup Qualifier](https://bbqunited.com/fire/mark-lee-six-butt-bbq-road-to-a-million)"
+      },
+      "sources": [
+        {
+          "name": "BBQ United, Mark Lee: Six Butt BBQ Pitmaster and BBQ World Cup Qualifier",
+          "url": "https://bbqunited.com/fire/mark-lee-six-butt-bbq-road-to-a-million"
+        }
+      ],
+      "image": ""
+    },
     {
       "id": "wbn-delgado",
       "date": "2026-12-17",
