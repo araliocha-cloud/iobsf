@@ -292,10 +292,10 @@
         {
           "href": "pathway.html",
           "label": {
-            "en": "Pathway",
-            "ko": "과정",
-            "ja": "課程",
-            "zh": "路径"
+            "en": "Athlete Development",
+            "ko": "선수양성과정",
+            "ja": "選手養成課程",
+            "zh": "选手培养课程"
           },
           "desc": {
             "en": "From amateur courses to Semi-Pro and Pro.",
@@ -307,10 +307,10 @@
         {
           "href": "pathway.html#judges",
           "label": {
-            "en": "Officials Education",
-            "ko": "심판 교육",
-            "ja": "審判教育",
-            "zh": "裁判培训"
+            "en": "Judge Development",
+            "ko": "심판양성과정",
+            "ja": "審判養成課程",
+            "zh": "裁判培养课程"
           },
           "desc": {
             "en": "Training and qualification of judges.",

@@ -2316,3 +2316,31 @@ html[data-second="zh"] :is(.w-crumb, .site-nav, .wbt-sub) .bi > .s[lang="zh"] { 
 .wbn-s { font-size: 14.5px; }
 /* the News page shows its tabs at once; the big page title is left out */
 main.fire-tabbed > .page-head { display: none; }
+
+/* ===== one type scale for the whole site =====
+   page title (h1) > section title (h2) > display line > block title (h3) > lede > body > label.
+   Translations take their size from the box they sit in, so each size is set on the box. */
+:root { --t-display: clamp(21px, 2.2vw, 28px); --t-h3: clamp(19px, 1.6vw, 22px); --t-lede: clamp(17px, 1.3vw, 19px); --t-label: 15px; }
+.statement .text, .placard-text { font-size: var(--t-display) !important; }
+.statement.definition .text, .biz-statement .text { font-size: clamp(19px, 1.9vw, 24px) !important; }
+.track-name { font-size: clamp(22px, 2.2vw, 26px) !important; }
+.track-name .s { font-size: .85em !important; }
+.form7 h3, .nation-block h3, .biz-area-card h3, .event-row .title, .person .who, .timeline .year, h3 { font-size: var(--t-h3); }
+.heritage-item.is-origin .dish-name { font-size: 30px; }
+.event-row .when { font-size: 18px; }
+.wbt-tag { font-size: 18px; }
+.facts dt { font-size: 16px; }
+.placard-label, .statement .label, p.label { font-size: var(--t-label) !important; }
+.page-head .lede, p.lede, .lede.bi, .track > .bi, .hf legend { font-size: var(--t-lede); }
+.gd-num { font-size: 56px; }
+section.rv3 h3, .rv3-box h3 { font-size: var(--t-h3); }
+section.rv3 h3, .rv3-box h3 { font-size: var(--t-h3) !important; }
+@media (max-width: 700px) {
+  h3, .sequence h3, h3.pf-head, .form7 h3, .nation-block h3 { font-size: 19px !important; }
+  .heritage-item.is-origin .dish-name { font-size: 24px; }
+  .gd-num { font-size: 44px; }
+  .nations span { font-size: 18px; }
+}
+/* a heading pair (English h3 + its translation h3) takes the heading size from the pair's box */
+.bi:has(> h3.p) { font-size: var(--t-h3); }
+@media (max-width: 700px) { .bi:has(> h3.p) { font-size: 19px; } }
