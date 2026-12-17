@@ -369,16 +369,16 @@
         {
           "href": "fire.html#news",
           "label": {
-            "en": "News",
-            "ko": "소식",
-            "ja": "ニュース",
-            "zh": "新闻"
+            "en": "Federation News",
+            "ko": "연맹 소식",
+            "ja": "連盟ニュース",
+            "zh": "联盟新闻"
           },
           "desc": {
-            "en": "News of the Federation and the barbecue world.",
-            "ko": "연맹과 바비큐 세계의 소식.",
-            "ja": "連盟とバーベキュー界のニュース。",
-            "zh": "联合会与烧烤界的新闻。"
+            "en": "News of the Federation.",
+            "ko": "연맹의 소식.",
+            "ja": "連盟のニュース。",
+            "zh": "联合会的消息。"
           }
         },
         {

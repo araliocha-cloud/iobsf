@@ -2314,3 +2314,5 @@ html[data-second="zh"] :is(.w-crumb, .site-nav, .wbt-sub) .bi > .s[lang="zh"] { 
 .wbn-lead .wbn-t { font-size: 22px; }
 .wbn-t > .p { font-size: inherit; }
 .wbn-s { font-size: 14.5px; }
+/* the News page shows its tabs at once; the big page title is left out */
+main.fire-tabbed > .page-head { display: none; }

@@ -38,10 +38,10 @@
     {
       "id": "news",
       "title": {
-        "en": "News",
-        "ko": "소식",
-        "ja": "ニュース",
-        "zh": "新闻"
+        "en": "Federation News",
+        "ko": "연맹 소식",
+        "ja": "連盟ニュース",
+        "zh": "联盟新闻"
       },
       "lede": {
         "en": "News of the Tour, the member nations and the Federation's partners.",
