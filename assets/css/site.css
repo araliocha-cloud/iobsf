@@ -2344,3 +2344,9 @@ section.rv3 h3, .rv3-box h3 { font-size: var(--t-h3) !important; }
 /* a heading pair (English h3 + its translation h3) takes the heading size from the pair's box */
 .bi:has(> h3.p) { font-size: var(--t-h3); }
 @media (max-width: 700px) { .bi:has(> h3.p) { font-size: 19px; } }
+
+/* ===== the text fills its column and is set justified (house rule) =====
+   Blocks no longer stop short of the right edge; paragraphs run edge to edge. */
+.prose, .page-head .lede, .sequence, .sequence p, .track-steps, .empty, .heritage-item.is-origin .h-text, .decision,
+.story, .member-intro, #fed-founding, #hitem, .fn, .hub-desc, .pb-note, .fn-await, .pb-officials, main .wrap .bi.gb { max-width: none; }
+main :is(p, dd, .prose, .fn, .h-text) { text-align: justify; word-break: keep-all; }
