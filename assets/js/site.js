@@ -410,8 +410,28 @@
         wsec.querySelectorAll("[data-go]").forEach(function (x) { var on = x === b; x.classList.toggle("on", on); if (on) x.setAttribute("aria-current", "page"); else x.removeAttribute("aria-current"); });
         var grid = wsec.querySelector(".wbn-grid"); if (grid) grid.scrollIntoView({ block: "start" });
       });
+      fireTabs(); window.addEventListener("hashchange", fireTabs);
       if (location.hash) { var t = document.getElementById(location.hash.slice(1)); if (t) setTimeout(function () { t.scrollIntoView(); }, 60); }
     });
+  }
+  /* News page: each submenu item is its own tab; only the chosen part is shown (the first one when none is chosen) */
+  function fireTabs() {
+    var main = document.querySelector("main"), band = document.querySelector(".wbt-sub"); if (!main || !band) return;
+    var tabs = [];
+    band.querySelectorAll("a").forEach(function (a) {
+      var parts = (a.getAttribute("href") || "").split("#"), id = parts[1];
+      if (!id || (parts[0] && parts[0] !== "fire.html")) return;
+      var t = document.getElementById(id); if (t) tabs.push({ a: a, id: id, sec: t.closest("section") || t });
+    });
+    if (!tabs.length) return;
+    var want = decodeURIComponent(location.hash.slice(1)), cur = tabs[0];
+    tabs.forEach(function (x) { if (x.id === want) cur = x; });
+    main.classList.add("fire-tabbed");
+    main.querySelectorAll("section").forEach(function (sc) {
+      if (sc.classList.contains("page-head") || sc.parentElement.closest("section")) return;
+      sc.hidden = !(sc === cur.sec || (/chronicle/.test(cur.id) && sc.id === "chronicle"));
+    });
+    tabs.forEach(function (x) { if (x === cur) x.a.setAttribute("aria-current", "page"); else x.a.removeAttribute("aria-current"); });
   }
 
   pages.fire = function (site) { fireNews(); };
@@ -850,6 +870,7 @@
       var mark = function (id) { links.forEach(function (l) { if (l.id || l.a.getAttribute("href").split("#")[0] === page) l.a.removeAttribute("aria-current"); if (l.id === id) l.a.setAttribute("aria-current", "page"); }); };
       var spy = function () {
         var y = window.innerHeight * 0.35, cur = local[0].id;
+        if (document.querySelector("main.fire-tabbed")) return;
         local.forEach(function (l) { var t = document.getElementById(l.id); if (t && t.getBoundingClientRect().top <= y) cur = l.id; });
         mark(cur);
       };

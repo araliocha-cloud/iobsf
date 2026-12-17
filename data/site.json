@@ -352,6 +352,21 @@
           }
         },
         {
+          "href": "fire.html#world-barbecue-news",
+          "label": {
+            "en": "World Barbecue News",
+            "ko": "세계 바비큐 뉴스",
+            "ja": "世界バーベキューニュース",
+            "zh": "世界烧烤新闻"
+          },
+          "desc": {
+            "en": "The news of the world's barbecue, one story at a time.",
+            "ko": "세계 바비큐의 소식을 한 건씩 전한다.",
+            "ja": "世界のバーベキューのニュースを一件ずつ伝える。",
+            "zh": "逐条传递世界烧烤的消息。"
+          }
+        },
+        {
           "href": "fire.html#news",
           "label": {
             "en": "News",

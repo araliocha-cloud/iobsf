@@ -2293,9 +2293,9 @@ html[data-second="zh"] :is(.w-crumb, .site-nav, .wbt-sub) .bi > .s[lang="zh"] { 
 .wbn-card.wbn-lead { grid-column: 1 / -1; padding: 30px 4px; }
 .wbn-meta { display: block; font-size: 13px; letter-spacing: .08em; color: #c9a15a; margin-bottom: 8px; }
 .wbn-meta b { color: #e6bd5c; margin-right: 10px; font-weight: 700; }
-.wbn-t .p { font-size: 20px; line-height: 1.4; color: #f1dcb0; }
-.wbn-lead .wbn-t .p { font-size: 27px; }
-.wbn-t .s { font-size: 15px; color: #c9b089; }
+.wbn-t .p { font-size: 17px; line-height: 1.4; color: #f1dcb0; }
+.wbn-lead .wbn-t .p { font-size: 20px; }
+.wbn-t .s { font-size: 14px; color: #c9b089; }
 .wbn-s { margin-top: 8px; }
 .wbn-s > .p, .wbn-s > .s { font-size: 14.5px; line-height: 1.65; color: var(--ash); -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 /* clamp only the language on show; the others keep display:none, or they print on top of each other */
@@ -2307,3 +2307,5 @@ html[data-second="zh"] :is(.w-crumb, .site-nav, .wbt-sub) .bi > .s[lang="zh"] { 
 .wbn-pager button:hover,.wbn-pager button.on{opacity:1;border-color:currentColor}
 .wbn-pager button.on{font-weight:700}
 .wbn-card[hidden]{display:none!important}
+
+.fire-tabbed section[hidden] { display: none !important; }
