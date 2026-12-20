@@ -11,8 +11,32 @@
       "en": "Fire knows no borders, for that is how it began. From the African savanna across the fields of Asia to the Carolinas of the American East, survival spread. Now it returns in the age of Sports Barbecue, as a new profession called the Pro Barbecuer. World Barbecue News remembers and records the flow of that smoke, and through competition brings news of culture, industry and research."
     }
   },
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "items": [
+    {
+      "id": "wbn-buzzards",
+      "date": "2026-12-20",
+      "category": "BBQ 월드컵",
+      "title": {
+        "ko": "22년 만의 우승, 웨슬라코 부부 팀 로스 버저즈가 BBQ 월드컵에 간다",
+        "en": "A first win after 22 years: Weslaco couple's Los Buzzards head to the BBQ World Cup"
+      },
+      "summary": {
+        "ko": "텍사스 리오그란데 밸리의 데 레온 부부가 스모킨 온 더 리오 그랜드 챔피언으로 BBQ 월드컵 출전권을 얻었다. 같은 대회 준우승팀 시 케마 BBQ와 함께 라스베이거스로 간다.",
+        "en": "Eloy and Debi De Leon of the Rio Grande Valley earned a BBQ World Cup seat as Grand Champion at Smokin' on the Rio, joining runner-up Si Quema BBQ from the same contest."
+      },
+      "body": {
+        "ko": "텍사스 남쪽 끝 리오그란데 밸리(Rio Grande Valley)의 소도시 웨슬라코(Weslaco)에서 부부 한 쌍이 라스베이거스로 향한다. 엘로이 데 레온(Eloy De Leon)과 데비 데 레온(Debi De Leon) 부부가 꾸린 팀 로스 버저즈(Los Buzzards)다. 2026년 '스모킨 온 더 리오(Smokin' on the Rio)'에서 그랜드 챔피언(Grand Champion)에 오르며 2027 BBQ 월드컵(BBQ World Cup) 출전권을 얻었다. 지역 방송 KRGV가 2026년 6월 이들을 소개했다.\n\n같은 대회에서 리저브 그랜드 챔피언에 올라 본선 자격을 얻은 팀이 스무 살 바비레이 델가도(Bobbyrey Delgado)의 시 케마 BBQ(Si Quema BBQ)다. 리오그란데 밸리의 한 대회가 우승팀과 준우승팀을 나란히 라스베이거스로 보내는 셈이다. 엘로이는 22년을 내리 대회에 나간 끝에 거둔 우승이라고 말했다. 뒷마당 취미로 시작한 불이 오랜 세월을 견뎌 세계 무대에 닿았다.\n\n부부는 조리법을 바꾸지 않겠다고 했다. 남부 텍사스의 맛을 그대로 들고 가겠다는 것이다. 상금보다 리오그란데 밸리를 대표하는 일이 먼저라는 말도 덧붙였다. KRGV는 당시까지 본선 진출팀에 브라질, 오스트레일리아, 크로아티아, 리투아니아, 캐나다 팀이 있고, 텍사스 대회를 거쳐 올라온 텍사스 팀도 여덟이라고 전했다.\n\nBBQ 월드컵은 2027년 4월 8일부터 11일까지 라스베이거스에서 100팀이 상금 100만 달러를 놓고 겨루는 첫 대회다. 22년을 버틴 국경 마을의 스모커가 그 무대에서 어떤 연기를 피워 올릴지 지켜볼 일이다.\n\n출처 : [KRGV, Weslaco couple competing in the BBQ World Cup in Las Vegas](https://www.krgv.com/news/weslaco-couple-competing-in-the-bbq-world-cup-in-las-vegas)",
+        "en": "A couple from Weslaco, a small town in Texas's Rio Grande Valley, is headed to Las Vegas. Eloy and Debi De Leon, who compete as Los Buzzards, won Grand Champion at the 2026 Smokin' on the Rio and earned a place at the 2027 BBQ World Cup. Local station KRGV profiled them in June 2026.\n\nBobbyrey Delgado, the 20-year-old pitmaster of Si Quema BBQ, qualified from the same contest as Reserve Grand Champion, so one Rio Grande Valley event is sending both its winner and its runner-up to Las Vegas. Eloy said the win came after 22 straight years of competing. A fire that started as a backyard hobby has lasted long enough to reach the world stage.\n\nThe couple say they will not change their recipes and will bring their South Texas flavor as it is. Representing the Rio Grande Valley, they added, matters more than the money. KRGV reported that qualifiers at the time included teams from Brazil, Australia, Croatia, Lithuania and Canada, along with eight Texas teams that came through Texas events.\n\nThe BBQ World Cup, the first of its kind, brings 100 teams to Las Vegas from April 8 to 11, 2027, to compete for a $1 million prize. It will be worth watching what kind of smoke this border-town cooker, 22 years in the making, sends up on that stage.\n\nSource: [KRGV, Weslaco couple competing in the BBQ World Cup in Las Vegas](https://www.krgv.com/news/weslaco-couple-competing-in-the-bbq-world-cup-in-las-vegas)"
+      },
+      "sources": [
+        {
+          "name": "KRGV, Weslaco couple competing in the BBQ World Cup in Las Vegas",
+          "url": "https://www.krgv.com/news/weslaco-couple-competing-in-the-bbq-world-cup-in-las-vegas"
+        }
+      ],
+      "image": ""
+    },
     {
       "id": "wbn-parma",
       "date": "2026-12-19",
