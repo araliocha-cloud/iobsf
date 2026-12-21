@@ -2354,3 +2354,5 @@ main :is(p, dd, .prose, .fn, .h-text) { text-align: justify; word-break: keep-al
 .wbn-s > .p, .wbn-s > .s { align-self: start; max-height: calc(1.65em * 3); text-align: justify; word-break: normal !important; overflow-wrap: anywhere; }
 /* descriptions inside lists and cards follow the same justified setting */
 main :is(.facts dd, .timeline li, .crs-row, .biz-area-card, .biz-steps, .partner, .wbt-post, .board-list, .gty, .gp) :is(.p, .s, p):not(h1, h2, h3, h4, .partner-name, .board-t > *) { text-align: justify !important; text-align-last: auto; word-break: keep-all; }
+/* home creed placard stays centred (the justified house rule above must not reach it) */
+main .placard-text, main .placard-text > * { text-align: center; text-align-last: center; }
