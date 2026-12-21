@@ -1,0 +1,31 @@
+{
+  "section": "world-barbecue-news",
+  "id": "wbn-rcoa",
+  "date": "2026-12-22",
+  "image": "",
+  "link": "",
+  "source": "IOBSF",
+  "category": "대회",
+  "title": {
+    "ko": "RCOA 유럽 2026 시즌 마감, 비르거 알라리와 욜리타 틸보르흐가 유럽 챔피언",
+    "en": "RCOA Europe closes 2026: Birger Allary and Jolita Tilborg crowned European champions"
+  },
+  "summary": {
+    "ko": "네덜란드 암스텔베인에서 열린 RCOA 유럽 시즌 파이널로 2026년 순위가 확정됐다. 벨기에의 비르거 알라리가 립, 네덜란드의 욜리타 틸보르흐가 스테이크와 부속 부문 챔피언에 올랐다.",
+    "en": "RCOA Europe's 2026 standings were settled at the Season Finale in Amstelveen. Belgium's Birger Allary won Ribs, and Jolita Tilborg of the Netherlands won Steak and Ancillary."
+  },
+  "body": {
+    "ko": "유럽 바비큐 단체 RCOA 유럽(RCOA Europe)의 2026 시즌이 막을 내렸다. 11월 28일 네덜란드 암스텔베인(Amstelveen)의 카마도BBQ(KamadoBBQ)에서 열린 시즌 파이널은 립, 스테이크, 블랙박스 마스터셰프(Black Box Masterchef) 종목으로 치러졌고, 12월 1일 최종 순위가 발표됐다.\n\n립(Ribs) 부문 유럽 챔피언은 벨기에의 비르거 알라리(Birger Allary)다. 2위는 욜리타 틸보르흐(Jolita Tilborg), 3위는 그릴아틀리에(GrillAtelier)의 렘코 더 벨(Remco De Bel)이 차지했다. 네덜란드의 틸보르흐는 스테이크(Steak)와 부속(Ancillary) 두 부문에서 유럽 챔피언에 올라 두 개의 왕관을 썼다. 부속 부문에서는 알라리와 더 벨이, 스테이크 부문에서는 알라리와 히도 마르틴체크(Gydo Martincsek)가 뒤를 이었다.\n\n상위권은 벨기에와 네덜란드 선수들이 주도했다. 이탈리아의 자코모 가우디오몬테(Giacomo Gaudiomonte)는 스테이크 부문 10위 안에 들었다. 부문별 상위 10위와 국가별 순위는 BBQ+의 RCOA 순위 페이지에서 볼 수 있다.\n\n출처 : [BBQ+, Birger Allary and Jolita Tilborg crowned RCOA European Champions 2026 (2026.12.1)](https://www.bbqplus.be/en/news/birger-allary-and-jolita-tilborg-crowned-rcoa-european-champions-2026/), [BBQ+, RCOA closes its season in Amstelveen](https://www.bbqplus.be/en/news/rcoa-closes-its-season-in-amstelveen/)",
+    "en": "RCOA Europe has closed its 2026 season. The Season Finale, held on November 28 at KamadoBBQ in Amstelveen, the Netherlands, featured Ribs, Steak and Black Box Masterchef, and the final standings were announced on December 1.\n\nBirger Allary of Belgium is European champion in Ribs, ahead of Jolita Tilborg and Remco De Bel of GrillAtelier. Tilborg, from the Netherlands, took two titles as European champion in both Steak and Ancillary. Allary and De Bel followed her in Ancillary, and Allary and Gydo Martincsek in Steak.\n\nBelgian and Dutch competitors dominated the top places, while Giacomo Gaudiomonte of Italy made the Steak top 10. The full top 10 for each category and the national rankings are on the BBQ+ RCOA rankings page.\n\nSource: [BBQ+, Birger Allary and Jolita Tilborg crowned RCOA European Champions 2026 (Dec 1, 2026)](https://www.bbqplus.be/en/news/birger-allary-and-jolita-tilborg-crowned-rcoa-european-champions-2026/), [BBQ+, RCOA closes its season in Amstelveen](https://www.bbqplus.be/en/news/rcoa-closes-its-season-in-amstelveen/)"
+  },
+  "sources": [
+    {
+      "name": "BBQ+",
+      "url": "https://www.bbqplus.be/en/news/birger-allary-and-jolita-tilborg-crowned-rcoa-european-champions-2026/"
+    },
+    {
+      "name": "BBQ+ RCOA finale",
+      "url": "https://www.bbqplus.be/en/news/rcoa-closes-its-season-in-amstelveen/"
+    }
+  ]
+}

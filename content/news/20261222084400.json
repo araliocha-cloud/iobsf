@@ -1,0 +1,35 @@
+{
+  "section": "world-barbecue-news",
+  "id": "wbn-cup-elim",
+  "date": "2026-12-22",
+  "image": "",
+  "link": "",
+  "source": "IOBSF",
+  "category": "BBQ 월드컵",
+  "title": {
+    "ko": "BBQ 월드컵, 100팀에서 50팀, 25팀으로 줄이는 탈락 라운드 도입",
+    "en": "BBQ World Cup adopts elimination rounds: 100 teams cut to 50, then 25"
+  },
+  "summary": {
+    "ko": "2027년 4월 라스베이거스 BBQ 월드컵이 토너먼트식 탈락 라운드로 치러진다. 금요일 100팀이 출발해 50팀, 25팀으로 줄어든 뒤 일요일 결승에서 상금 100만 달러의 주인을 가린다.",
+    "en": "The April 2027 BBQ World Cup in Las Vegas will use elimination rounds: 100 teams start Friday, are cut to 50 and then 25, and a Sunday final decides the $1 million prize."
+  },
+  "body": {
+    "ko": "상금 100만 달러를 내건 BBQ 월드컵 페스티벌 앤 엑스포(BBQ World Cup Festival and Expo)가 2027년 대회를 탈락 라운드(elimination rounds) 방식으로 치른다. 유럽 바비큐 매체 BBQ+가 2026년 12월 4일 주최사 BBQ 유나이티드(BBQ United)의 공식 안내를 바탕으로 전했다.\n\n방식은 토너먼트에 가깝다. 금요일 100팀이 함께 출발하고, 50팀으로 한 번, 25팀으로 다시 한 번 추린 뒤 일요일 결승에서 최종 승자를 가린다. 점수로 마지막 기회를 주는 패자부활 라운드도 검토하고 있지만 아직 확정되지 않았다. 출전권은 공식 예선 대회를 거치거나 그간의 경기 성적에 따른 초청으로 얻는다. 팀은 헤드 쿡 한 명과 등록 팀원 한 명까지 두 사람으로 꾸린다.\n\n종목과 고기, 채점, 심판 방식은 아직 나오지 않았다. BBQ+는 전체 규정이 2026년 12월 중 공개될 예정이라고 전했지만, 12월 22일 현재 BBQ 유나이티드의 FAQ는 12월 11일판 그대로 \"공식 규정은 곧 공개된다\"고만 적고 있다.\n\n대회는 2027년 4월 8일부터 11일까지 라스베이거스 스트립의 더 링크(The LINQ)와 하이 롤러(High Roller) 관람차 뒤편 부지에서 열린다. 입장권은 수수료와 세금을 포함해 40달러부터이고, 10세 이하 어린이는 입장권을 가진 어른과 함께 오면 무료다. 경기 말고도 챔피언 핏마스터들의 마스터클래스 무대와 라이브 음악이 나흘 내내 이어진다. 새 그릴과 장비, 소스, 시즈닝을 선보이는 바비큐 엑스포, 미국 각지의 바비큐 식당이 모이는 레스토랑 빌리지, 각국이 자기 나라 바비큐를 굽는 인터내셔널 빌리지, 키즈존도 들어선다.\n\n출처 : [BBQ+, BBQ World Cup 2027 introduces elimination rounds (2026.12.4)](https://www.bbqplus.be/en/news/bbq-world-cup-2027-introduces-elimination-rounds/), [BBQ United](https://bbqunited.com/), [BBQ United FAQ](https://bbqunited.com/faq)",
+    "en": "The BBQ World Cup Festival and Expo, with its $1 million prize, will run its 2027 contest as a series of elimination rounds. European barbecue outlet BBQ+ reported the format on December 4, 2026, based on official information from organizer BBQ United.\n\nThe format works like a tournament. All 100 teams start on Friday, the field is cut to 50 and then to 25, and a Sunday final decides the winner. A score-based last-chance round is under consideration but not confirmed. Teams earn a place through official qualifying contests or by invitation based on past results. Each team is a head cook plus at most one registered teammate.\n\nCategories, meats, scoring and judging have not been released. BBQ+ said the full rules were due in December 2026, but as of December 22 the BBQ United FAQ, last updated December 11, still says only that official rules will be published soon.\n\nThe event runs April 8 to 11, 2027, on the Las Vegas Strip, behind The LINQ and the High Roller observation wheel. Tickets start at $40 including fees and taxes, and children 10 and under get in free with a ticketed adult. Beyond the competition there is a masterclass stage with champion pitmasters and live music on all four days, plus a BBQ Expo of new grills, gear, sauces and seasonings, a Restaurant Village of barbecue restaurants from across the country, an International Village where countries cook their own national barbecue, and a Kids Zone.\n\nSource: [BBQ+, BBQ World Cup 2027 introduces elimination rounds (Dec 4, 2026)](https://www.bbqplus.be/en/news/bbq-world-cup-2027-introduces-elimination-rounds/), [BBQ United](https://bbqunited.com/), [BBQ United FAQ](https://bbqunited.com/faq)"
+  },
+  "sources": [
+    {
+      "name": "BBQ+",
+      "url": "https://www.bbqplus.be/en/news/bbq-world-cup-2027-introduces-elimination-rounds/"
+    },
+    {
+      "name": "BBQ United",
+      "url": "https://bbqunited.com/"
+    },
+    {
+      "name": "BBQ United FAQ",
+      "url": "https://bbqunited.com/faq"
+    }
+  ]
+}
