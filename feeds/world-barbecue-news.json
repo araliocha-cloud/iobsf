@@ -14,6 +14,38 @@
   "updated": "2026-12-22",
   "items": [
     {
+      "id": "wbn-eu2026",
+      "date": "2026-12-22",
+      "category": "대회",
+      "title": {
+        "ko": "숫자로 본 유럽 KCBS 2026, 13개국 27개 대회. 번치 오브 스와인스 선두",
+        "en": "Europe's 2026 KCBS season in numbers: 27 contests in 13 countries, Bunch of Swines in front"
+      },
+      "summary": {
+        "ko": "올해 유럽에서 13개국 27개 KCBS 대회가 열렸고 이탈리아가 9개로 가장 많았다. 유럽 올해의 팀 레이스는 번치 오브 스와인스가 1,318점으로 잠정 선두다.",
+        "en": "Europe hosted 27 KCBS contests in 13 countries in 2026, nine of them in Italy. Bunch of Swines leads the provisional European Team of the Year race with 1,318 points."
+      },
+      "body": {
+        "ko": "2026년 유럽 KCBS(Kansas City Barbeque Society) 시즌의 윤곽이 숫자로 드러났다. 유럽 바비큐 매체 BBQ+가 12월 21일 정리한 바에 따르면 올해 유럽에서는 13개국에서 27개 KCBS 공인 대회가 열렸다. 날짜별 경기와 한 종목만 겨루는 1-미트(One Meat) 경기를 따로 세면 모두 49경기다. 다른 단체 규정으로 치르는 독일 대회는 이 집계에서 빠졌다.\n\n가장 많은 대회를 연 나라는 9개의 이탈리아다. 참가팀이 가장 많았던 대회도 이탈리아에서 나왔다. 4월 파르마 BBQ 엑스포의 '마스터스 챌린지(Master's Challenge)'가 42팀으로 1위였다. 이탈리아의 '포살타 이즈 온 파이어(Fossalta is on Fire)'와 스웨덴의 '스모크 인 더 노스(Smoke in the North)'가 28팀으로 뒤를 이었고, 이탈리아의 '더 워 오브 바비큐(The War of Barbeque)'가 25팀, 리투아니아의 '트윈 스모크(Twin Smoke)'가 23팀이었다.\n\n유럽 '올해의 팀(Team of the Year)' 경쟁에서는 번치 오브 스와인스(Bunch of Swines)가 1,318점으로 잠정 선두다. 올해 그랜드 챔피언만 다섯 번 차지했다. BBQ 핫 야드(BBQ Hot Yard)가 1,280점으로 2위, 쿡라운지 BBQ(Cooklounge BBQ)가 1,198점으로 3위다. 디 앤트워프 스모커스(The Antwerp Smokers) 1,174점, 스모키 코트(Smoky Cotte) 1,166점이 그다음이다. 유럽 순위는 한 팀의 상위 다섯 경기 성적으로 매긴다.\n\n2027년 유럽 첫 KCBS 대회는 2월 20~21일 이탈리아 뮐발트(Mühlwald)의 W.E.S.T.(Winter Extreme South Tyrol)다. 같은 해 KCBS는 마스터 시리즈와 백야드 시리즈를 '4-미트(4-Meat)'와 '2-미트(2-Meat)'로 바꾼다. 유럽 팀들도 새 이름 아래 두 갈래 레이스를 함께 노릴 수 있게 된다.\n\n출처 : [BBQ+, The 2026 KCBS season in Europe in numbers (2026.12.21)](https://www.bbqplus.be/en/news/season-in-numbers/), [BBQ+, European standings 2026 (2026.12.21)](https://www.bbqplus.be/en/news/european-standings/), [BBQ+, Next contest : W.E.S.T.](https://www.bbqplus.be/en/news/next-contest/)",
+        "en": "The shape of the 2026 European KCBS season is now clear in numbers. According to a December 21 roundup by European barbecue outlet BBQ+, Europe hosted 27 KCBS-sanctioned contests in 13 countries this year. Counting separate days and One Meat competitions individually, that comes to 49 competitions. German contests, which run under other associations' rules, are not included.\n\nItaly hosted the most, with nine, and also had the largest field: the Master's Challenge at BBQ Expo in Parma in April drew 42 teams. Fossalta is on Fire in Italy and Smoke in the North in Sweden followed with 28 teams each, then The War of Barbeque in Italy with 25 and Twin Smoke in Lithuania with 23.\n\nIn the European Team of the Year race, Bunch of Swines leads provisionally with 1,318 points, having won five Grand Championships this year. BBQ Hot Yard is second with 1,280 and Cooklounge BBQ third with 1,198, followed by The Antwerp Smokers with 1,174 and Smoky Cotte with 1,166. European rankings count each team's five best results.\n\nEurope's first KCBS contest of 2027 is W.E.S.T. (Winter Extreme South Tyrol), February 20 to 21 in Mühlwald, Italy. That year KCBS renames its Master and Backyard series as 4-Meat and 2-Meat, and European teams will be able to chase both races under the new names.\n\nSource: [BBQ+, The 2026 KCBS season in Europe in numbers (Dec 21, 2026)](https://www.bbqplus.be/en/news/season-in-numbers/), [BBQ+, European standings 2026 (Dec 21, 2026)](https://www.bbqplus.be/en/news/european-standings/), [BBQ+, Next contest: W.E.S.T.](https://www.bbqplus.be/en/news/next-contest/)"
+      },
+      "sources": [
+        {
+          "name": "BBQ+ season in numbers",
+          "url": "https://www.bbqplus.be/en/news/season-in-numbers/"
+        },
+        {
+          "name": "BBQ+ European standings",
+          "url": "https://www.bbqplus.be/en/news/european-standings/"
+        },
+        {
+          "name": "BBQ+ Next contest",
+          "url": "https://www.bbqplus.be/en/news/next-contest/"
+        }
+      ],
+      "image": ""
+    },
+    {
       "id": "wbn-mim-japan",
       "date": "2026-12-22",
       "category": "대회",
