@@ -26,7 +26,7 @@ GLOSSARY = """Fixed terms of the federation. Always use exactly these renderings
 | 집전자(執典者) | Officiant | 執典者 | 执典者 |
 | 호모날라리언스 | HomoNallarians (adjective and singular: HomoNallarian; one word, no hyphen, capital H and N) | ホモナラリアンス（HomoNallarians） | HomoNallarians |
 | 국제아웃도어바비큐스포츠연맹 | International Outdoor Barbecue Sports Federation (IOBSF) | 国際アウトドアバーベキュースポーツ連盟 | 国际户外烧烤运动联合会 |
-| 한국바비큐연구원 | Korea Barbecue Research & Institute (KBRI) | 韓国バーベキュー研究院 | 韩国烧烤研究院 |
+| 대한바비큐연구원 | Korea Barbecue Research & Institute (KBRI) | 大韓バーベキュー研究院 | 大韩烧烤研究院 |
 | 대한아웃도어바비큐협회 | Korea Outdoor & Barbecue Association (KOOBA) | 大韓アウトドアバーベキュー協会 | 大韩户外烧烤协会 |
 | 세계인류바비큐유산 | Global Human Barbecue Heritage (GHBH) | 世界人類バーベキュー遺産 | 世界人类烧烤遗产 |
 | 이그니스 프리머스 | Ignis Primus | イグニス・プリムス | 伊格尼斯·普里穆斯 |

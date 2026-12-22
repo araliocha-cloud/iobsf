@@ -179,7 +179,7 @@ pages = {
   '<section class="page-head"><div class="wrap" id="writing"></div></section>'),
 
 "archives": ("Archives | IOBSF", "archives",
-  head("Archives", "서고", lede_html='<div class="lede bi"><span class="p">Scholarly materials and essays kept by the Federation: the research of the Korea Barbecue Research &amp; Institute (KBRI) and the books, papers and essays of Shaka Chaa.</span><span class="s" lang="ko">연맹이 기록한 학술 자료와 글. 한국바비큐연구원(KBRI)의 연구와 샤카의 저서, 논문, 논설을 담는다.</span></div>')
+  head("Archives", "서고", lede_html='<div class="lede bi"><span class="p">Scholarly materials and essays kept by the Federation: the research of the Korea Barbecue Research &amp; Institute (KBRI) and the books, papers and essays of Shaka Chaa.</span><span class="s" lang="ko">연맹이 기록한 학술 자료와 글. 대한바비큐연구원(KBRI)의 연구와 샤카의 저서, 논문, 논설을 담는다.</span></div>')
   + '<section class="section"><div class="wrap"><div id="heritage-archives"></div></div></section>'),
 
 "404": ("Not found | IOBSF", "notfound",

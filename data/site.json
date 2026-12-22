@@ -676,7 +676,7 @@
       "name": "KBRI",
       "desc": {
         "en": "Korea Barbecue Research & Institute. The world's first Sports Barbecue portal, researching fire, food and the survival and evolution of humankind.",
-        "ko": "한국바비큐연구원. 불과 음식, 인간의 생존과 진화를 연구하는 세계 최초의 스포츠바비큐 포털.",
+        "ko": "대한바비큐연구원. 불과 음식, 인간의 생존과 진화를 연구하는 세계 최초의 스포츠바비큐 포털.",
         "ja": "",
         "zh": ""
       }
@@ -715,9 +715,9 @@
       "name": "KBRI",
       "full": {
         "en": "Korea Barbecue Research & Institute",
-        "ko": "한국바비큐연구원",
-        "ja": "韓国バーベキュー研究院",
-        "zh": "韩国烧烤研究院"
+        "ko": "대한바비큐연구원",
+        "ja": "大韓バーベキュー研究院",
+        "zh": "大韩烧烤研究院"
       },
       "role": {
         "en": "Research and thought: barbecue humanities, civilization history, distribution economics",

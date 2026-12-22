@@ -330,7 +330,7 @@
   /* KBRI, the IOBSF Academic Body: a board written from the admin. The list shows titles only;
      a post opens on its own page, in the chosen language. A designed report keeps its own design. */
   var KBRI_TAG = { en: "IOBSF Academic Body", ko: "연맹 학술연구기관", ja: "連盟学術研究機関", zh: "联合会学术研究机构" };
-  var KBRI_FULL = { en: "Korea Barbecue Research & Institute", ko: "한국바비큐연구원", ja: "韓国バーベキュー研究院", zh: "韩国烧烤研究院" };
+  var KBRI_FULL = { en: "Korea Barbecue Research & Institute", ko: "대한바비큐연구원", ja: "大韓バーベキュー研究院", zh: "大韩烧烤研究院" };
   function kbriTitle(t) { return { en: (t && (t.en || t.ko)) || "", ko: (t && t.ko) || "", ja: (t && (t.ja || t.ko)) || "", zh: (t && (t.zh || t.ko)) || "" }; }
   function kbriList() {
     if (!$("#fed-kbri")) return;

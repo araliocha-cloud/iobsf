@@ -286,9 +286,9 @@
   "sign": [
    {
     "en": "**Enacted and declared by**: International Outdoor Barbecue Sports Federation (IOBSF) & Korea Barbecue Research & Institute (KBRI)",
-    "ko": "**제정 및 선언**: 국제아웃도어바비큐스포츠연맹(IOBSF) & 한국바비큐연구원(KBRI)",
-    "ja": "**制定および宣言**：国際アウトドアバーベキュースポーツ連盟（IOBSF）＆韓国バーベキュー研究院（KBRI）",
-    "zh": "**制定与宣告**：国际户外烧烤运动联盟（IOBSF）＆韩国烧烤研究院（KBRI）"
+    "ko": "**제정 및 선언**: 국제아웃도어바비큐스포츠연맹(IOBSF) & 대한바비큐연구원(KBRI)",
+    "ja": "**制定および宣言**：国際アウトドアバーベキュースポーツ連盟（IOBSF）＆大韓バーベキュー研究院（KBRI）",
+    "zh": "**制定与宣告**：国际户外烧烤运动联盟（IOBSF）＆大韩烧烤研究院（KBRI）"
    },
    {
     "en": "**Framework established by**: Shaka & the Human Barbecue Civilization research team",
@@ -315,9 +315,9 @@
   "meta": [
    {
     "en": "**Enacted by**: International Outdoor Barbecue Sports Federation (IOBSF) & Korea Barbecue Research & Institute (KBRI)",
-    "ko": "**제정**: 국제아웃도어바비큐스포츠연맹(IOBSF) & 한국바비큐연구원(KBRI)",
-    "ja": "**制定**：国際アウトドアバーベキュースポーツ連盟（IOBSF）＆韓国バーベキュー研究院（KBRI）",
-    "zh": "**制定**：国际户外烧烤运动联盟（IOBSF）＆韩国烧烤研究院（KBRI）"
+    "ko": "**제정**: 국제아웃도어바비큐스포츠연맹(IOBSF) & 대한바비큐연구원(KBRI)",
+    "ja": "**制定**：国際アウトドアバーベキュースポーツ連盟（IOBSF）＆大韓バーベキュー研究院（KBRI）",
+    "zh": "**制定**：国际户外烧烤运动联盟（IOBSF）＆大韩烧烤研究院（KBRI）"
    },
    {
     "en": "**Framework established by**: Shaka & the Human Barbecue Civilization research team",
@@ -13337,9 +13337,9 @@
   },
   "subtitle": {
    "en": "IOBSF and KBRI: Humanist View of History and Comprehensive Review Guidelines",
-   "ko": "국제아웃도어바비큐스포츠연맹(IOBSF) · 한국바비큐연구원(KBRI) 인본주의 사관 및 종합 심사 가이드라인",
-   "ja": "国際アウトドアバーベキュースポーツ連盟（IOBSF）、韓国バーベキュー研究院（KBRI）人本主義史観および総合審査ガイドライン",
-   "zh": "国际户外烧烤运动联盟（IOBSF）、韩国烧烤研究院（KBRI）人本主义史观与综合审查指南"
+   "ko": "국제아웃도어바비큐스포츠연맹(IOBSF) · 대한바비큐연구원(KBRI) 인본주의 사관 및 종합 심사 가이드라인",
+   "ja": "国際アウトドアバーベキュースポーツ連盟（IOBSF）、大韓バーベキュー研究院（KBRI）人本主義史観および総合審査ガイドライン",
+   "zh": "国际户外烧烤运动联盟（IOBSF）、大韩烧烤研究院（KBRI）人本主义史观与综合审查指南"
   },
   "s1_title": {
    "en": "Preface and the Humanist Philosophy of History",
@@ -14254,9 +14254,9 @@
  },
  "archive_sub": {
   "en": "IOBSF and KBRI | Fact-checked and verified",
-  "ko": "국제아웃도어바비큐스포츠연맹(IOBSF) · 한국바비큐연구원(KBRI) | 팩트체크 검증 완료",
-  "ja": "国際アウトドアバーベキュースポーツ連盟（IOBSF）、韓国バーベキュー研究院（KBRI）｜ファクトチェック検証済み",
-  "zh": "国际户外烧烤运动联盟（IOBSF）、韩国烧烤研究院（KBRI）｜事实核查已完成"
+  "ko": "국제아웃도어바비큐스포츠연맹(IOBSF) · 대한바비큐연구원(KBRI) | 팩트체크 검증 완료",
+  "ja": "国際アウトドアバーベキュースポーツ連盟（IOBSF）、大韓バーベキュー研究院（KBRI）｜ファクトチェック検証済み",
+  "zh": "国际户外烧烤运动联盟（IOBSF）、大韩烧烤研究院（KBRI）｜事实核查已完成"
  },
  "_note": "세계인류바비큐유산(GHBH): 헌장(charter), 등재기준(criteria), 종합 표준안(standard), 연맹기록유산 아카이브(archive). 원문은 샤카가 확정한 문서 그대로다."
 }
