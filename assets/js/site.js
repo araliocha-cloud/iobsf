@@ -100,7 +100,7 @@
     return esc(t)
       .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
       .replace(/(^|[^*])\*([^*\n]+)\*/g, "$1<em>$2</em>")
-      .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2">$1</a>')
+      .replace(/\[([^\]]+)\]\(((?:[^()\s]|\([^()\s]*\))+)\)/g, '<a href="$2">$1</a>')
       .replace(/(\\|  )\n/g, "\n").replace(/\n/g, "<br>");
   }
   function md(text) {
@@ -621,7 +621,7 @@
           '<ol class="sequence compact track-steps">' + t.steps.map(function (s) { n++;
             var row = function (lab, v) { return v ? '<div class="crs-row"><span class="crs-k">' + bi(lab, "span", "", true) + "</span>" + gb(v, "span", "crs-v") + "</div>" : ""; };
             return '<li value="' + n + '" id="course-' + esc(s.key || n) + '"><h3>' + esc(s.name.en) + (s.title ? ' <span class="crs-title">' + esc(s.title) + "</span>" : "") + "</h3>" + bi({ ko: s.name.ko, ja: s.name.ja, zh: s.name.zh }, "div") + (s.note ? bi(s.note, "p") : "") +
-              '<div class="crs">' + row({ en: "Duration", ko: "교육 시간", ja: "教育時間", zh: "培训时长" }, s.hours) + row({ en: "Aim", ko: "교육 목적", ja: "教育目的", zh: "培训目的" }, s.aim) + row({ en: "Content", ko: "교육 내용", ja: "教育内容", zh: "培训内容" }, s.content) + "</div></li>";
+              '<div class="crs">' + row(/^(semi|pro)/i.test(s.key || s.name.en) ? { en: "Qualifying rounds", ko: "평가 경기", ja: "評価試合", zh: "考核赛" } : { en: "Duration", ko: "교육 시간", ja: "教育時間", zh: "培训时长" }, s.hours) + row({ en: "Aim", ko: "교육 목적", ja: "教育目的", zh: "培训目的" }, s.aim) + row({ en: "Content", ko: "교육 내용", ja: "教育内容", zh: "培训内容" }, s.content) + "</div></li>";
           }).join("") + "</ol></div>";
       }).join(""));
       if (p.basis) put("#pathway-intro", bi(p.intro, "div", "lede") + '<p class="crs-basis">' + gb(p.basis, "span") + "</p>");
@@ -932,10 +932,10 @@
           '<span class="wbt-doc-t"><span class="wbt-doc-k">KBRI REPORT</span>' +
           bi({ en: "Market Outlook 2030–2035", ko: "시장 전망 2030–2035", ja: "市場展望 2030–2035", zh: "市场展望 2030–2035" }, "span", "wbt-doc-l", true) + "</span></a>");
       put("#wbt-sub", w.sections.map(function (x) { return '<a href="#' + esc(x.id) + '">' + gb(x.title, "span") + "</a>"; }).join(""));
-      put("#wbt-grid", w.sections.map(function (x, i) {
+      put("#wbt-grid", w.sections.map(function (x) {
         var n = (x.posts || []).length;
-        return '<a class="wbt-card rv3-box" href="#' + esc(x.id) + '"><span class="rv3-n">' + (i + 1) + "</span>" + gb(x.title, "h3", "wbt-card-t") + gb(x.lede, "p", "wbt-card-d") +
-          '<span class="wbt-soon">' + (n ? n + (n === 1 ? " entry" : " entries") : gb(w.soon, "span")) + "</span></a>"; }).join(""));
+        return '<a class="wbt-card" href="#' + esc(x.id) + '">' + gb(x.title, "h3", "wbt-card-t") + gb(x.lede, "p", "wbt-card-d") +
+          (n ? '<span class="wbt-soon">' + n + (n === 1 ? " entry" : " entries") + "</span>" : "") + "</a>"; }).join(""));
       put("#wbt-sections", w.sections.map(function (x) {
         var posts = (x.posts || []).filter(function (q) { return q && q.title; });
         var links = (x.links || []).map(function (l) { return '<a class="wbt-link' + (l.href === "host.html" ? " host-apply" : "") + '" href="' + esc(l.href) + '">' + gb(l.label, "span") + "</a>"; }).join("");

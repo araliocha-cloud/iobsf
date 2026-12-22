@@ -2356,3 +2356,18 @@ main :is(p, dd, .prose, .fn, .h-text) { text-align: justify; word-break: keep-al
 main :is(.facts dd, .timeline li, .crs-row, .biz-area-card, .biz-steps, .partner, .wbt-post, .board-list, .gty, .gp) :is(.p, .s, p):not(h1, h2, h3, h4, .partner-name, .board-t > *) { text-align: justify !important; text-align-last: auto; word-break: keep-all; }
 /* home creed placard stays centred (the justified house rule above must not reach it) */
 main .placard-text, main .placard-text > *, main .hero > p, main .hero > p > * { text-align: center !important; text-align-last: center !important; }
+
+/* 2026-12-22: the WBT index reads as a plain ruled list; no frames, no numbered medals */
+.wbt-grid { gap: 0 48px; padding: 0; }
+.wbt-card { padding: 24px 0 40px; border-top: 1px solid #7a5f3c; }
+.wbt-card:hover { border-color: #e6bd5c; }
+.wbt-card-t { align-items: flex-start; margin: 0 0 12px; }
+.wbt-card .wbt-soon { text-align: left; }
+/* the tagline under the WBT mark stays centred (the justified house rule above must not reach it) */
+main .wbt-hero :is(.wbt-tag, .wbt-full, .wbt-tag-2, .wbt-tag-2 > *) { text-align: center !important; text-align-last: center !important; }
+/* no label smaller than 12px on screen */
+@media screen { .assembly-gallery figcaption .s, .story-gallery figcaption .s, .ap-page-l .p, .ap-dl-x, .oj-tile-nat, .oj-tile-no, .wbt-doc-k, .wbt-soon, .wbt-soon .s, .crs-title { font-size: 12px !important; } }
+/* with the frames gone, the six titles carry the weight; the text under them stays regular */
+main .wbt-card .wbt-card-t :is(.p, .s) { font-size: 24px !important; font-weight: 700 !important; line-height: 1.4; color: #f1d39a !important; }
+main .wbt-card .wbt-card-d :is(.p, .s) { font-weight: 400; }
+@media (max-width: 640px) { main .wbt-hero .wbt-tag { white-space: normal; } }
