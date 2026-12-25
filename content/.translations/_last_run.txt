@@ -1,56 +1,7 @@
-2026-12-25 12:10 UTC
-translated 20261223075200.json ja
-translated 20261221120000.json ja
-translated 20261221120000.json zh
-translated 20261219120000.json ja
-translated 20261219120000.json zh
-connection gemini-flash-latest TimeoutError The read operation timed out
-limit gemini-flash-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later retry in None
-connection gemini-flash-latest TimeoutError The read operation timed out
-check by hand: 20261219070000.json ja Hangul 리스킷,스,리스킷,스,리스킷,리스킷 ; tried again on the next run
-connection gemini-flash-latest TimeoutError The read operation timed out
-limit gemini-flash-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later retry in None
-limit gemini-flash-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later retry in None
-translated 20261218190000.json ja
-check by hand: 20261218110000.json ja Hangul 킷,킷 ; tried again on the next run
-translated 20261218110000.json zh
-limit gemini-flash-lite-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later retry in None
-translated 20261218070000.json ja
-translated 20261218070000.json zh
-limit gemini-flash-lite-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later retry in None
-translated 20261217190000.json ja
-translated 20261217190000.json zh
-translated 20261217070000.json ja
-translated 20261217070000.json zh
-check by hand: 20261217064500.json ja Hangul 괄 ; tried again on the next run
-translated 20261217064500.json zh
-translated 20261216185100.json ja
-translated 20261216185100.json zh
-translated 20261216185000.json ja
-translated 20261216185000.json zh
-translated 20261216135900.json ja
-translated 20261216135900.json zh
-translated 20261216135800.json ja
-translated 20261216135800.json zh
-translated 20261216135700.json ja
-translated 20261216135700.json zh
-translated 20261216135600.json ja
-translated 20261216135600.json zh
-translated 20261216135500.json ja
-check by hand: 20261216135500.json zh Hangul 리의 ; tried again on the next run
-translated 20261216135400.json ja
-translated 20261216135400.json zh
-translated 20261216135300.json ja
-translated 20261216135300.json zh
-translated 20261216135200.json ja
-translated 20261216135200.json zh
-limit gemini-flash-lite-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later retry in None
-translated 20261216135100.json ja
-translated 20261216135100.json zh
-translated 20261216135000.json ja
-translated 20261216135000.json zh
-translated 20261216134900.json ja
-translated 20261216134900.json zh
-translated 20261216134800.json ja
-translated 20261216134800.json zh
-calls 24
+2026-12-25 12:16 UTC
+translated 20261219070000.json ja
+limit gemini-flash-latest 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier retry in 71061s
+check by hand: 20261218110000.json ja Hangul 랜턴,더,리버 ; tried again on the next run
+error in 20261217064500.json news: Extra data: line 2 column 1 (char 1465) (tried again on the next run)
+translated 20261216135500.json zh
+calls 4
