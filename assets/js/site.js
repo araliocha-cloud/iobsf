@@ -383,10 +383,14 @@
           (posts.length ? boardList("fire", x.id, posts)
             : '<p class="wbt-empty">' + gb(n.soon, "span") + "</p>") + "</div></section>"; };
       /* World Barbecue News: the fixed header, then headlines with a short lead; each opens on its own page */
+      /* the header picture carries the introduction, so each language has its own */
+      var wbnHead = function (x) {
+        var im = x.images || {}, one = function (k, c) { return '<img class="wbn-head ' + c + '" lang="' + k + '" src="' + esc(im[k] || x.image) + '" alt="' + esc((x.title && (x.title[k] || x.title.en)) || "") + '" loading="lazy">'; };
+        return '<div class="bi wbn-heads">' + one("en", "p") + SECONDS.map(function (k) { return one(k, "s"); }).join("") + "</div>"; };
       var wbn = function (x) {
         var posts = (x.posts || []).filter(function (q) { return q && q.title; });
         return '<section class="section wbt-sec wbn-sec" id="' + esc(x.id) + '"><div class="wrap">' +
-          (x.image ? '<img class="wbn-head" src="' + esc(x.image) + '" alt="' + esc((x.title && x.title.ko) || "") + '" loading="lazy">' : '<div class="section-head">' + h2(x.title) + "</div>") +
+          (x.image ? wbnHead(x) : '<div class="section-head">' + h2(x.title) + "</div>") +
           '<div class="wbn-lede">' + gb(x.lede, "p", "wbt-lede") + "</div>" +
           (posts.length ? '<div class="wbn-grid">' + posts.map(function (q, i) {
             return '<a class="wbn-card' + (i === 0 ? " wbn-lead" : "") + '" data-pg="' + (Math.floor(i / 10) + 1) + '"' + (i >= 10 ? ' hidden' : '') + ' href="post.html?b=fire&s=' + encodeURIComponent(x.id) + "&p=" + encodeURIComponent(postSlug(q)) + '">' +

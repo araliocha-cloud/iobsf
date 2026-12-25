@@ -76,7 +76,7 @@ if _n:
         "publisher": "IOBSF (International Outdoor Barbecue Sports Federation)",
         "home": "https://iobsf.org/fire.html#world-barbecue-news",
         "license": "Free to republish with credit to IOBSF and a link to iobsf.org",
-        "header": {"image": "https://iobsf.org/" + _sec.get("image", "assets/img/wbn-header.jpg"), "lede": _sec.get("lede", {})},
+        "header": {"image": "https://iobsf.org/" + _sec.get("image", "assets/img/wbn-header.jpg"), "images": {k: "https://iobsf.org/" + v for k, v in _sec.get("images", {}).items()}, "lede": _sec.get("lede", {})},
         "updated": max([q.get("date", "") for q in _sec["posts"]] or [""]),
         "items": [{k: q.get(k) for k in ("id", "date", "category", "title", "summary", "body", "sources", "image") if q.get(k) is not None} for q in _sec["posts"]],
     }

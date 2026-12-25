@@ -2287,6 +2287,9 @@ html[data-second="zh"] :is(.w-crumb, .site-nav, .wbt-sub) .bi > .s[lang="zh"] { 
 
 /* World Barbecue News: fixed header and headline cards */
 .wbn-head { display: block; width: 100%; max-width: 1100px; height: auto; margin: 0 auto 26px; border-radius: 6px; }
+.wbn-heads { display: block !important; }
+.wbn-heads > .wbn-head { display: none !important; }
+html[data-second="en"] .wbn-heads > [lang="en"], html[data-second="ko"] .wbn-heads > [lang="ko"], html[data-second="ja"] .wbn-heads > [lang="ja"], html[data-second="zh"] .wbn-heads > [lang="zh"] { display: block !important; }
 .wbn-lede { max-width: 820px; margin: 0 auto; }
 .wbn-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 0 34px; max-width: 1100px; margin: 10px auto 0; }
 .wbn-card { display: block; padding: 22px 4px; border-bottom: 1px solid rgba(201,161,90,.22); text-decoration: none !important; color: inherit; }
