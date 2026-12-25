@@ -387,6 +387,10 @@
       var wbnHead = function (x) {
         var im = x.images || {}, one = function (k, c) { return '<img class="wbn-head ' + c + '" lang="' + k + '" src="' + esc(im[k] || x.image) + '" alt="' + esc((x.title && (x.title[k] || x.title.en)) || "") + '" loading="lazy">'; };
         return '<div class="bi wbn-heads">' + one("en", "p") + SECONDS.map(function (k) { return one(k, "s"); }).join("") + "</div>"; };
+      var WBN_CAT = { "BBQ 월드컵": { en: "BBQ World Cup", ja: "BBQワールドカップ", zh: "BBQ世界杯" }, "AOBE": { en: "AOBE", ja: "AOBE", zh: "AOBE" }, "대회": { en: "Competition", ja: "大会", zh: "赛事" },
+        "산업": { en: "Industry", ja: "産業", zh: "产业" }, "연구": { en: "Research", ja: "研究", zh: "研究" }, "한국": { en: "Korea", ja: "韓国", zh: "韩国" } };
+      var wbnCat = function (c) { var m = WBN_CAT[c]; if (!m) return "<b>" + esc(c) + "</b>";
+        return '<b class="bi inline wbn-c"><span class="p" lang="en">' + esc(m.en) + "</span>" + ["ko", "ja", "zh"].map(function (k) { return '<span class="s" lang="' + k + '">' + esc(k === "ko" ? c : m[k]) + "</span>"; }).join("") + "</b>"; };
       var wbn = function (x) {
         var posts = (x.posts || []).filter(function (q) { return q && q.title; });
         return '<section class="section wbt-sec wbn-sec" id="' + esc(x.id) + '"><div class="wrap">' +
@@ -394,7 +398,7 @@
           '<div class="wbn-lede">' + gb(x.lede, "p", "wbt-lede") + "</div>" +
           (posts.length ? '<div class="wbn-grid">' + posts.map(function (q, i) {
             return '<a class="wbn-card' + (i === 0 ? " wbn-lead" : "") + '" data-pg="' + (Math.floor(i / 10) + 1) + '"' + (i >= 10 ? ' hidden' : '') + ' href="post.html?b=fire&s=' + encodeURIComponent(x.id) + "&p=" + encodeURIComponent(postSlug(q)) + '">' +
-              '<span class="wbn-meta">' + (q.category ? '<b>' + esc(q.category) + "</b>" : "") + esc(q.date || "") + "</span>" +
+              '<span class="wbn-meta">' + (q.category ? wbnCat(q.category) : "") + esc(q.date || "") + "</span>" +
               gb(q.title, "span", "wbn-t") + (q.summary ? gb(q.summary, "span", "wbn-s") : "") + "</a>"; }).join("") + "</div>" +
               (posts.length > 10 ? '<div class="wbn-pager">' + Array.apply(null, { length: Math.ceil(posts.length / 10) }).map(function (_, k) {
                 return '<button type="button" data-go="' + (k + 1) + '"' + (k === 0 ? ' class="on" aria-current="page"' : "") + ">" + (k + 1) + "</button>"; }).join("") + "</div>" : "")

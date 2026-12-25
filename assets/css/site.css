@@ -2296,6 +2296,7 @@ html[data-second="en"] .wbn-heads > [lang="en"], html[data-second="ko"] .wbn-hea
 .wbn-card.wbn-lead { grid-column: 1 / -1; padding: 30px 4px; }
 .wbn-meta { display: block; font-size: 13px; letter-spacing: .08em; color: #c9a15a; margin-bottom: 8px; }
 .wbn-meta b { color: #e6bd5c; margin-right: 10px; font-weight: 700; }
+.wbn-meta .wbn-c .s { color: inherit; font-size: inherit; margin: 0; font-family: inherit; }
 .wbn-t .p { font-size: 17px; line-height: 1.4; color: #f1dcb0; }
 .wbn-lead .wbn-t .p { font-size: 20px; }
 .wbn-t .s { font-size: 14px; color: #c9b089; }
