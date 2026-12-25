@@ -1,2 +1,68 @@
-2026-12-25 11:00 UTC
-calls 0
+2026-12-25 11:42 UTC
+connection gemini-flash-latest TimeoutError The read operation timed out
+limit gemini-flash-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later retry in None
+translated 20261225190000.json ja
+translated 20261225190000.json zh
+translated 20261225090000.json ja
+translated 20261225090000.json zh
+translated 20261224074500.json ja
+translated 20261224074500.json zh
+translated 20261224074400.json ja
+translated 20261224074400.json zh
+limit gemini-flash-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later retry in None
+limit gemini-flash-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later retry in None
+limit gemini-flash-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later retry in None
+translated 20261224074300.json ja
+translated 20261224074300.json zh
+translated 20261224074200.json ja
+translated 20261224074200.json zh
+translated 20261224074100.json ja
+translated 20261224074100.json zh
+translated 20261224074000.json ja
+translated 20261224074000.json zh
+translated 20261223190000.json ja
+translated 20261223190000.json zh
+translated 20261223075700.json ja
+translated 20261223075700.json zh
+translated 20261223075600.json ja
+translated 20261223075600.json zh
+translated 20261223075500.json ja
+translated 20261223075500.json zh
+translated 20261223075400.json ja
+translated 20261223075400.json zh
+translated 20261223075300.json ja
+translated 20261223075300.json zh
+check by hand: 20261223075200.json ja translation incomplete or with Hangul; tried again on the next run
+translated 20261223075200.json zh
+translated 20261223075100.json ja
+translated 20261223075100.json zh
+translated 20261223075000.json ja
+translated 20261223075000.json zh
+translated 20261222190000.json ja
+translated 20261222190000.json zh
+translated 20261222084500.json ja
+translated 20261222084500.json zh
+translated 20261222084400.json ja
+translated 20261222084400.json zh
+translated 20261222084300.json ja
+translated 20261222084300.json zh
+translated 20261222084200.json ja
+translated 20261222084200.json zh
+translated 20261222084100.json ja
+translated 20261222084100.json zh
+translated 20261222080000.json ja
+translated 20261222080000.json zh
+check by hand: 20261221120000.json ja translation incomplete or with Hangul; tried again on the next run
+check by hand: 20261221120000.json zh translation incomplete or with Hangul; tried again on the next run
+translated 20261220190000.json ja
+translated 20261220190000.json zh
+check by hand: 20261219120000.json ja translation incomplete or with Hangul; tried again on the next run
+check by hand: 20261219120000.json zh translation incomplete or with Hangul; tried again on the next run
+check by hand: 20261219070000.json ja translation incomplete or with Hangul; tried again on the next run
+translated 20261219070000.json zh
+check by hand: 20261218190000.json ja translation incomplete or with Hangul; tried again on the next run
+translated 20261218190000.json zh
+check by hand: 20261218110000.json ja translation incomplete or with Hangul; tried again on the next run
+check by hand: 20261218110000.json zh translation incomplete or with Hangul; tried again on the next run
+stopped: call cap reached (the rest follows on the next run)
+calls 30
