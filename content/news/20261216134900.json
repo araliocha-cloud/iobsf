@@ -1,35 +1,41 @@
 {
- "section": "world-barbecue-news",
- "id": "wbn-korea",
- "date": "2026-12-16",
- "image": "",
- "link": "",
- "source": "IOBSF",
- "category": "한국",
- "title": {
-  "ko": "서울, 홍성, 군위로 이어진 가을 바비큐 축제",
-  "en": "Autumn barbecue festivals in Seoul, Hongseong and Gunwi"
- },
- "summary": {
-  "ko": "올가을 한국에서는 바비큐를 내건 축제가 잇따라 열렸다. 서울시는 10월 24일과 25일 마포구 난지캠핑장에서 '2026 서울 바비큐 페스티벌'을 열었다.",
-  "en": "This autumn a series of festivals under the barbecue banner were held in Korea. The Seoul Metropolitan Government held the 2026 Seoul Barbecue Festival on October 24 and 25 at Nanji Campground in Mapo-gu."
- },
- "body": {
-  "ko": "올가을 한국에서는 바비큐를 내건 축제가 잇따라 열렸다. 서울시는 10월 24일과 25일 마포구 난지캠핑장에서 '2026 서울 바비큐 페스티벌'을 열었다. 관람객이 테이블을 예약해 숯불이나 가스 화구에서 직접 고기를 굽는 셀프 바비큐 존과, 유명 셰프와 바비큐 음식점 일곱 곳이 참여한 바비큐 빌리지가 중심이었다.\n\n충남 홍성군은 홍주성 일대에서 '2026 홍성글로벌바비큐페스티벌'을 11월 1일까지 이어 갔다. 미국, 태국, 베트남, 캄보디아, 우즈베키스탄 5개국의 바비큐를 맛보는 글로벌 존이 마련됐고, 첫날에는 홍성 특산물을 재료로 한 전국 요리 경연이 열렸다. 경북 군위군은 10월 31일과 11월 1일 삼국유사테마파크에서 '2026 군위 바비큐 축제'를 열어 한우, 한돈과 통돼지 바비큐를 내놓았다.\n\n축제의 숫자는 늘었다. 그러나 정해진 규정과 심판 기준 아래 팀이 기량을 겨루는 경쟁 바비큐는 여전히 드물다. 미국의 대회장이 소수점 아래 점수로 한 해의 명예를 가르는 동안, 한국의 불판은 아직 먹고 즐기는 자리에 머물러 있다. 축제가 쌓은 관객이 언젠가 경기의 관중이 될 수 있을지, 한국 바비큐가 다음에 풀어야 할 숙제다.\n\n출처 : [내 손안에 서울, 2026 서울 바비큐 페스티벌](https://news.seoul.go.kr/culture/archives/534476), [국제뉴스, 2026 홍성글로벌바비큐페스티벌 개막](https://www.gukjenews.com/news/articleView.html?idxno=3736223), [K-Classic News, 2026 군위 바비큐 축제 성료](https://www.kclassicnews.com/news/article.html?no=231932)",
-  "en": "This autumn a series of festivals under the barbecue banner were held in Korea. The Seoul Metropolitan Government held the 2026 Seoul Barbecue Festival on October 24 and 25 at Nanji Campground in Mapo-gu. At its center were a self-barbecue zone, where visitors booked tables and grilled meat themselves over charcoal or gas, and a barbecue village of seven restaurants run by well-known chefs and barbecue houses.\n\nHongseong County in South Chungcheong Province ran the 2026 Hongseong Global Barbecue Festival around Hongjuseong Fortress through November 1. A global zone offered barbecue from five countries: the United States, Thailand, Vietnam, Cambodia and Uzbekistan. On the first day a national cooking contest used Hongseong specialties. Gunwi County in North Gyeongsang Province held the 2026 Gunwi Barbecue Festival on October 31 and November 1 at Samgukyusa Theme Park, serving Korean beef, Korean pork and whole-pig barbecue.\n\nThe number of festivals has grown. Yet competition barbecue, where teams contest their skill under set rules and judging standards, remains rare. While American contests divide a year's honors by points below the decimal, Korea's grills are still places to eat and enjoy. Whether the audiences built by festivals can one day become the spectators of a sport is the next question Korean barbecue must answer.\n\nSource: [내 손안에 서울, 2026 서울 바비큐 페스티벌](https://news.seoul.go.kr/culture/archives/534476), [국제뉴스, 2026 홍성글로벌바비큐페스티벌 개막](https://www.gukjenews.com/news/articleView.html?idxno=3736223), [K-Classic News, 2026 군위 바비큐 축제 성료](https://www.kclassicnews.com/news/article.html?no=231932)"
- },
- "sources": [
-  {
-   "name": "내 손안에 서울, 2026 서울 바비큐 페스티벌",
-   "url": "https://news.seoul.go.kr/culture/archives/534476"
+  "section": "world-barbecue-news",
+  "id": "wbn-korea",
+  "date": "2026-12-16",
+  "image": "",
+  "link": "",
+  "source": "IOBSF",
+  "category": "한국",
+  "title": {
+    "ko": "서울, 홍성, 군위로 이어진 가을 바비큐 축제",
+    "en": "Autumn barbecue festivals in Seoul, Hongseong and Gunwi",
+    "ja": "ソウル、洪城、軍威へ続いた秋のバーベキューフェスティバル",
+    "zh": "延续至首尔、洪城与军威的秋季烧烤节"
   },
-  {
-   "name": "국제뉴스, 2026 홍성글로벌바비큐페스티벌 개막",
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3736223"
+  "summary": {
+    "ko": "올가을 한국에서는 바비큐를 내건 축제가 잇따라 열렸다. 서울시는 10월 24일과 25일 마포구 난지캠핑장에서 '2026 서울 바비큐 페스티벌'을 열었다.",
+    "en": "This autumn a series of festivals under the barbecue banner were held in Korea. The Seoul Metropolitan Government held the 2026 Seoul Barbecue Festival on October 24 and 25 at Nanji Campground in Mapo-gu.",
+    "ja": "今秋、韓国ではバーベキューを掲げたフェスティバルが相次いで開催された。ソウル市は10月24日と25日、麻浦区の蘭芝キャンプ場で「2026ソウルバーベキューフェスティバル」を開催した。",
+    "zh": "今年秋天，韩国接连举办了以烧烤为主题的节日。首尔市于10月24日至25日在麻浦区兰芝露营地举办了“2026首尔烧烤节”。"
   },
-  {
-   "name": "K-Classic News, 2026 군위 바비큐 축제 성료",
-   "url": "https://www.kclassicnews.com/news/article.html?no=231932"
-  }
- ]
+  "body": {
+    "ko": "올가을 한국에서는 바비큐를 내건 축제가 잇따라 열렸다. 서울시는 10월 24일과 25일 마포구 난지캠핑장에서 '2026 서울 바비큐 페스티벌'을 열었다. 관람객이 테이블을 예약해 숯불이나 가스 화구에서 직접 고기를 굽는 셀프 바비큐 존과, 유명 셰프와 바비큐 음식점 일곱 곳이 참여한 바비큐 빌리지가 중심이었다.\n\n충남 홍성군은 홍주성 일대에서 '2026 홍성글로벌바비큐페스티벌'을 11월 1일까지 이어 갔다. 미국, 태국, 베트남, 캄보디아, 우즈베키스탄 5개국의 바비큐를 맛보는 글로벌 존이 마련됐고, 첫날에는 홍성 특산물을 재료로 한 전국 요리 경연이 열렸다. 경북 군위군은 10월 31일과 11월 1일 삼국유사테마파크에서 '2026 군위 바비큐 축제'를 열어 한우, 한돈과 통돼지 바비큐를 내놓았다.\n\n축제의 숫자는 늘었다. 그러나 정해진 규정과 심판 기준 아래 팀이 기량을 겨루는 경쟁 바비큐는 여전히 드물다. 미국의 대회장이 소수점 아래 점수로 한 해의 명예를 가르는 동안, 한국의 불판은 아직 먹고 즐기는 자리에 머물러 있다. 축제가 쌓은 관객이 언젠가 경기의 관중이 될 수 있을지, 한국 바비큐가 다음에 풀어야 할 숙제다.\n\n출처 : [내 손안에 서울, 2026 서울 바비큐 페스티벌](https://news.seoul.go.kr/culture/archives/534476), [국제뉴스, 2026 홍성글로벌바비큐페스티벌 개막](https://www.gukjenews.com/news/articleView.html?idxno=3736223), [K-Classic News, 2026 군위 바비큐 축제 성료](https://www.kclassicnews.com/news/article.html?no=231932)",
+    "en": "This autumn a series of festivals under the barbecue banner were held in Korea. The Seoul Metropolitan Government held the 2026 Seoul Barbecue Festival on October 24 and 25 at Nanji Campground in Mapo-gu. At its center were a self-barbecue zone, where visitors booked tables and grilled meat themselves over charcoal or gas, and a barbecue village of seven restaurants run by well-known chefs and barbecue houses.\n\nHongseong County in South Chungcheong Province ran the 2026 Hongseong Global Barbecue Festival around Hongjuseong Fortress through November 1. A global zone offered barbecue from five countries: the United States, Thailand, Vietnam, Cambodia and Uzbekistan. On the first day a national cooking contest used Hongseong specialties. Gunwi County in North Gyeongsang Province held the 2026 Gunwi Barbecue Festival on October 31 and November 1 at Samgukyusa Theme Park, serving Korean beef, Korean pork and whole-pig barbecue.\n\nThe number of festivals has grown. Yet competition barbecue, where teams contest their skill under set rules and judging standards, remains rare. While American contests divide a year's honors by points below the decimal, Korea's grills are still places to eat and enjoy. Whether the audiences built by festivals can one day become the spectators of a sport is the next question Korean barbecue must answer.\n\nSource: [내 손안에 서울, 2026 서울 바비큐 페스티벌](https://news.seoul.go.kr/culture/archives/534476), [국제뉴스, 2026 홍성글로벌바비큐페스티벌 개막](https://www.gukjenews.com/news/articleView.html?idxno=3736223), [K-Classic News, 2026 군위 바비큐 축제 성료](https://www.kclassicnews.com/news/article.html?no=231932)",
+    "ja": "今秋、韓国ではバーベキューを掲げたフェスティバルが相次いで開催された。ソウル市は10月24日と25日、麻浦区の蘭芝キャンプ場で「2026ソウルバーベキューフェスティバル」を開催した。観覧客がテーブルを予約して炭火やガス火口で直接肉を焼くセルフバーベキューゾーンと、有名シェフとバーベキュー飲食店7カ所が参加したバーベキュービレッジが中心であった。\n\n忠清南道洪城郡は洪州城一帯で「2026洪城グローバルバーベキューフェスティバル」を11月1日まで続けた。アメリカ、タイ、ベトナム、カンボジア、ウズベキスタンの5カ国のバーベキューを味わうグローバルゾーンが設けられ、初日には洪城の特産物を材料にした全国料理競技が開かれた。慶尚北道軍威郡は10月31日と11月1日、三国遺事テーマパークで「2026軍威バーベキューフェスティバル」を開催し、韓牛、韓豚と丸ごと豚のバーベキューを披露した。\n\nフェスティバルの数は増えた。しかし、定められた規程と審判基準の下でチームが技量を競い合う競技バーベキューは依然として珍しい。アメリカの大会場が小数点以下の点数で一年の名誉を競う間、韓国の鉄板はまだ食べて楽しむ場所に留まっている。フェスティバルが積み上げた観客がいつの日か競技の観衆になれるかどうかが、韓国バーベキューが次に解くべき宿題である。\n\n出典：[私の手に収まるソウル、2026ソウルバーベキューフェスティバル](https://news.seoul.go.kr/culture/archives/534476), [国際ニュース、2026洪城グローバルバーベキューフェスティバル開幕](https://www.gukjenews.com/news/articleView.html?idxno=3736223), [K-Classic News、2026軍威バーベキューフェスティバル盛況裏に閉幕](https://www.kclassicnews.com/news/article.html?no=231932)",
+    "zh": "今年秋天，韩国接连举办了以烧烤为主题的节日。首尔市于10月24日至25日在麻浦区兰芝露营地举办了“2026首尔烧烤节”。其核心为观众预约桌位并在炭火或燃气炉上亲自烤肉的自助烧烤区，以及由知名主厨和七家烧烤餐厅参与的烧烤村。\n\n忠清南道洪城郡在洪州城一带将“2026洪城全球烧烤节”持续至11月1日。现场设立了品尝美国、泰国、越南、卡车（应译为柬埔寨，原文同）柬埔寨、乌兹别克斯坦等五个国家烧烤的全球区，首日还举行了以洪城特产为原料的全国烹饪比赛。庆尚北道军威郡于10月31日至11月1日在三国遗事主题公园举办了“2026军威烧烤节”，推出了韩牛、韩豚和烤全猪。\n\n节日的数量增加了。然而，在既定规则和裁判标准下由团队较量技艺的竞技烧烤依然少见。当美国的赛场以小数点后的分数争夺一年的荣誉时，韩国的烤盘依然停留在吃喝玩乐的场所。节日积累的观众能否有一天成为赛事的观众，是韩国烧烤接下来要解开的课题。\n\n来源：[掌握首尔，2026首尔烧烤节](https://news.seoul.go.kr/culture/archives/534476), [国际新闻，2026洪城全球烧烤节开幕](https://www.gukjenews.com/news/articleView.html?idxno=3736223), [K-Classic News，2026军威烧烤节圆满落幕](https://www.kclassicnews.com/news/article.html?no=231932)"
+  },
+  "sources": [
+    {
+      "name": "내 손안에 서울, 2026 서울 바비큐 페스티벌",
+      "url": "https://news.seoul.go.kr/culture/archives/534476"
+    },
+    {
+      "name": "국제뉴스, 2026 홍성글로벌바비큐페스티벌 개막",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3736223"
+    },
+    {
+      "name": "K-Classic News, 2026 군위 바비큐 축제 성료",
+      "url": "https://www.kclassicnews.com/news/article.html?no=231932"
+    }
+  ]
 }

@@ -1,35 +1,41 @@
 {
- "section": "world-barbecue-news",
- "id": "wbn-traeger",
- "date": "2026-12-16",
- "image": "",
- "link": "",
- "source": "IOBSF",
- "category": "산업",
- "title": {
-  "ko": "트레이거의 긴 겨울, 매출 40% 감소에 신용등급 강등까지",
-  "en": "Traeger's long winter: sales down 40 percent and a credit downgrade"
- },
- "summary": {
-  "ko": "펠릿 그릴의 대명사 트레이거(Traeger, 뉴욕증권거래소 COOK)가 혹독한 연말을 보내고 있다. 11월 4일 발표한 2026 회계연도 3분기 매출은 7470만 달러로 1년 전보다 40.",
-  "en": "Traeger (NYSE: COOK), the name behind the pellet grill, is going through a harsh year-end. Third-quarter fiscal 2026 revenue, reported on November 4, was $74."
- },
- "body": {
-  "ko": "펠릿 그릴의 대명사 트레이거(Traeger, 뉴욕증권거래소 COOK)가 혹독한 연말을 보내고 있다. 11월 4일 발표한 2026 회계연도 3분기 매출은 7470만 달러로 1년 전보다 40.4% 줄었다. 순손실은 2850만 달러였다.\n\n11월 25일에는 최고재무책임자 조이 호드(Joey Hord)가 2027년 2월 1일 자로 회사를 떠난다고 발표했다. 후임은 아직 정해지지 않았다. 12월 1일에는 신용평가사 S&P가 트레이거의 신용등급을 B-에서 CCC+로 내렸다. 쿡아웃 뉴스에 따르면 S&P는 사업이 반등하지 않는 한 현재의 자본 구조를 지속하기 어렵다고 경고했다.\n\n회사는 연간 매출 전망치 4억 4천만에서 4억 6천만 달러를 유지했다. 반전의 열쇠로는 대형 유통사 로우스(Lowe's)를 꼽는다. 11월부터 로우스 온라인 판매를 시작했고, 2027년 봄에는 전국 매장에 들어간다. 제러미 앤드러스(Jeremy Andrus) 최고경영자는 2027년 수익성 있는 성장으로 돌아가겠다고 밝혔다. 버튼 하나로 연기를 다루게 해 준 기술이 시장의 온도를 다루는 일에는 아직 서툴다.\n\n출처 : [Business Wire 경유 Finviz, Traeger 3분기 실적](https://finviz.com/news/416010/traeger-announces-third-quarter-fiscal-2026-results), [Benzinga, Traeger CFO To Step Down](https://www.benzinga.com/markets/guidance/26/11/63618148/traeger-cfo-to-step-down-grill-maker-reaffirms-2026-outlook), [CookOut News, S&P Downgrades Traeger's Credit](https://www.cookoutnews.com/sp-downgrades-traegers-credit-warns-capital-structure-is-unsustainable-without-turnaround/)",
-  "en": "Traeger (NYSE: COOK), the name behind the pellet grill, is going through a harsh year-end. Third-quarter fiscal 2026 revenue, reported on November 4, was $74.7 million, down 40.4 percent from a year earlier. The net loss was $28.5 million.\n\nOn November 25 the company announced that chief financial officer Joey Hord will leave on February 1, 2027. No successor has been named. On December 1, S&P cut Traeger's credit rating from B- to CCC+. According to CookOut News, S&P warned that the current capital structure is hard to sustain unless the business turns around.\n\nThe company kept its full-year revenue outlook of $440 million to $460 million. It names the retailer Lowe's as the key to a turnaround: online sales at Lowe's began in November, and national store distribution follows in spring 2027. CEO Jeremy Andrus said the company will return to profitable growth in 2027. The technology that lets smoke be managed with a button is still clumsy at managing the temperature of the market.\n\nSource: [Business Wire 경유 Finviz, Traeger 3분기 실적](https://finviz.com/news/416010/traeger-announces-third-quarter-fiscal-2026-results), [Benzinga, Traeger CFO To Step Down](https://www.benzinga.com/markets/guidance/26/11/63618148/traeger-cfo-to-step-down-grill-maker-reaffirms-2026-outlook), [CookOut News, S&P Downgrades Traeger's Credit](https://www.cookoutnews.com/sp-downgrades-traegers-credit-warns-capital-structure-is-unsustainable-without-turnaround/)"
- },
- "sources": [
-  {
-   "name": "Business Wire 경유 Finviz, Traeger 3분기 실적",
-   "url": "https://finviz.com/news/416010/traeger-announces-third-quarter-fiscal-2026-results"
+  "section": "world-barbecue-news",
+  "id": "wbn-traeger",
+  "date": "2026-12-16",
+  "image": "",
+  "link": "",
+  "source": "IOBSF",
+  "category": "산업",
+  "title": {
+    "ko": "트레이거의 긴 겨울, 매출 40% 감소에 신용등급 강등까지",
+    "en": "Traeger's long winter: sales down 40 percent and a credit downgrade",
+    "ja": "トラガーの長い冬、売上高40%減に格付け引き下げまで",
+    "zh": "特雷格的漫长冬天：销售额下降40%并遭信用评级下调"
   },
-  {
-   "name": "Benzinga, Traeger CFO To Step Down",
-   "url": "https://www.benzinga.com/markets/guidance/26/11/63618148/traeger-cfo-to-step-down-grill-maker-reaffirms-2026-outlook"
+  "summary": {
+    "ko": "펠릿 그릴의 대명사 트레이거(Traeger, 뉴욕증권거래소 COOK)가 혹독한 연말을 보내고 있다. 11월 4일 발표한 2026 회계연도 3분기 매출은 7470만 달러로 1년 전보다 40.",
+    "en": "Traeger (NYSE: COOK), the name behind the pellet grill, is going through a harsh year-end. Third-quarter fiscal 2026 revenue, reported on November 4, was $74.",
+    "ja": "ペレットグリルの大名詞トラガー（Traeger、ニューヨーク証券取引所：COOK）が過酷な年末を送っている。11月4日に発表した2026会計年度第3四半期の売上高は7470万ドルで、1年前より40.",
+    "zh": "作为颗粒烤炉的代名词，特雷格（Traeger，纽约证券交易所代码：COOK）正经历着严峻的年末。11月4日公布的2026财年第三季度销售额为7470万美元，较一年前下降了40."
   },
-  {
-   "name": "CookOut News, S&P Downgrades Traeger's Credit",
-   "url": "https://www.cookoutnews.com/sp-downgrades-traegers-credit-warns-capital-structure-is-unsustainable-without-turnaround/"
-  }
- ]
+  "body": {
+    "ko": "펠릿 그릴의 대명사 트레이거(Traeger, 뉴욕증권거래소 COOK)가 혹독한 연말을 보내고 있다. 11월 4일 발표한 2026 회계연도 3분기 매출은 7470만 달러로 1년 전보다 40.4% 줄었다. 순손실은 2850만 달러였다.\n\n11월 25일에는 최고재무책임자 조이 호드(Joey Hord)가 2027년 2월 1일 자로 회사를 떠난다고 발표했다. 후임은 아직 정해지지 않았다. 12월 1일에는 신용평가사 S&P가 트레이거의 신용등급을 B-에서 CCC+로 내렸다. 쿡아웃 뉴스에 따르면 S&P는 사업이 반등하지 않는 한 현재의 자본 구조를 지속하기 어렵다고 경고했다.\n\n회사는 연간 매출 전망치 4억 4천만에서 4억 6천만 달러를 유지했다. 반전의 열쇠로는 대형 유통사 로우스(Lowe's)를 꼽는다. 11월부터 로우스 온라인 판매를 시작했고, 2027년 봄에는 전국 매장에 들어간다. 제러미 앤드러스(Jeremy Andrus) 최고경영자는 2027년 수익성 있는 성장으로 돌아가겠다고 밝혔다. 버튼 하나로 연기를 다루게 해 준 기술이 시장의 온도를 다루는 일에는 아직 서툴다.\n\n출처 : [Business Wire 경유 Finviz, Traeger 3분기 실적](https://finviz.com/news/416010/traeger-announces-third-quarter-fiscal-2026-results), [Benzinga, Traeger CFO To Step Down](https://www.benzinga.com/markets/guidance/26/11/63618148/traeger-cfo-to-step-down-grill-maker-reaffirms-2026-outlook), [CookOut News, S&P Downgrades Traeger's Credit](https://www.cookoutnews.com/sp-downgrades-traegers-credit-warns-capital-structure-is-unsustainable-without-turnaround/)",
+    "en": "Traeger (NYSE: COOK), the name behind the pellet grill, is going through a harsh year-end. Third-quarter fiscal 2026 revenue, reported on November 4, was $74.7 million, down 40.4 percent from a year earlier. The net loss was $28.5 million.\n\nOn November 25 the company announced that chief financial officer Joey Hord will leave on February 1, 2027. No successor has been named. On December 1, S&P cut Traeger's credit rating from B- to CCC+. According to CookOut News, S&P warned that the current capital structure is hard to sustain unless the business turns around.\n\nThe company kept its full-year revenue outlook of $440 million to $460 million. It names the retailer Lowe's as the key to a turnaround: online sales at Lowe's began in November, and national store distribution follows in spring 2027. CEO Jeremy Andrus said the company will return to profitable growth in 2027. The technology that lets smoke be managed with a button is still clumsy at managing the temperature of the market.\n\nSource: [Business Wire 경유 Finviz, Traeger 3분기 실적](https://finviz.com/news/416010/traeger-announces-third-quarter-fiscal-2026-results), [Benzinga, Traeger CFO To Step Down](https://www.benzinga.com/markets/guidance/26/11/63618148/traeger-cfo-to-step-down-grill-maker-reaffirms-2026-outlook), [CookOut News, S&P Downgrades Traeger's Credit](https://www.cookoutnews.com/sp-downgrades-traegers-credit-warns-capital-structure-is-unsustainable-without-turnaround/)",
+    "ja": "ペレットグリルの大名詞トラガー（Traeger、ニューヨーク証券取引所：COOK）が過酷な年末を送っている。11月4日に発表した2026会計年度第3四半期の売上高は7470万ドルで、1年前より40.4%減少した。純損失は2850万ドルであった。\n\n11月25日には最高財務責任者（CFO）のジョーイ・ホード（Joey Hord）が2027年2月1日付で会社を離れると発表した。後任はまだ決まっていない。12月1日には格付会社のS&Pがトラガーの信用格付けをB-からCCC+に引き下げた。クックアウト・ニュース（CookOut News）によると、S&Pは事業が反発しない限り現在の資本構造を維持することは困難であると警告した。\n\n会社側は年間売上高予想を4億4000万〜4億6000万ドルに据え置いた。反転の鍵としては大手流通業者のロウズ（Lowe's）を挙げている。11月からロウズでのオンライン販売を開始し、2027年春には全国の店舗に展開する。最高経営責任者（CEO）のジェレミー・アンドラス（Jeremy Andrus）は、2027年に収益性のある成長に戻ると述べた。ボタン一つで煙を操れるようにしてくれた技術は、市場の温度を操ることにはまだ不慣れである。\n\n出典：[Business Wireを経由したFinviz、Traeger第3四半期実績](https://finviz.com/news/416010/traeger-announces-third-quarter-fiscal-2026-results), [Benzinga、Traeger CFO退任へ](https://www.benzinga.com/markets/guidance/26/11/63618148/traeger-cfo-to-step-down-grill-maker-reaffirms-2026-outlook), [CookOut News、S&PがTraegerの信用格付けを引き下げ](https://www.cookoutnews.com/sp-downgrades-traegers-credit-warns-capital-structure-is-unsustainable-without-turnaround/)",
+    "zh": "作为颗粒烤炉的代名词，特雷格（Traeger，纽约证券交易所代码：COOK）正经历着严峻的年末。11月4日公布的2026财年第三季度销售额为7470万美元，较一年前下降了40.4%。净亏损为2850万美元。\n\n11月25日，该公司宣布首席财务官乔伊·霍德（Joey Hord）将于2027年2月1日离职。接任者尚未确定。12月1日，评级机构标普（S&P）将特雷格的信用评级从B-下调至CCC+。据《烧烤新闻》（CookOut News）报道，标普警告称，除非业务出现反弹，否则当前的资本结构将难以维持。\n\n该公司维持了4.4亿至4.6亿美元的全年销售额预期。其将大型零售商劳氏（Lowe's）视为扭转局面的关键。11月起已在劳氏开展线上销售，并计划于2027年春季进驻全国门店。首席执行官杰里米·安德鲁斯（Jeremy Andrus）表示，公司将在2027年恢复盈利性增长。这项让人能够通过按钮控制烟雾的技术，在掌控市场温度方面却依然不够娴熟。\n\n来源：[经由Business Wire的Finviz，Traeger第三季度业绩](https://finviz.com/news/416010/traeger-announces-third-quarter-fiscal-2026-results), [Benzinga，Traeger CFO将离职](https://www.benzinga.com/markets/guidance/26/11/63618148/traeger-cfo-to-step-down-grill-maker-reaffirms-2026-outlook), [CookOut News，标普下调Traeger信用评级](https://www.cookoutnews.com/sp-downgrades-traegers-credit-warns-capital-structure-is-unsustainable-without-turnaround/)"
+  },
+  "sources": [
+    {
+      "name": "Business Wire 경유 Finviz, Traeger 3분기 실적",
+      "url": "https://finviz.com/news/416010/traeger-announces-third-quarter-fiscal-2026-results"
+    },
+    {
+      "name": "Benzinga, Traeger CFO To Step Down",
+      "url": "https://www.benzinga.com/markets/guidance/26/11/63618148/traeger-cfo-to-step-down-grill-maker-reaffirms-2026-outlook"
+    },
+    {
+      "name": "CookOut News, S&P Downgrades Traeger's Credit",
+      "url": "https://www.cookoutnews.com/sp-downgrades-traegers-credit-warns-capital-structure-is-unsustainable-without-turnaround/"
+    }
+  ]
 }

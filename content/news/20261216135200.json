@@ -1,35 +1,41 @@
 {
- "section": "world-barbecue-news",
- "id": "wbn-ghp",
- "date": "2026-12-16",
- "image": "",
- "link": "",
- "source": "IOBSF",
- "category": "산업",
- "title": {
-  "ko": "카마도 조와 마스터빌트의 새 주인, 터언스파이어와 GHP 그룹",
-  "en": "Kamado Joe and Masterbuilt get new owners: Turnspire and GHP Group"
- },
- "summary": {
-  "ko": "미국 그릴 업계의 지형이 다시 한 번 바뀌었다. 사모펀드 터언스파이어 캐피털 파트너스(Turnspire Capital Partners)가 미들비 아웃도어(Middleby Outdoor)를 인수해 자사 포트폴리오인 GHP 그룹(GHP Group)과 합쳤다.",
-  "en": "The landscape of the American grill industry has shifted again. Private equity firm Turnspire Capital Partners acquired Middleby Outdoor and combined it with its portfolio company GHP Group."
- },
- "body": {
-  "ko": "미국 그릴 업계의 지형이 다시 한 번 바뀌었다. 사모펀드 터언스파이어 캐피털 파트너스(Turnspire Capital Partners)가 미들비 아웃도어(Middleby Outdoor)를 인수해 자사 포트폴리오인 GHP 그룹(GHP Group)과 합쳤다. 미들비 아웃도어는 카마도 조(Kamado Joe), 마스터빌트(Masterbuilt), 차그릴러(Char-Griller)를 거느린 회사다.\n\n미들비(Middleby)가 카마도 조와 마스터빌트 인수를 마무리한 것은 2021년 12월이었다. 팬데믹 시기 뒷마당 바비큐 열풍의 정점에서 사들인 브랜드가 5년 만에 다시 손을 바꾼 것이다. 업계 전문지 쿡아웃 뉴스(CookOut News)는 이 매각설이 거의 1년 가까이 돌았다고 전했다.\n\n합병 회사는 다이나글로(Dyna-Glo), 플레전트 하스(Pleasant Hearth) 같은 난방, 야외 생활 브랜드와 조리 브랜드를 한 지붕 아래 두게 된다. 50개국 이상에 제품이 팔리며, 미들비 아웃도어의 캐라 핑거(Cara Finger) 사장이 통합 법인의 최고경영자를 맡는다. 인수 금액은 공개되지 않았다. 여름 한철의 불을 사계절의 불로 묶으려는 계산이 읽힌다.\n\n출처 : [Pulse 2.0, Turnspire Acquires Middleby Outdoor](https://pulse2.com/turnspire-acquires-middleby-outdoor-and-combines-business-with-ghp-group/), [CookOut News, GHP Group Acquires Middleby Outdoor](https://www.cookoutnews.com/ghp-group-acquires-middleby-outdoor-including-kamado-joe-masterbuilt-and-char-griller/), [Business Wire, 2021 Middleby 인수 완료 발표](https://www.businesswire.com/news/home/20211227005119/en/Middleby-Completes-Kamado-Joe-and-Masterbuilt-Acquisition-Announces-Addition-of-Char-Griller)",
-  "en": "The landscape of the American grill industry has shifted again. Private equity firm Turnspire Capital Partners acquired Middleby Outdoor and combined it with its portfolio company GHP Group. Middleby Outdoor owns Kamado Joe, Masterbuilt and Char-Griller.\n\nMiddleby completed its acquisition of Kamado Joe and Masterbuilt in December 2021. Brands bought at the peak of the pandemic backyard barbecue boom changed hands again five years later. The trade outlet CookOut News reported that talk of the sale had circulated for nearly a year.\n\nThe combined company puts heating and outdoor living brands such as Dyna-Glo and Pleasant Hearth under one roof with the cooking brands. Its products sell in more than 50 countries, and Cara Finger, president of Middleby Outdoor, becomes CEO of the combined company. The price was not disclosed. The calculation is plain: to bind a summer fire into a fire for all four seasons.\n\nSource: [Pulse 2.0, Turnspire Acquires Middleby Outdoor](https://pulse2.com/turnspire-acquires-middleby-outdoor-and-combines-business-with-ghp-group/), [CookOut News, GHP Group Acquires Middleby Outdoor](https://www.cookoutnews.com/ghp-group-acquires-middleby-outdoor-including-kamado-joe-masterbuilt-and-char-griller/), [Business Wire, 2021 Middleby 인수 완료 발표](https://www.businesswire.com/news/home/20211227005119/en/Middleby-Completes-Kamado-Joe-and-Masterbuilt-Acquisition-Announces-Addition-of-Char-Griller)"
- },
- "sources": [
-  {
-   "name": "Pulse 2.0, Turnspire Acquires Middleby Outdoor",
-   "url": "https://pulse2.com/turnspire-acquires-middleby-outdoor-and-combines-business-with-ghp-group/"
+  "section": "world-barbecue-news",
+  "id": "wbn-ghp",
+  "date": "2026-12-16",
+  "image": "",
+  "link": "",
+  "source": "IOBSF",
+  "category": "산업",
+  "title": {
+    "ko": "카마도 조와 마스터빌트의 새 주인, 터언스파이어와 GHP 그룹",
+    "en": "Kamado Joe and Masterbuilt get new owners: Turnspire and GHP Group",
+    "ja": "アマドゥ・ジョーとマスタービルトの新しい持ち主、ターンスパイアとGHPグループ",
+    "zh": "神陶（Kamado Joe）与马斯特比尔特（Masterbuilt）的新主人：特恩斯派尔与GHP集团"
   },
-  {
-   "name": "CookOut News, GHP Group Acquires Middleby Outdoor",
-   "url": "https://www.cookoutnews.com/ghp-group-acquires-middleby-outdoor-including-kamado-joe-masterbuilt-and-char-griller/"
+  "summary": {
+    "ko": "미국 그릴 업계의 지형이 다시 한 번 바뀌었다. 사모펀드 터언스파이어 캐피털 파트너스(Turnspire Capital Partners)가 미들비 아웃도어(Middleby Outdoor)를 인수해 자사 포트폴리오인 GHP 그룹(GHP Group)과 합쳤다.",
+    "en": "The landscape of the American grill industry has shifted again. Private equity firm Turnspire Capital Partners acquired Middleby Outdoor and combined it with its portfolio company GHP Group.",
+    "ja": "アメリカのグリル業界の地形が再び変わった。プライベートエクイティ（PE）ファンドのターンスパイア・キャピタル・パートナーズ（Turnspire Capital Partners）がミドルビー・アウトドア（Middleby Outdoor）を買収し、自社のポートフォリオであるGHPグループ（GHP Group）と統合した。",
+    "zh": "美国烤炉行业的格局再次发生变化。私募股权公司特恩斯派尔资本合伙公司（Turnspire Capital Partners）收购了米德尔比户外（Middleby Outdoor），并将其与旗下投资组合公司GHP集团（GHP Group）进行了合并。"
   },
-  {
-   "name": "Business Wire, 2021 Middleby 인수 완료 발표",
-   "url": "https://www.businesswire.com/news/home/20211227005119/en/Middleby-Completes-Kamado-Joe-and-Masterbuilt-Acquisition-Announces-Addition-of-Char-Griller"
-  }
- ]
+  "body": {
+    "ko": "미국 그릴 업계의 지형이 다시 한 번 바뀌었다. 사모펀드 터언스파이어 캐피털 파트너스(Turnspire Capital Partners)가 미들비 아웃도어(Middleby Outdoor)를 인수해 자사 포트폴리오인 GHP 그룹(GHP Group)과 합쳤다. 미들비 아웃도어는 카마도 조(Kamado Joe), 마스터빌트(Masterbuilt), 차그릴러(Char-Griller)를 거느린 회사다.\n\n미들비(Middleby)가 카마도 조와 마스터빌트 인수를 마무리한 것은 2021년 12월이었다. 팬데믹 시기 뒷마당 바비큐 열풍의 정점에서 사들인 브랜드가 5년 만에 다시 손을 바꾼 것이다. 업계 전문지 쿡아웃 뉴스(CookOut News)는 이 매각설이 거의 1년 가까이 돌았다고 전했다.\n\n합병 회사는 다이나글로(Dyna-Glo), 플레전트 하스(Pleasant Hearth) 같은 난방, 야외 생활 브랜드와 조리 브랜드를 한 지붕 아래 두게 된다. 50개국 이상에 제품이 팔리며, 미들비 아웃도어의 캐라 핑거(Cara Finger) 사장이 통합 법인의 최고경영자를 맡는다. 인수 금액은 공개되지 않았다. 여름 한철의 불을 사계절의 불로 묶으려는 계산이 읽힌다.\n\n출처 : [Pulse 2.0, Turnspire Acquires Middleby Outdoor](https://pulse2.com/turnspire-acquires-middleby-outdoor-and-combines-business-with-ghp-group/), [CookOut News, GHP Group Acquires Middleby Outdoor](https://www.cookoutnews.com/ghp-group-acquires-middleby-outdoor-including-kamado-joe-masterbuilt-and-char-griller/), [Business Wire, 2021 Middleby 인수 완료 발표](https://www.businesswire.com/news/home/20211227005119/en/Middleby-Completes-Kamado-Joe-and-Masterbuilt-Acquisition-Announces-Addition-of-Char-Griller)",
+    "en": "The landscape of the American grill industry has shifted again. Private equity firm Turnspire Capital Partners acquired Middleby Outdoor and combined it with its portfolio company GHP Group. Middleby Outdoor owns Kamado Joe, Masterbuilt and Char-Griller.\n\nMiddleby completed its acquisition of Kamado Joe and Masterbuilt in December 2021. Brands bought at the peak of the pandemic backyard barbecue boom changed hands again five years later. The trade outlet CookOut News reported that talk of the sale had circulated for nearly a year.\n\nThe combined company puts heating and outdoor living brands such as Dyna-Glo and Pleasant Hearth under one roof with the cooking brands. Its products sell in more than 50 countries, and Cara Finger, president of Middleby Outdoor, becomes CEO of the combined company. The price was not disclosed. The calculation is plain: to bind a summer fire into a fire for all four seasons.\n\nSource: [Pulse 2.0, Turnspire Acquires Middleby Outdoor](https://pulse2.com/turnspire-acquires-middleby-outdoor-and-combines-business-with-ghp-group/), [CookOut News, GHP Group Acquires Middleby Outdoor](https://www.cookoutnews.com/ghp-group-acquires-middleby-outdoor-including-kamado-joe-masterbuilt-and-char-griller/), [Business Wire, 2021 Middleby 인수 완료 발표](https://www.businesswire.com/news/home/20211227005119/en/Middleby-Completes-Kamado-Joe-and-Masterbuilt-Acquisition-Announces-Addition-of-Char-Griller)",
+    "ja": "アメリカのグリル業界の地形が再び変わった。プライベートエクイティ（PE）ファンドのターンスパイア・キャピタル・パートナーズ（Turnspire Capital Partners）がミドルビー・アウトドア（Middleby Outdoor）を買収し、自社のポートフォリオであるGHPグループ（GHP Group）と統合した。ミドルビー・アウトドアはカマド・ジョー（Kamado Joe）、マスタービルト（Masterbuilt）、チャーグリラー（Char-Griller）を率いる会社である。\n\nミドルビー（Middleby）がカマド・ジョーとマスタービルトの買収を完了したのは2021年12月であった。パンデミック期の庭先バーベキューブームの絶頂期に買い入れたブランドが5年ぶりに再び手を変わったのである。業界専門紙のクックアウト・ニュース（CookOut News）はこの売却説が1年近く回っていたと伝えた。\n\n合併会社はダイナグロ（Dyna-Glo）、プレザント・ハース（Pleasant Hearth）のような暖房、屋外生活ブランドと調理ブランドを一つの屋根の下に置くことになる。50か国以上に製品が販売され、ミドルビー・アウトドアのキャラ・フィンガー（Cara Finger）社長が統合法人の最高経営責任者を務める。買収金額は公開されていない。夏のひとときの火を四季の火に結びつけようとする計算が読み取れる。\n\n出典：[Pulse 2.0, Turnspire Acquires Middleby Outdoor](https://pulse2.com/turnspire-acquires-middleby-outdoor-and-combines-business-with-ghp-group/), [CookOut News, GHP Group Acquires Middleby Outdoor](https://www.cookoutnews.com/ghp-group-acquires-middleby-outdoor-including-kamado-joe-masterbuilt-and-char-griller/), [Business Wire, 2021年 Middleby 買収完了発表](https://www.businesswire.com/news/home/20211227005119/en/Middleby-Completes-Kamado-Joe-and-Masterbuilt-Acquisition-Announces-Addition-of-Char-Griller)",
+    "zh": "美国烤炉行业的格局再次发生变化。私募股权公司特恩斯派尔资本合伙公司（Turnspire Capital Partners）收购了米德尔比户外（Middleby Outdoor），并将其与旗下投资组合公司GHP集团（GHP Group）进行了合并。米德尔比户外旗下拥有神陶（Kamado Joe）、马斯特比尔特（Masterbuilt）和查格里勒（Char-Griller）。\n\n米德尔比（Middleby）于2021年12月完成对神陶和马斯特比尔特的收购。在疫情期间后院烧烤热潮顶峰时期购入的品牌，在五年后再次易手。行业专业媒体《烹饪out新闻》（CookOut News）报道称，有关此次出售的传闻已流传了近一年之久。\n\n合并后的公司将把戴纳格洛（Dyna-Glo）、普莱森特赫思（Pleasant Hearth）等取暖与户外生活品牌以及烹饪品牌汇聚于同一屋檐下。其产品销往50多个国家，米德尔比户外总裁卡拉·芬格（Cara Finger）将担任合并后法人的首席执行官。收购金额未予公开。其中的算盘显而易见，即把夏季一季之火与四季之火捆绑在一起。\n\n来源：[Pulse 2.0, Turnspire Acquires Middleby Outdoor](https://pulse2.com/turnspire-acquires-middleby-outdoor-and-combines-business-with-ghp-group/), [CookOut News, GHP Group Acquires Middleby Outdoor](https://www.cookoutnews.com/ghp-group-acquires-middleby-outdoor-including-kamado-joe-masterbuilt-and-char-griller/), [Business Wire, 2021 Middleby 收购完成发布](https://www.businesswire.com/news/home/20211227005119/en/Middleby-Completes-Kamado-Joe-and-Masterbuilt-Acquisition-Announces-Addition-of-Char-Griller)"
+  },
+  "sources": [
+    {
+      "name": "Pulse 2.0, Turnspire Acquires Middleby Outdoor",
+      "url": "https://pulse2.com/turnspire-acquires-middleby-outdoor-and-combines-business-with-ghp-group/"
+    },
+    {
+      "name": "CookOut News, GHP Group Acquires Middleby Outdoor",
+      "url": "https://www.cookoutnews.com/ghp-group-acquires-middleby-outdoor-including-kamado-joe-masterbuilt-and-char-griller/"
+    },
+    {
+      "name": "Business Wire, 2021 Middleby 인수 완료 발표",
+      "url": "https://www.businesswire.com/news/home/20211227005119/en/Middleby-Completes-Kamado-Joe-and-Masterbuilt-Acquisition-Announces-Addition-of-Char-Griller"
+    }
+  ]
 }

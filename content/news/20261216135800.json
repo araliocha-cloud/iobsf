@@ -1,39 +1,45 @@
 {
- "section": "world-barbecue-news",
- "id": "wbn-field",
- "date": "2026-12-16",
- "image": "",
- "link": "",
- "source": "IOBSF",
- "category": "BBQ 월드컵",
- "title": {
-  "ko": "BBQ 월드컵 본선 84팀 확정, 아시아 팀은 아직 한 팀도 없다",
-  "en": "BBQ World Cup field reaches 84 teams, with no team from Asia yet"
- },
- "summary": {
-  "ko": "BBQ 월드컵 본선 100석 가운데 84석의 주인이 정해졌다. 운영사 BBQ 유나이티드가 12월에 갱신한 출전팀 명단에 따르면 남은 자리는 16석이다.",
-  "en": "Eighty-four of the 100 seats in the BBQ World Cup finals are now filled. According to the list of qualified teams updated in December by the organizer, BBQ United, 16 seats remain."
- },
- "body": {
-  "ko": "BBQ 월드컵 본선 100석 가운데 84석의 주인이 정해졌다. 운영사 BBQ 유나이티드가 12월에 갱신한 출전팀 명단에 따르면 남은 자리는 16석이다. 8월 중순만 해도 55팀이었으니 가을 대회 시즌 동안 서른 팀 가까이 늘었다.\n\n국가별로는 미국이 64팀으로 압도적이다. 오스트레일리아와 캐나다가 각 5팀, 브라질과 뉴질랜드가 각 2팀이고, 벨기에, 크로아티아, 프랑스, 멕시코, 남아프리카공화국, 영국이 한 팀씩이다. 아시아에서 출전권을 딴 팀은 아직 없다. 아시아에는 예선 대회 자체가 열리지 않았다.\n\n명단에는 경쟁 바비큐의 이름난 우승자들이 줄지어 있다. 2026 아메리칸 로열(American Royal) 오픈 그랜드 챔피언 스모키 베이스 바비큐(Smokey Bey's Barbecue), 2021 아메리칸 로열 인비테이셔널 챔피언 트리플 H BBQ(Triple H BBQ), 잭 다니엘(Jack Daniel's) 대회 우승 경력의 빌 길레스피(Bill Gillespie)와 앨비 랜섬(Alby Ransom)이 이름을 올렸다. 뉴질랜드 웨스트 오클랜드(West Auckland)의 쿡 형제가 이끄는 쿡 카르텔(Cook Cartel)은 자국 첫 출전팀이 됐다.\n\n남은 16석은 연말 예선과 KCBS, CBA(Competition Barbecue Association) 올해의 팀 순위에서 나온다. KCBS 몫은 다섯 장이며, 현재 선두는 B's Que다. 텍사스 우발디(Uvalde)의 브리스코 랜치 쿡오프(Briscoe Ranch BBQ Cook-Off)가 12월 예선으로 잡혀 있다. 세계 최초의 100만 달러 바비큐 무대에 한국을 비롯한 아시아의 불은 아직 오르지 못했다. 첫 대회의 명단이 곧 이 종목의 세계 지도가 된다는 점에서 눈여겨볼 공백이다.\n\n출처 : [BBQ United, Meet the Field: Every Team Qualified for the BBQ World Cup](https://bbqunited.com/fire/meet-the-field-every-team-qualified-for-the-bbq-world-cup), [BBQ United, Seven New Teams Just Joined the Road to the BBQ World Cup](https://bbqunited.com/fire/seven-new-teams-bbq-world-cup-biggest-weekend), [KCBS, The Path to $1 Million Goes Through KCBS](https://kcbs.us/news_manager.php?page=17940), [Texas Standard](https://texasstandard.org/stories/bbq-world-cup-las-vegas-barbecue-barbeque/)",
-  "en": "Eighty-four of the 100 seats in the BBQ World Cup finals are now filled. According to the list of qualified teams updated in December by the organizer, BBQ United, 16 seats remain. In mid-August the field stood at 55, so close to thirty teams joined during the fall contest season.\n\nThe United States dominates with 64 teams. Australia and Canada have five each, Brazil and New Zealand two each, and Belgium, Croatia, France, Mexico, South Africa and the United Kingdom one each. No team from Asia has qualified. No qualifier has been held in Asia at all.\n\nThe list is full of celebrated champions of competition barbecue: Smokey Bey's Barbecue, 2026 American Royal Open grand champion; Triple H BBQ, 2021 American Royal Invitational champion; and Jack Daniel's winners Bill Gillespie and Alby Ransom. Cook Cartel, led by the Cook brothers of West Auckland, became New Zealand's first qualified team.\n\nThe last 16 seats come from year-end qualifiers and the KCBS and CBA (Competition Barbecue Association) Team of the Year standings. KCBS holds five, and B's Que currently leads. The Briscoe Ranch BBQ Cook-Off in Uvalde, Texas, was set as a December qualifier. Korea and the rest of Asia have not yet reached the world's first million-dollar barbecue stage. Since the first field becomes the map of the sport, it is a gap worth watching.\n\nSource: [BBQ United, Meet the Field: Every Team Qualified for the BBQ World Cup](https://bbqunited.com/fire/meet-the-field-every-team-qualified-for-the-bbq-world-cup), [BBQ United, Seven New Teams Just Joined the Road to the BBQ World Cup](https://bbqunited.com/fire/seven-new-teams-bbq-world-cup-biggest-weekend), [KCBS, The Path to $1 Million Goes Through KCBS](https://kcbs.us/news_manager.php?page=17940), [Texas Standard](https://texasstandard.org/stories/bbq-world-cup-las-vegas-barbecue-barbeque/)"
- },
- "sources": [
-  {
-   "name": "BBQ United, Meet the Field: Every Team Qualified for the BBQ World Cup",
-   "url": "https://bbqunited.com/fire/meet-the-field-every-team-qualified-for-the-bbq-world-cup"
+  "section": "world-barbecue-news",
+  "id": "wbn-field",
+  "date": "2026-12-16",
+  "image": "",
+  "link": "",
+  "source": "IOBSF",
+  "category": "BBQ 월드컵",
+  "title": {
+    "ko": "BBQ 월드컵 본선 84팀 확정, 아시아 팀은 아직 한 팀도 없다",
+    "en": "BBQ World Cup field reaches 84 teams, with no team from Asia yet",
+    "ja": "BBQワールドカップ本戦の84チームが確定、アジアからのチームはまだゼロ",
+    "zh": "BBQ世界杯正赛84支队伍名单确定，亚洲尚无一队"
   },
-  {
-   "name": "BBQ United, Seven New Teams Just Joined the Road to the BBQ World Cup",
-   "url": "https://bbqunited.com/fire/seven-new-teams-bbq-world-cup-biggest-weekend"
+  "summary": {
+    "ko": "BBQ 월드컵 본선 100석 가운데 84석의 주인이 정해졌다. 운영사 BBQ 유나이티드가 12월에 갱신한 출전팀 명단에 따르면 남은 자리는 16석이다.",
+    "en": "Eighty-four of the 100 seats in the BBQ World Cup finals are now filled. According to the list of qualified teams updated in December by the organizer, BBQ United, 16 seats remain.",
+    "ja": "BBQワールドカップの本戦100枠のうち84枠の主が決まった。運営会社のBBQユナイテッドが12月に更新した出場チーム名単によると、残る枠は16である。",
+    "zh": "BBQ世界杯正赛100个席位中已有84个名额确定主。据运营方BBQ联合（BBQ United）12月更新的参赛队伍名单显示，剩余席位为16个。"
   },
-  {
-   "name": "KCBS, The Path to $1 Million Goes Through KCBS",
-   "url": "https://kcbs.us/news_manager.php?page=17940"
+  "body": {
+    "ko": "BBQ 월드컵 본선 100석 가운데 84석의 주인이 정해졌다. 운영사 BBQ 유나이티드가 12월에 갱신한 출전팀 명단에 따르면 남은 자리는 16석이다. 8월 중순만 해도 55팀이었으니 가을 대회 시즌 동안 서른 팀 가까이 늘었다.\n\n국가별로는 미국이 64팀으로 압도적이다. 오스트레일리아와 캐나다가 각 5팀, 브라질과 뉴질랜드가 각 2팀이고, 벨기에, 크로아티아, 프랑스, 멕시코, 남아프리카공화국, 영국이 한 팀씩이다. 아시아에서 출전권을 딴 팀은 아직 없다. 아시아에는 예선 대회 자체가 열리지 않았다.\n\n명단에는 경쟁 바비큐의 이름난 우승자들이 줄지어 있다. 2026 아메리칸 로열(American Royal) 오픈 그랜드 챔피언 스모키 베이스 바비큐(Smokey Bey's Barbecue), 2021 아메리칸 로열 인비테이셔널 챔피언 트리플 H BBQ(Triple H BBQ), 잭 다니엘(Jack Daniel's) 대회 우승 경력의 빌 길레스피(Bill Gillespie)와 앨비 랜섬(Alby Ransom)이 이름을 올렸다. 뉴질랜드 웨스트 오클랜드(West Auckland)의 쿡 형제가 이끄는 쿡 카르텔(Cook Cartel)은 자국 첫 출전팀이 됐다.\n\n남은 16석은 연말 예선과 KCBS, CBA(Competition Barbecue Association) 올해의 팀 순위에서 나온다. KCBS 몫은 다섯 장이며, 현재 선두는 B's Que다. 텍사스 우발디(Uvalde)의 브리스코 랜치 쿡오프(Briscoe Ranch BBQ Cook-Off)가 12월 예선으로 잡혀 있다. 세계 최초의 100만 달러 바비큐 무대에 한국을 비롯한 아시아의 불은 아직 오르지 못했다. 첫 대회의 명단이 곧 이 종목의 세계 지도가 된다는 점에서 눈여겨볼 공백이다.\n\n출처 : [BBQ United, Meet the Field: Every Team Qualified for the BBQ World Cup](https://bbqunited.com/fire/meet-the-field-every-team-qualified-for-the-bbq-world-cup), [BBQ United, Seven New Teams Just Joined the Road to the BBQ World Cup](https://bbqunited.com/fire/seven-new-teams-bbq-world-cup-biggest-weekend), [KCBS, The Path to $1 Million Goes Through KCBS](https://kcbs.us/news_manager.php?page=17940), [Texas Standard](https://texasstandard.org/stories/bbq-world-cup-las-vegas-barbecue-barbeque/)",
+    "en": "Eighty-four of the 100 seats in the BBQ World Cup finals are now filled. According to the list of qualified teams updated in December by the organizer, BBQ United, 16 seats remain. In mid-August the field stood at 55, so close to thirty teams joined during the fall contest season.\n\nThe United States dominates with 64 teams. Australia and Canada have five each, Brazil and New Zealand two each, and Belgium, Croatia, France, Mexico, South Africa and the United Kingdom one each. No team from Asia has qualified. No qualifier has been held in Asia at all.\n\nThe list is full of celebrated champions of competition barbecue: Smokey Bey's Barbecue, 2026 American Royal Open grand champion; Triple H BBQ, 2021 American Royal Invitational champion; and Jack Daniel's winners Bill Gillespie and Alby Ransom. Cook Cartel, led by the Cook brothers of West Auckland, became New Zealand's first qualified team.\n\nThe last 16 seats come from year-end qualifiers and the KCBS and CBA (Competition Barbecue Association) Team of the Year standings. KCBS holds five, and B's Que currently leads. The Briscoe Ranch BBQ Cook-Off in Uvalde, Texas, was set as a December qualifier. Korea and the rest of Asia have not yet reached the world's first million-dollar barbecue stage. Since the first field becomes the map of the sport, it is a gap worth watching.\n\nSource: [BBQ United, Meet the Field: Every Team Qualified for the BBQ World Cup](https://bbqunited.com/fire/meet-the-field-every-team-qualified-for-the-bbq-world-cup), [BBQ United, Seven New Teams Just Joined the Road to the BBQ World Cup](https://bbqunited.com/fire/seven-new-teams-bbq-world-cup-biggest-weekend), [KCBS, The Path to $1 Million Goes Through KCBS](https://kcbs.us/news_manager.php?page=17940), [Texas Standard](https://texasstandard.org/stories/bbq-world-cup-las-vegas-barbecue-barbeque/)",
+    "ja": "BBQワールドカップの本戦100枠のうち84枠の主が決まった。運営会社のBBQユナイテッドが12月に更新した出場チーム名単によると、残る枠は16である。8月中旬だけでも55チームであったため、秋の大会シーズン中に30チーム近く増加した。\n\n国別では米国が64チームで圧倒的である。オーストラリアとカナダが各5チーム、ブラジルとニュージーランドが各2チームであり、ベルギー、クロアチア、フランス、メキシコ、南アフリカ、英国が1チームずつである。アジアで出場権を獲得したチームはまだない。アジアでは予選大会自体が開催されなかった。\n\n名単にはコンペティションバーベキューの著名な優勝者たちが並んでいる。2026年アメリカン・ロイヤル（American Royal）オープン・グランドチャンピオンのスモキー・ベイズ・バーベキュー（Smokey Bey's Barbecue）、2021年アメリカン・ロイヤル・インビテーショナル・チャンピオンのトリプルH BBQ（Triple H BBQ）、ジャックダニエル（Jack Daniel's）大会の優勝経験を持つビル・ギレスピー（Bill Gillespie）とアルビー・ランサム（Alby Ransom）が名を連ねた。ニュージーランドのウェストオークランド（West Auckland）のクック兄弟が率いるクック・カートル（Cook Cartel）は、自国初の出場チームとなった。\n\n残る16枠は年末の予選とKCBS、CBA（Competition Barbecue Association）年間最優秀チームランキングから決まる。KCBSの割り当ては5枠であり、現在はB's Queが首位である。テキサス州ユバルディ（Uvalde）のブリスコ・ランチ・クックオフ（Briscoe Ranch BBQ Cook-Off）が12月の予選に組まれている。世界初の100万ドル規模のバーベキューの舞台に、韓国をはじめとするアジアの火はいまだ点っていない。初大会の名単がそのままこの競技の世界地図になるという点で、注目すべき空白である。\n\n出典：[BBQ United, Meet the Field: Every Team Qualified for the BBQ World Cup](https://bbqunited.com/fire/meet-the-field-every-team-qualified-for-the-bbq-world-cup), [BBQ United, Seven New Teams Just Joined the Road to the BBQ World Cup](https://bbqunited.com/fire/seven-new-teams-bbq-world-cup-biggest-weekend), [KCBS, The Path to $1 Million Goes Through KCBS](https://kcbs.us/news_manager.php?page=17940), [Texas Standard](https://texasstandard.org/stories/bbq-world-cup-las-vegas-barbecue-barbeque/)",
+    "zh": "BBQ世界杯正赛100个席位中已有84个名额确定主。据运营方BBQ联合（BBQ United）12月更新的参赛队伍名单显示，剩余席位为16个。就在8月中旬时还只有55支队伍，因此在秋季比赛季期间增加了近30支队伍。\n\n从国家来看，美国以64支队伍占据绝对优势。澳大利亚和加拿大各5支，巴西和新西兰各2支，比利时、克罗地亚、法国、墨西哥、南非和英国各1支。亚洲尚无队伍获得参赛权。亚洲根本没有举行过选拔赛。\n\n名单中排列着竞技烧烤界闻名的冠军们。2026年美国皇家（American Royal）公开赛全场总冠军斯莫基贝斯烧烤（Smokey Bey's Barbecue）、2021年美国皇家邀请赛冠军三重H BBQ（Triple H BBQ）、曾夺得杰克丹尼（Jack Daniel's）比赛冠军的比尔吉尔斯皮（Bill Gillespie）和阿尔比兰瑟姆（Alby Ransom）均榜上有名。由新西兰西奥克兰（West Auckland）的库克兄弟率领的库克卡特尔（Cook Cartel）成为了该国首支参赛队伍。\n\n剩下的16个席位将通过年底选拔赛以及KCBS和CBA（Competition Barbecue Association）年度最佳队伍排名产生。KCBS占有五个名额，目前B's Que领跑。得克萨斯州尤瓦尔迪（Uvalde）的布里斯科牧场烧烤烹饪赛（Briscoe Ranch BBQ Cook-Off）被定为12月的选拔赛。以韩国为首的亚洲之火尚未登上世界首个百万美元烧烤舞台。鉴于首届比赛的名单将成为该运动的世界地图，这是一个值得关注的空白。\n\n来源：[BBQ United, Meet the Field: Every Team Qualified for the BBQ World Cup](https://bbqunited.com/fire/meet-the-field-every-team-qualified-for-the-bbq-world-cup), [BBQ United, Seven New Teams Just Joined the Road to the BBQ World Cup](https://bbqunited.com/fire/seven-new-teams-bbq-world-cup-biggest-weekend), [KCBS, The Path to $1 Million Goes Through KCBS](https://kcbs.us/news_manager.php?page=17940), [Texas Standard](https://texasstandard.org/stories/bbq-world-cup-las-vegas-barbecue-barbeque/)"
   },
-  {
-   "name": "Texas Standard",
-   "url": "https://texasstandard.org/stories/bbq-world-cup-las-vegas-barbecue-barbeque/"
-  }
- ]
+  "sources": [
+    {
+      "name": "BBQ United, Meet the Field: Every Team Qualified for the BBQ World Cup",
+      "url": "https://bbqunited.com/fire/meet-the-field-every-team-qualified-for-the-bbq-world-cup"
+    },
+    {
+      "name": "BBQ United, Seven New Teams Just Joined the Road to the BBQ World Cup",
+      "url": "https://bbqunited.com/fire/seven-new-teams-bbq-world-cup-biggest-weekend"
+    },
+    {
+      "name": "KCBS, The Path to $1 Million Goes Through KCBS",
+      "url": "https://kcbs.us/news_manager.php?page=17940"
+    },
+    {
+      "name": "Texas Standard",
+      "url": "https://texasstandard.org/stories/bbq-world-cup-las-vegas-barbecue-barbeque/"
+    }
+  ]
 }

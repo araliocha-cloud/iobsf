@@ -1,51 +1,57 @@
 {
- "section": "world-barbecue-news",
- "id": "wbn-brief",
- "date": "2026-12-16",
- "image": "",
- "link": "",
- "source": "IOBSF",
- "category": "산업",
- "title": {
-  "ko": "화로 산업 단신, 회복하는 화덕과 몸을 낮추는 그릴",
-  "en": "Hearth industry briefs: ovens recover while grills cut prices"
- },
- "summary": {
-  "ko": "트레이거의 부진과 대조적으로 화덕 업계에서는 회복 신호가 들린다. 영국 피자 화덕 브랜드 우니(Ooni)는 11월 매출 성장과 흑자 전환을 알렸다.",
-  "en": "In contrast to Traeger's slump, signs of recovery are heard among oven makers. Ooni, the British pizza oven brand, announced a return to revenue growth and profitability in November."
- },
- "body": {
-  "ko": "트레이거의 부진과 대조적으로 화덕 업계에서는 회복 신호가 들린다. 영국 피자 화덕 브랜드 우니(Ooni)는 11월 매출 성장과 흑자 전환을 알렸다. 경쟁사 고즈니(Gozney)는 새 사장을 영입했는데, 2025년 매출이 1억 달러에 이른 것으로 전해진다.\n\n그릴 쪽은 가격과 형태 실험이 한창이다. 웨버(Weber)는 추수감사절 무렵 스모크(Smoque) 펠릿 그릴 가격을 599달러로 내렸다. 빅 그린 에그(Big Green Egg)는 검은 외장의 한정판 오닉스 에디션(Onyx Edition)을 내놓았다. 오클라호마 조스(Oklahoma Joe's)는 12월 캘리포니아 전통의 산타마리아(Santa Maria) 방식 그릴을 일반 소비자도 다루기 쉽게 다듬어 출시했다. 숯불 위로 화격자를 오르내리는 산타마리아 그릴은 불과 고기 사이의 거리를 손으로 조절하는 가장 오래된 기술 가운데 하나다.\n\n유통 현장에서는 아카데미 스포츠(Academy Sports)가 일부 가격을 관세 이전 수준으로 되돌렸고, 숯 브랜드 킹스퍼드(Kingsford)는 예상보다 좋은 실적을 냈다. 비싼 기계가 주춤하는 사이 숯과 단순한 화구가 버티는 풍경이다.\n\n출처 : [CookOut News, Ooni](https://www.cookoutnews.com/ooni-returns-to-revenue-growth-and-profitability-as-they-build-a-solid-business/), [Gozney](https://www.cookoutnews.com/gozney-appoints-a-new-president-to-focus-on-sustainable-growth-for-the-pizza-oven-brand/), [Weber Smoque](https://www.cookoutnews.com/weber-leans-into-promotion-slashes-smoque-pellet-grill-to-599/), [Big Green Egg](https://www.cookoutnews.com/big-green-egg-rewards-dealers-and-consumers-with-new-onyx-edition-egg/), [Oklahoma Joe's](https://www.cookoutnews.com/oklahoma-joes-releases-an-innovative-santa-maria-grill-thats-more-approachable/), [Academy Sports](https://www.cookoutnews.com/academy-sports-rolls-some-pricing-back-to-pre-tariff-levels-sees-share-gains-in-all-categories/), [Kingsford](https://www.cookoutnews.com/kingsford-takes-share-and-performs-better-than-expectations/)",
-  "en": "In contrast to Traeger's slump, signs of recovery are heard among oven makers. Ooni, the British pizza oven brand, announced a return to revenue growth and profitability in November. Its rival Gozney brought in a new president; its 2025 revenue is reported to have reached $100 million.\n\nOn the grill side, experiments in price and form are in full swing. Around Thanksgiving, Weber cut the price of its Smoque pellet grill to $599. Big Green Egg released the limited Onyx Edition with a black finish. In December Oklahoma Joe's launched a Santa Maria grill reworked to be easy for ordinary consumers. The Santa Maria grill, whose grate is raised and lowered over the coals, is one of the oldest techniques for adjusting by hand the distance between fire and meat.\n\nAt retail, Academy Sports returned some prices to pre-tariff levels, and the charcoal brand Kingsford beat expectations. While expensive machines stall, charcoal and simple fire boxes hold their ground.\n\nSource: [CookOut News, Ooni](https://www.cookoutnews.com/ooni-returns-to-revenue-growth-and-profitability-as-they-build-a-solid-business/), [Gozney](https://www.cookoutnews.com/gozney-appoints-a-new-president-to-focus-on-sustainable-growth-for-the-pizza-oven-brand/), [Weber Smoque](https://www.cookoutnews.com/weber-leans-into-promotion-slashes-smoque-pellet-grill-to-599/), [Big Green Egg](https://www.cookoutnews.com/big-green-egg-rewards-dealers-and-consumers-with-new-onyx-edition-egg/), [Oklahoma Joe's](https://www.cookoutnews.com/oklahoma-joes-releases-an-innovative-santa-maria-grill-thats-more-approachable/), [Academy Sports](https://www.cookoutnews.com/academy-sports-rolls-some-pricing-back-to-pre-tariff-levels-sees-share-gains-in-all-categories/), [Kingsford](https://www.cookoutnews.com/kingsford-takes-share-and-performs-better-than-expectations/)"
- },
- "sources": [
-  {
-   "name": "CookOut News, Ooni",
-   "url": "https://www.cookoutnews.com/ooni-returns-to-revenue-growth-and-profitability-as-they-build-a-solid-business/"
+  "section": "world-barbecue-news",
+  "id": "wbn-brief",
+  "date": "2026-12-16",
+  "image": "",
+  "link": "",
+  "source": "IOBSF",
+  "category": "산업",
+  "title": {
+    "ko": "화로 산업 단신, 회복하는 화덕과 몸을 낮추는 그릴",
+    "en": "Hearth industry briefs: ovens recover while grills cut prices",
+    "ja": "炉産業短信、回復するピザ窯と身を低くするグリル",
+    "zh": "炉具行业简讯：披萨炉复苏，烤炉价格下探"
   },
-  {
-   "name": "Gozney",
-   "url": "https://www.cookoutnews.com/gozney-appoints-a-new-president-to-focus-on-sustainable-growth-for-the-pizza-oven-brand/"
+  "summary": {
+    "ko": "트레이거의 부진과 대조적으로 화덕 업계에서는 회복 신호가 들린다. 영국 피자 화덕 브랜드 우니(Ooni)는 11월 매출 성장과 흑자 전환을 알렸다.",
+    "en": "In contrast to Traeger's slump, signs of recovery are heard among oven makers. Ooni, the British pizza oven brand, announced a return to revenue growth and profitability in November.",
+    "ja": "トラエガー（Traeger）の不振とは対照的に、ピザ窯業界からは回復の兆しが聞こえてくる。英国のピザ窯ブランドであるウニ（Ooni）は11月の売上高成長と黒字転換を発表した。",
+    "zh": "与特雷格（Traeger）的低迷形成鲜明对比的是，披萨炉行业传出了复苏的信号。英国披萨炉品牌乌尼（Ooni）宣布在11月实现营收增长并扭亏为盈。"
   },
-  {
-   "name": "Weber Smoque",
-   "url": "https://www.cookoutnews.com/weber-leans-into-promotion-slashes-smoque-pellet-grill-to-599/"
+  "body": {
+    "ko": "트레이거의 부진과 대조적으로 화덕 업계에서는 회복 신호가 들린다. 영국 피자 화덕 브랜드 우니(Ooni)는 11월 매출 성장과 흑자 전환을 알렸다. 경쟁사 고즈니(Gozney)는 새 사장을 영입했는데, 2025년 매출이 1억 달러에 이른 것으로 전해진다.\n\n그릴 쪽은 가격과 형태 실험이 한창이다. 웨버(Weber)는 추수감사절 무렵 스모크(Smoque) 펠릿 그릴 가격을 599달러로 내렸다. 빅 그린 에그(Big Green Egg)는 검은 외장의 한정판 오닉스 에디션(Onyx Edition)을 내놓았다. 오클라호마 조스(Oklahoma Joe's)는 12월 캘리포니아 전통의 산타마리아(Santa Maria) 방식 그릴을 일반 소비자도 다루기 쉽게 다듬어 출시했다. 숯불 위로 화격자를 오르내리는 산타마리아 그릴은 불과 고기 사이의 거리를 손으로 조절하는 가장 오래된 기술 가운데 하나다.\n\n유통 현장에서는 아카데미 스포츠(Academy Sports)가 일부 가격을 관세 이전 수준으로 되돌렸고, 숯 브랜드 킹스퍼드(Kingsford)는 예상보다 좋은 실적을 냈다. 비싼 기계가 주춤하는 사이 숯과 단순한 화구가 버티는 풍경이다.\n\n출처 : [CookOut News, Ooni](https://www.cookoutnews.com/ooni-returns-to-revenue-growth-and-profitability-as-they-build-a-solid-business/), [Gozney](https://www.cookoutnews.com/gozney-appoints-a-new-president-to-focus-on-sustainable-growth-for-the-pizza-oven-brand/), [Weber Smoque](https://www.cookoutnews.com/weber-leans-into-promotion-slashes-smoque-pellet-grill-to-599/), [Big Green Egg](https://www.cookoutnews.com/big-green-egg-rewards-dealers-and-consumers-with-new-onyx-edition-egg/), [Oklahoma Joe's](https://www.cookoutnews.com/oklahoma-joes-releases-an-innovative-santa-maria-grill-thats-more-approachable/), [Academy Sports](https://www.cookoutnews.com/academy-sports-rolls-some-pricing-back-to-pre-tariff-levels-sees-share-gains-in-all-categories/), [Kingsford](https://www.cookoutnews.com/kingsford-takes-share-and-performs-better-than-expectations/)",
+    "en": "In contrast to Traeger's slump, signs of recovery are heard among oven makers. Ooni, the British pizza oven brand, announced a return to revenue growth and profitability in November. Its rival Gozney brought in a new president; its 2025 revenue is reported to have reached $100 million.\n\nOn the grill side, experiments in price and form are in full swing. Around Thanksgiving, Weber cut the price of its Smoque pellet grill to $599. Big Green Egg released the limited Onyx Edition with a black finish. In December Oklahoma Joe's launched a Santa Maria grill reworked to be easy for ordinary consumers. The Santa Maria grill, whose grate is raised and lowered over the coals, is one of the oldest techniques for adjusting by hand the distance between fire and meat.\n\nAt retail, Academy Sports returned some prices to pre-tariff levels, and the charcoal brand Kingsford beat expectations. While expensive machines stall, charcoal and simple fire boxes hold their ground.\n\nSource: [CookOut News, Ooni](https://www.cookoutnews.com/ooni-returns-to-revenue-growth-and-profitability-as-they-build-a-solid-business/), [Gozney](https://www.cookoutnews.com/gozney-appoints-a-new-president-to-focus-on-sustainable-growth-for-the-pizza-oven-brand/), [Weber Smoque](https://www.cookoutnews.com/weber-leans-into-promotion-slashes-smoque-pellet-grill-to-599/), [Big Green Egg](https://www.cookoutnews.com/big-green-egg-rewards-dealers-and-consumers-with-new-onyx-edition-egg/), [Oklahoma Joe's](https://www.cookoutnews.com/oklahoma-joes-releases-an-innovative-santa-maria-grill-thats-more-approachable/), [Academy Sports](https://www.cookoutnews.com/academy-sports-rolls-some-pricing-back-to-pre-tariff-levels-sees-share-gains-in-all-categories/), [Kingsford](https://www.cookoutnews.com/kingsford-takes-share-and-performs-better-than-expectations/)",
+    "ja": "トラエガー（Traeger）の不振とは対照的に、ピザ窯業界からは回復の兆しが聞こえてくる。英国のピザ窯ブランドであるウニ（Ooni）は11月の売上高成長と黒字転換を発表した。競合のゴズニ（Gozney）は新しい社長を迎え入れ、2025年の売上高は1億ドルに達したと伝えられている。\n\nグリル側では価格と形態の実験が真っ盛りである。ウェバー（Weber）は感謝祭の頃、スモーク（Smoque）ペレットグリルの価格を599ドルに引き下げた。ビッグ・グリーン・エッグ（Big Green Egg）は黒い外装の限定版オニキス・エディション（Onyx Edition）を発売した。オクラホマ・ジョーズ（Oklahoma Joe's）は12月、カリフォルニア伝統のサンタマリア（Santa Maria）方式グリルを一般消費者でも扱いやすく手直しして発売した。炭火の上で火格子を上下させるサンタマリアグリルは、火と肉の距離を手動で調節する最も古い技術の一つである。\n\n流通の現場では、アカデミー・スポーツ（Academy Sports）の一部価格が関税以前の水準に戻り、炭ブランドのキングスフォード（Kingsford）は予想よりも良い実績を出した。高価な機械が足踏みする中、炭と単純な火口が持ちこたえている風景である。\n\n出典：[CookOut News, Ooni](https://www.cookoutnews.com/ooni-returns-to-revenue-growth-and-profitability-as-they-build-a-solid-business/), [Gozney](https://www.cookoutnews.com/gozney-appoints-a-new-president-to-focus-on-sustainable-growth-for-the-pizza-oven-brand/), [Weber Smoque](https://www.cookoutnews.com/weber-leans-into-promotion-slashes-smoque-pellet-grill-to-599/), [Big Green Egg](https://www.cookoutnews.com/big-green-egg-rewards-dealers-and-consumers-with-new-onyx-edition-egg/), [Oklahoma Joe's](https://www.cookoutnews.com/oklahoma-joes-releases-an-innovative-santa-maria-grill-thats-more-approachable/), [Academy Sports](https://www.cookoutnews.com/academy-sports-rolls-some-pricing-back-to-pre-tariff-levels-sees-share-gains-in-all-categories/), [Kingsford](https://www.cookoutnews.com/kingsford-takes-share-and-performs-better-than-expectations/)",
+    "zh": "与特雷格（Traeger）的低迷形成鲜明对比的是，披萨炉行业传出了复苏的信号。英国披萨炉品牌乌尼（Ooni）宣布在11月实现营收增长并扭亏为盈。其竞争对手戈兹尼（Gozney）迎来了新总裁，据报道其2025年营收已达到1亿美元。\n\n在烤炉方面，价格和形态的试验正如火如荼地进行。威世（Weber）在感恩节前后将其斯莫克（Smoque）颗粒烤炉的价格下调至599美元。大绿蛋（Big Green Egg）推出了黑色外观的限量版缟玛瑙版（Onyx Edition）。俄克拉荷马乔（Oklahoma Joe's）于12月推出了一款经过改良的加州传统圣玛丽亚（Santa Maria）式烤炉，让普通消费者也能轻松上手。圣玛丽亚烤炉的烤网可以在木炭上方升降，是通过手工调节火与肉之间距离的最古老技术之一。\n\n在零售端，学院体育（Academy Sports）将部分价格恢复到了关税实施前的水平，木炭品牌金斯福德（Kingsford）取得了超预期的业绩。在昂贵机器停滞不前的时候，木炭和简单的火箱坚守着阵地。\n\n来源：[CookOut News, Ooni](https://www.cookoutnews.com/ooni-returns-to-revenue-growth-and-profitability-as-they-build-a-solid-business/), [Gozney](https://www.cookoutnews.com/gozney-appoints-a-new-president-to-focus-on-sustainable-growth-for-the-pizza-oven-brand/), [Weber Smoque](https://www.cookoutnews.com/weber-leans-into-promotion-slashes-smoque-pellet-grill-to-599/), [Big Green Egg](https://www.cookoutnews.com/big-green-egg-rewards-dealers-and-consumers-with-new-onyx-edition-egg/), [Oklahoma Joe's](https://www.cookoutnews.com/oklahoma-joes-releases-an-innovative-santa-maria-grill-thats-more-approachable/), [Academy Sports](https://www.cookoutnews.com/academy-sports-rolls-some-pricing-back-to-pre-tariff-levels-sees-share-gains-in-all-categories/), [Kingsford](https://www.cookoutnews.com/kingsford-takes-share-and-performs-better-than-expectations/)"
   },
-  {
-   "name": "Big Green Egg",
-   "url": "https://www.cookoutnews.com/big-green-egg-rewards-dealers-and-consumers-with-new-onyx-edition-egg/"
-  },
-  {
-   "name": "Oklahoma Joe's",
-   "url": "https://www.cookoutnews.com/oklahoma-joes-releases-an-innovative-santa-maria-grill-thats-more-approachable/"
-  },
-  {
-   "name": "Academy Sports",
-   "url": "https://www.cookoutnews.com/academy-sports-rolls-some-pricing-back-to-pre-tariff-levels-sees-share-gains-in-all-categories/"
-  },
-  {
-   "name": "Kingsford",
-   "url": "https://www.cookoutnews.com/kingsford-takes-share-and-performs-better-than-expectations/"
-  }
- ]
+  "sources": [
+    {
+      "name": "CookOut News, Ooni",
+      "url": "https://www.cookoutnews.com/ooni-returns-to-revenue-growth-and-profitability-as-they-build-a-solid-business/"
+    },
+    {
+      "name": "Gozney",
+      "url": "https://www.cookoutnews.com/gozney-appoints-a-new-president-to-focus-on-sustainable-growth-for-the-pizza-oven-brand/"
+    },
+    {
+      "name": "Weber Smoque",
+      "url": "https://www.cookoutnews.com/weber-leans-into-promotion-slashes-smoque-pellet-grill-to-599/"
+    },
+    {
+      "name": "Big Green Egg",
+      "url": "https://www.cookoutnews.com/big-green-egg-rewards-dealers-and-consumers-with-new-onyx-edition-egg/"
+    },
+    {
+      "name": "Oklahoma Joe's",
+      "url": "https://www.cookoutnews.com/oklahoma-joes-releases-an-innovative-santa-maria-grill-thats-more-approachable/"
+    },
+    {
+      "name": "Academy Sports",
+      "url": "https://www.cookoutnews.com/academy-sports-rolls-some-pricing-back-to-pre-tariff-levels-sees-share-gains-in-all-categories/"
+    },
+    {
+      "name": "Kingsford",
+      "url": "https://www.cookoutnews.com/kingsford-takes-share-and-performs-better-than-expectations/"
+    }
+  ]
 }

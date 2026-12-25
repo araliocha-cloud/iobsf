@@ -1,39 +1,45 @@
 {
- "section": "world-barbecue-news",
- "id": "wbn-toy",
- "date": "2026-12-16",
- "image": "",
- "link": "",
- "source": "IOBSF",
- "category": "대회",
- "title": {
-  "ko": "B's Que, KCBS 올해의 팀 경쟁 선두로 연말을 맞다",
-  "en": "B's Que heads into year-end leading the KCBS Team of the Year race"
- },
- "summary": {
-  "ko": "캔자스시티 바비큐 협회(Kansas City Barbeque Society, KCBS)의 2026 마스터스 시리즈(Master Series) 올해의 팀(Team of the Year) 순위표 맨 위에는 펜실베이니아(Pennsylvania)의 B's Que가 있다. 12월 중순 KCBS 공식 홈페이지에 게시된 누적 점수는 2768점이다.",
-  "en": "At the top of the Kansas City Barbeque Society (KCBS) 2026 Master Series Team of the Year standings is B's Que of Pennsylvania. Its total on the KCBS website in mid-December is 2,768 points."
- },
- "body": {
-  "ko": "캔자스시티 바비큐 협회(Kansas City Barbeque Society, KCBS)의 2026 마스터스 시리즈(Master Series) 올해의 팀(Team of the Year) 순위표 맨 위에는 펜실베이니아(Pennsylvania)의 B's Que가 있다. 12월 중순 KCBS 공식 홈페이지에 게시된 누적 점수는 2768점이다. 이번 시즌은 2025년 11월 10일에 시작해 2026년 12월 31일에 끝난다.\n\nB's Que의 가을은 숫자로 기억될 만하다. 10월 초 아메리칸 로열(American Royal) 인비테이셔널에서 158개 팀을 제치고 709.6916점으로 그랜드 챔피언에 올랐다. 2위 머니스 스토브(Munny's Stove)와의 차이는 0.0116점이었다. 한 주 뒤 테네시(Tennessee) 린치버그(Lynchburg)의 잭 다니엘 월드 챔피언십 인비테이셔널(Jack Daniel's World Championship Invitational Barbecue)에서도 준우승을 차지했다.\n\n올해 순위표의 무게는 예년과 다르다. KCBS는 2027년 4월 라스베이거스(Las Vegas)에서 열리는 상금 100만 달러의 BBQ 월드컵(BBQ World Cup) 출전권 가운데 다섯 장을 올해의 팀 상위 팀에게 배정했다. 12월 31일 마지막 대회가 끝나면 한 해의 성적이 곧 다음 무대의 입장권이 된다. 소수점 넷째 자리에서 갈린 승부가 그대로 시즌의 이름이 되는 경기, 그것이 경쟁 바비큐의 문법이다.\n\n출처 : [KCBS 공식 홈페이지](https://www.kcbs.us/), [KCBS, Team of the Year Points](https://www.kcbs.us/toy_rankings.php), [The Smoke Sheet, American Royal 2026 결산](https://bbqnewsletter.substack.com/p/american-royal-world-series-of-barbecue-2026-recap), [KCBS, The Path to $1 Million Goes Through KCBS](https://kcbs.us/news_manager.php?page=17940)",
-  "en": "At the top of the Kansas City Barbeque Society (KCBS) 2026 Master Series Team of the Year standings is B's Que of Pennsylvania. Its total on the KCBS website in mid-December is 2,768 points. The season began on November 10, 2025, and ends on December 31, 2026.\n\nB's Que's fall will be remembered in numbers. In early October it beat 158 teams to win the American Royal Invitational with 709.6916 points, 0.0116 ahead of runner-up Munny's Stove. A week later it took second at the Jack Daniel's World Championship Invitational Barbecue in Lynchburg, Tennessee.\n\nThis year the standings weigh more than usual. KCBS has given five of its BBQ World Cup berths, for the $1 million contest in Las Vegas in April 2027, to the top Team of the Year finishers. When the last contest ends on December 31, a year's results become the ticket to the next stage. In competition barbecue, a contest decided in the fourth decimal place becomes the name of a season.\n\nSource: [KCBS 공식 홈페이지](https://www.kcbs.us/), [KCBS, Team of the Year Points](https://www.kcbs.us/toy_rankings.php), [The Smoke Sheet, American Royal 2026 결산](https://bbqnewsletter.substack.com/p/american-royal-world-series-of-barbecue-2026-recap), [KCBS, The Path to $1 Million Goes Through KCBS](https://kcbs.us/news_manager.php?page=17940)"
- },
- "sources": [
-  {
-   "name": "KCBS 공식 홈페이지",
-   "url": "https://www.kcbs.us/"
+  "section": "world-barbecue-news",
+  "id": "wbn-toy",
+  "date": "2026-12-16",
+  "image": "",
+  "link": "",
+  "source": "IOBSF",
+  "category": "대회",
+  "title": {
+    "ko": "B's Que, KCBS 올해의 팀 경쟁 선두로 연말을 맞다",
+    "en": "B's Que heads into year-end leading the KCBS Team of the Year race",
+    "ja": "B's Que、KCBS今年のチーム争いの先頭で年末を迎える",
+    "zh": "B's Que领跑KCBS年度团队积分榜迎接年末"
   },
-  {
-   "name": "KCBS, Team of the Year Points",
-   "url": "https://www.kcbs.us/toy_rankings.php"
+  "summary": {
+    "ko": "캔자스시티 바비큐 협회(Kansas City Barbeque Society, KCBS)의 2026 마스터스 시리즈(Master Series) 올해의 팀(Team of the Year) 순위표 맨 위에는 펜실베이니아(Pennsylvania)의 B's Que가 있다. 12월 중순 KCBS 공식 홈페이지에 게시된 누적 점수는 2768점이다.",
+    "en": "At the top of the Kansas City Barbeque Society (KCBS) 2026 Master Series Team of the Year standings is B's Que of Pennsylvania. Its total on the KCBS website in mid-December is 2,768 points.",
+    "ja": "カンザスシティ・バーベキュー協会（Kansas City Barbeque Society、KCBS）の2026マスターズシリーズ（Master Series）今年のチーム（Team of the Year）順位表の最上位には、ペンシルベニア（Pennsylvania）のB's Queがいる。12月中旬にKCBS公式ホームページに掲載された累積ポイントは2768点である。",
+    "zh": "堪萨斯城烧烤协会（Kansas City Barbeque Society，KCBS）2026大师系列赛（Master Series）年度团队（Team of the Year）积分榜的榜首是来自宾夕法尼亚（Pennsylvania）的B's Que。12月中旬在KCBS官方网站上发布的累计积分为2768分。"
   },
-  {
-   "name": "The Smoke Sheet, American Royal 2026 결산",
-   "url": "https://bbqnewsletter.substack.com/p/american-royal-world-series-of-barbecue-2026-recap"
+  "body": {
+    "ko": "캔자스시티 바비큐 협회(Kansas City Barbeque Society, KCBS)의 2026 마스터스 시리즈(Master Series) 올해의 팀(Team of the Year) 순위표 맨 위에는 펜실베이니아(Pennsylvania)의 B's Que가 있다. 12월 중순 KCBS 공식 홈페이지에 게시된 누적 점수는 2768점이다. 이번 시즌은 2025년 11월 10일에 시작해 2026년 12월 31일에 끝난다.\n\nB's Que의 가을은 숫자로 기억될 만하다. 10월 초 아메리칸 로열(American Royal) 인비테이셔널에서 158개 팀을 제치고 709.6916점으로 그랜드 챔피언에 올랐다. 2위 머니스 스토브(Munny's Stove)와의 차이는 0.0116점이었다. 한 주 뒤 테네시(Tennessee) 린치버그(Lynchburg)의 잭 다니엘 월드 챔피언십 인비테이셔널(Jack Daniel's World Championship Invitational Barbecue)에서도 준우승을 차지했다.\n\n올해 순위표의 무게는 예년과 다르다. KCBS는 2027년 4월 라스베이거스(Las Vegas)에서 열리는 상금 100만 달러의 BBQ 월드컵(BBQ World Cup) 출전권 가운데 다섯 장을 올해의 팀 상위 팀에게 배정했다. 12월 31일 마지막 대회가 끝나면 한 해의 성적이 곧 다음 무대의 입장권이 된다. 소수점 넷째 자리에서 갈린 승부가 그대로 시즌의 이름이 되는 경기, 그것이 경쟁 바비큐의 문법이다.\n\n출처 : [KCBS 공식 홈페이지](https://www.kcbs.us/), [KCBS, Team of the Year Points](https://www.kcbs.us/toy_rankings.php), [The Smoke Sheet, American Royal 2026 결산](https://bbqnewsletter.substack.com/p/american-royal-world-series-of-barbecue-2026-recap), [KCBS, The Path to $1 Million Goes Through KCBS](https://kcbs.us/news_manager.php?page=17940)",
+    "en": "At the top of the Kansas City Barbeque Society (KCBS) 2026 Master Series Team of the Year standings is B's Que of Pennsylvania. Its total on the KCBS website in mid-December is 2,768 points. The season began on November 10, 2025, and ends on December 31, 2026.\n\nB's Que's fall will be remembered in numbers. In early October it beat 158 teams to win the American Royal Invitational with 709.6916 points, 0.0116 ahead of runner-up Munny's Stove. A week later it took second at the Jack Daniel's World Championship Invitational Barbecue in Lynchburg, Tennessee.\n\nThis year the standings weigh more than usual. KCBS has given five of its BBQ World Cup berths, for the $1 million contest in Las Vegas in April 2027, to the top Team of the Year finishers. When the last contest ends on December 31, a year's results become the ticket to the next stage. In competition barbecue, a contest decided in the fourth decimal place becomes the name of a season.\n\nSource: [KCBS 공식 홈페이지](https://www.kcbs.us/), [KCBS, Team of the Year Points](https://www.kcbs.us/toy_rankings.php), [The Smoke Sheet, American Royal 2026 결산](https://bbqnewsletter.substack.com/p/american-royal-world-series-of-barbecue-2026-recap), [KCBS, The Path to $1 Million Goes Through KCBS](https://kcbs.us/news_manager.php?page=17940)",
+    "ja": "カンザスシティ・バーベキュー協会（Kansas City Barbeque Society、KCBS）の2026マスターズシリーズ（Master Series）今年のチーム（Team of the Year）順位表の最上位には、ペンシルベニア（Pennsylvania）のB's Queがいる。12月中旬にKCBS公式ホームページに掲載された累積ポイントは2768点である。今シーズンは2025年11月10日に始まり、2026年12月31日に終わる。\n\nB's Queの秋は数字で記憶されるに値する。10月初めのアメリカン・ロイヤル（American Royal）インビテーショナルで158チームを抑えて709.6916点でグランドチャンピオンに輝いた。2位のモニーズ・ストーブ（Munny's Stove）との差は0.0116点であった。1週間後、テネシー（Tennessee）リンチバーグ（Lynchburg）のジャックダニエル・ワールドチャンピオンシップ・インビテーショナル・バーベキュー（Jack Daniel's World Championship Invitational Barbecue）でも準優勝を占めた。\n\n今年の順位表の重みは例年とは異なる。KCBSは2027年4月にラスベガス（Las Vegas）で開催される賞金100万ドルのBBQワールドカップ（BBQ World Cup）出場権のうち5枚今年のチームの上位チームに割り当てた。12月31日に最後の大会が終われば、一年の成績がそのまま次の舞台の入場券となる。小数点第4位で分かれた勝負がそのままシーズンの名前になる競技、それが競技バーベキューの文法である。\n\n出典：[KCBS公式ホームページ](https://www.kcbs.us/), [KCBS、Team of the Year Points](https://www.kcbs.us/toy_rankings.php), [The Smoke Sheet、American Royal 2026決算](https://bbqnewsletter.substack.com/p/american-royal-world-series-of-barbecue-2026-recap), [KCBS、The Path to $1 Million Goes Through KCBS](https://kcbs.us/news_manager.php?page=17940)",
+    "zh": "堪萨斯城烧烤协会（Kansas City Barbeque Society，KCBS）2026大师系列赛（Master Series）年度团队（Team of the Year）积分榜的榜首是来自宾夕法尼亚（Pennsylvania）的B's Que。12月中旬在KCBS官方网站上发布的累计积分为2768分。本赛季始于2025年11月10日，于2026年12月31日结束。\n\nB's Que的秋天值得用数字来铭记。10月初，它在美国皇家（American Royal）邀请赛中击败158支队伍，以709.6916分夺得全场总冠军（Grand Champion）。与第二名莫尼炉具（Munny's Stove）的差距为0.0116分。一周后，它又在田纳西（Tennessee）林奇堡（Lynchburg）的杰克丹尼世界锦标赛邀请烧烤（Jack Daniel's World Championship Invitational Barbecue）中获得亚军。\n\n今年积分榜的分量不同于往年。KCBS将2027年4月在拉斯维加斯（Las Vegas）举办的奖金为100万美元的BBQ世界杯（BBQ World Cup）参赛资格中的五个名额分配给了年度团队的领先队伍。12月31日最后一场比赛结束后，一年的成绩便直接成为通往下一舞台的门票。在小数点后第四位分出胜负的较量直接定义了一个赛季的名称，这就是竞技烧烤的语法。\n\n来源：[KCBS官方网站](https://www.kcbs.us/), [KCBS、Team of the Year Points](https://www.kcbs.us/toy_rankings.php), [The Smoke Sheet、American Royal 2026结算](https://bbqnewsletter.substack.com/p/american-royal-world-series-of-barbecue-2026-recap), [KCBS、The Path to $1 Million Goes Through KCBS](https://kcbs.us/news_manager.php?page=17940)"
   },
-  {
-   "name": "KCBS, The Path to $1 Million Goes Through KCBS",
-   "url": "https://kcbs.us/news_manager.php?page=17940"
-  }
- ]
+  "sources": [
+    {
+      "name": "KCBS 공식 홈페이지",
+      "url": "https://www.kcbs.us/"
+    },
+    {
+      "name": "KCBS, Team of the Year Points",
+      "url": "https://www.kcbs.us/toy_rankings.php"
+    },
+    {
+      "name": "The Smoke Sheet, American Royal 2026 결산",
+      "url": "https://bbqnewsletter.substack.com/p/american-royal-world-series-of-barbecue-2026-recap"
+    },
+    {
+      "name": "KCBS, The Path to $1 Million Goes Through KCBS",
+      "url": "https://kcbs.us/news_manager.php?page=17940"
+    }
+  ]
 }

@@ -1,27 +1,33 @@
 {
- "section": "world-barbecue-news",
- "id": "wbn-sami",
- "date": "2026-12-16",
- "image": "",
- "link": "",
- "source": "IOBSF",
- "category": "연구",
- "title": {
-  "ko": "북극 천막의 연기를 재다, 사미족 순록 훈연의 안전성 연구",
-  "en": "Measuring the smoke of an Arctic tent: a study of Sámi reindeer smoking"
- },
- "summary": {
-  "ko": "노르웨이 북극대학교(UiT The Arctic University of Norway)의 키아 크라루프 한센(Kia Krarup Hansen)이 사미(Sámi)족의 전통 순록 고기 훈연을 다룬 박사 논문 「라부의 연기 속에서(In the smoke of the lávvu)」를 내놓았다. 라부(lávvu)는 사미족이 쓰는 원뿔형 천막이다.",
-  "en": "Kia Krarup Hansen of UiT The Arctic University of Norway has completed a doctoral thesis, In the smoke of the lávvu, on the traditional smoking of reindeer meat by the Sámi. The lávvu is the conical tent used by the Sámi."
- },
- "body": {
-  "ko": "노르웨이 북극대학교(UiT The Arctic University of Norway)의 키아 크라루프 한센(Kia Krarup Hansen)이 사미(Sámi)족의 전통 순록 고기 훈연을 다룬 박사 논문 「라부의 연기 속에서(In the smoke of the lávvu)」를 내놓았다. 라부(lávvu)는 사미족이 쓰는 원뿔형 천막이다. 연구에는 국제순록사육센터(International Centre for Reindeer Husbandry, ICR)와 사미대학(Sámi University College)의 리에브단(RIEVDAN) 프로젝트가 함께했다.\n\n결과는 전통을 지키려는 이들에게 반가운 쪽이다. 천막 안에서 전통 방식으로 훈연한 순록 고기 대부분은 유해 화합물 수치가 유럽연합(EU) 안전 기준 안에 있었다. 다만 순록 지방을 훈연하거나 자작나무 잔가지를 땔감으로 쓰면 수치가 올라갔다. 기름기 적은 살코기를 자작나무 통나무나 버드나무로 훈연하면 수치가 크게 낮아졌다.\n\n연구진은 훈연한 순록 지방을 피하라고 권고했다. 수천 년을 이어 온 연기의 지혜가 실험실의 언어로 다시 번역된 사례다. 나무를 고르는 손의 감각이 곧 안전의 기준이었다는 사실을, 북극의 천막은 오래전부터 알고 있었다.\n\n출처 : [International Centre for Reindeer Husbandry](https://reindeerherding.org/news/478-study-reveals-how-traditional-sami-reindeer-meat-smoking-can-be-made-safer)",
-  "en": "Kia Krarup Hansen of UiT The Arctic University of Norway has completed a doctoral thesis, In the smoke of the lávvu, on the traditional smoking of reindeer meat by the Sámi. The lávvu is the conical tent used by the Sámi. The International Centre for Reindeer Husbandry (ICR) and the RIEVDAN project of Sámi University College took part in the research.\n\nThe results favor those who keep the tradition. Most reindeer meat smoked in the traditional way inside the tent had levels of harmful compounds within European Union (EU) safety limits. Smoking reindeer fat or burning birch twigs raised the levels. Smoking lean meat over birch logs or willow lowered them markedly.\n\nThe researchers advise avoiding smoked reindeer fat. It is a case of thousands of years of smoke wisdom translated anew into the language of the laboratory. The Arctic tent had long known that the hand's sense in choosing wood was itself the standard of safety.\n\nSource: [International Centre for Reindeer Husbandry](https://reindeerherding.org/news/478-study-reveals-how-traditional-sami-reindeer-meat-smoking-can-be-made-safer)"
- },
- "sources": [
-  {
-   "name": "International Centre for Reindeer Husbandry",
-   "url": "https://reindeerherding.org/news/478-study-reveals-how-traditional-sami-reindeer-meat-smoking-can-be-made-safer"
-  }
- ]
+  "section": "world-barbecue-news",
+  "id": "wbn-sami",
+  "date": "2026-12-16",
+  "image": "",
+  "link": "",
+  "source": "IOBSF",
+  "category": "연구",
+  "title": {
+    "ko": "북극 천막의 연기를 재다, 사미족 순록 훈연의 안전성 연구",
+    "en": "Measuring the smoke of an Arctic tent: a study of Sámi reindeer smoking",
+    "ja": "北極の天幕の煙を測る、サーミ族のトナカイ燻製の安全性研究",
+    "zh": "测量北极帐篷里的烟雾：萨米族驯鹿熏制安全性研究"
+  },
+  "summary": {
+    "ko": "노르웨이 북극대학교(UiT The Arctic University of Norway)의 키아 크라루프 한센(Kia Krarup Hansen)이 사미(Sámi)족의 전통 순록 고기 훈연을 다룬 박사 논문 「라부의 연기 속에서(In the smoke of the lávvu)」를 내놓았다. 라부(lávvu)는 사미족이 쓰는 원뿔형 천막이다.",
+    "en": "Kia Krarup Hansen of UiT The Arctic University of Norway has completed a doctoral thesis, In the smoke of the lávvu, on the traditional smoking of reindeer meat by the Sámi. The lávvu is the conical tent used by the Sámi.",
+    "ja": "ノルウェーのトロムソ大学（UiT The Arctic University of Norway）のキア・クラルプ・ハンセン（Kia Krarup Hansen）が、サーミ（Sámi）族の伝統的なトナカイ肉の燻製を扱った博士論文「ラヴヴの煙の中で（In the smoke of the lávvu）」を発表した。ラヴヴ（lávvu）はサーミ族が使用する円錐形の天幕である。",
+    "zh": "挪威北极大学（UiT The Arctic University of Norway）的基亚·克拉鲁普·汉森（Kia Krarup Hansen）发表了一篇关于萨米（Sámi）族传统驯鹿肉熏制的博士论文《在拉武的烟雾中（In the smoke of the lávvu）》。拉武（lávvu）是萨米族使用的圆锥形帐篷。"
+  },
+  "body": {
+    "ko": "노르웨이 북극대학교(UiT The Arctic University of Norway)의 키아 크라루프 한센(Kia Krarup Hansen)이 사미(Sámi)족의 전통 순록 고기 훈연을 다룬 박사 논문 「라부의 연기 속에서(In the smoke of the lávvu)」를 내놓았다. 라부(lávvu)는 사미족이 쓰는 원뿔형 천막이다. 연구에는 국제순록사육센터(International Centre for Reindeer Husbandry, ICR)와 사미대학(Sámi University College)의 리에브단(RIEVDAN) 프로젝트가 함께했다.\n\n결과는 전통을 지키려는 이들에게 반가운 쪽이다. 천막 안에서 전통 방식으로 훈연한 순록 고기 대부분은 유해 화합물 수치가 유럽연합(EU) 안전 기준 안에 있었다. 다만 순록 지방을 훈연하거나 자작나무 잔가지를 땔감으로 쓰면 수치가 올라갔다. 기름기 적은 살코기를 자작나무 통나무나 버드나무로 훈연하면 수치가 크게 낮아졌다.\n\n연구진은 훈연한 순록 지방을 피하라고 권고했다. 수천 년을 이어 온 연기의 지혜가 실험실의 언어로 다시 번역된 사례다. 나무를 고르는 손의 감각이 곧 안전의 기준이었다는 사실을, 북극의 천막은 오래전부터 알고 있었다.\n\n출처 : [International Centre for Reindeer Husbandry](https://reindeerherding.org/news/478-study-reveals-how-traditional-sami-reindeer-meat-smoking-can-be-made-safer)",
+    "en": "Kia Krarup Hansen of UiT The Arctic University of Norway has completed a doctoral thesis, In the smoke of the lávvu, on the traditional smoking of reindeer meat by the Sámi. The lávvu is the conical tent used by the Sámi. The International Centre for Reindeer Husbandry (ICR) and the RIEVDAN project of Sámi University College took part in the research.\n\nThe results favor those who keep the tradition. Most reindeer meat smoked in the traditional way inside the tent had levels of harmful compounds within European Union (EU) safety limits. Smoking reindeer fat or burning birch twigs raised the levels. Smoking lean meat over birch logs or willow lowered them markedly.\n\nThe researchers advise avoiding smoked reindeer fat. It is a case of thousands of years of smoke wisdom translated anew into the language of the laboratory. The Arctic tent had long known that the hand's sense in choosing wood was itself the standard of safety.\n\nSource: [International Centre for Reindeer Husbandry](https://reindeerherding.org/news/478-study-reveals-how-traditional-sami-reindeer-meat-smoking-can-be-made-safer)",
+    "ja": "ノルウェーのトロムソ大学（UiT The Arctic University of Norway）のキア・クラルプ・ハンセン（Kia Krarup Hansen）が、サーミ（Sámi）族の伝統的なトナカイ肉の燻製を扱った博士論文「ラヴヴの煙の中で（In the smoke of the lávvu）」を発表した。ラヴヴ（lávvu）はサーミ族が使用する円錐形の天幕である。研究には国際トナカイ飼育者センター（International Centre for Reindeer Husbandry, ICR）とサーミ大学（Sámi University College）のリエヴダン（RIEVDAN）プロジェクトが参加した。\n\n結果は伝統を守ろうとする人々に歓迎されるものである。天幕の中で伝統的な方法により燻製したトナカイ肉の大部分は、有害化合物の数値が欧州連合（EU）の安全基準内にあった。ただしトナカイの脂肪を燻製したり、白樺の小枝を燃料として使ったりすると数値が上昇した。脂身の少ない赤身肉を白樺の丸太や柳で燻製すると、数値が大きく低下した。\n\n研究チームは燻製したトナカイの脂肪を避けるよう勧告している。数千年にわたって受け継がれてきた煙の知恵が、実験室の言葉で再び翻訳された事例である。木を選ぶ手の感覚こそが安全の基準であったという事実を、北極の天幕は遥か昔から知っていた。\n\n出典：[International Centre for Reindeer Husbandry](https://reindeerherding.org/news/478-study-reveals-how-traditional-sami-reindeer-meat-smoking-can-be-made-safer)",
+    "zh": "挪威北极大学（UiT The Arctic University of Norway）的基亚·克拉鲁普·汉森（Kia Krarup Hansen）发表了一篇关于萨米（Sámi）族传统驯鹿肉熏制的博士论文《在拉武的烟雾中（In the smoke of the lávvu）》。拉武（lávvu）是萨米族使用的圆锥形帐篷。国际驯鹿养殖中心（International Centre for Reindeer Husbandry, ICR）和萨米大学（Sámi University College）的里耶夫丹（RIEVDAN）项目参与了这项研究。\n\n研究结果对于那些守护传统的人来说是个好消息。在帐篷内用传统方法熏制的绝大多数驯鹿肉，其有害化合物含量均在欧洲联盟（EU）的安全标准之内。不过，熏制驯鹿脂肪或使用桦树细枝作为燃料会使含量上升。用桦树原木或柳木熏制瘦肉则会使含量显著下降。\n\n研究人员建议避免食用熏制的驯鹿脂肪。这是一个将延续数千年的烟熏智慧用实验室语言重新翻译的案例。北极的帐篷早在很久以前就知道，挑选木材的手感本身就是安全的标准。\n\n来源：[International Centre for Reindeer Husbandry](https://reindeerherding.org/news/478-study-reveals-how-traditional-sami-reindeer-meat-smoking-can-be-made-safer)"
+  },
+  "sources": [
+    {
+      "name": "International Centre for Reindeer Husbandry",
+      "url": "https://reindeerherding.org/news/478-study-reveals-how-traditional-sami-reindeer-meat-smoking-can-be-made-safer"
+    }
+  ]
 }

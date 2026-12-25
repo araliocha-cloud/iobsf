@@ -1,31 +1,37 @@
 {
- "section": "world-barbecue-news",
- "id": "wbn-wfc",
- "date": "2026-12-16",
- "image": "",
- "link": "",
- "source": "IOBSF",
- "category": "대회",
- "title": {
-  "ko": "세계음식선수권 바비큐 부문, 인디애나의 '스모킹 패스터'가 가져가다",
-  "en": "World Food Championships barbecue title goes to Indiana's Smoking Pastor"
- },
- "summary": {
-  "ko": "2026 세계음식선수권(World Food Championships)이 10월 15일부터 18일까지 인디애나폴리스(Indianapolis)의 인디애나 주 박람회장에서 열렸다. 미국 35개 주 이상, 14개국에서 400여 팀이 10개 부문에 출전했다.",
-  "en": "The 2026 World Food Championships were held October 15 to 18 at the Indiana State Fairgrounds in Indianapolis. About 400 teams from more than 35 states and 14 countries competed in ten categories."
- },
- "body": {
-  "ko": "2026 세계음식선수권(World Food Championships)이 10월 15일부터 18일까지 인디애나폴리스(Indianapolis)의 인디애나 주 박람회장에서 열렸다. 미국 35개 주 이상, 14개국에서 400여 팀이 10개 부문에 출전했다.\n\n바비큐 부문 세계 챔피언은 인디애나주 카멀(Carmel)의 조던 데이비스(Jordan Davis)다. 현지에서는 '스모킹 패스터(Smoking Pastor)'라는 별명으로 통한다. 목회자의 이름에 연기가 붙은 별명이 묘하게 어울린다. 고대의 제단에서 피어오르던 번제(燔祭)의 연기를 떠올리게 하기 때문이다.\n\n부문별 우승자는 2027년 봄 열리는 파이널 테이블(Final Table)에 진출해 종합 세계 음식 챔피언 자리를 다툰다. 대회 전체 상금은 40만 달러를 넘는다.\n\n출처 : [Morning Ag Clips](https://www.morningagclips.com/indianapolis-celebrates-hometown-world-chef-champion-world-barbecue-champion/), [AgriNews](https://www.agrinews-pubs.com/features/2026/11/06/indiana-chefs-win-top-honors-at-world-food-championships/)",
-  "en": "The 2026 World Food Championships were held October 15 to 18 at the Indiana State Fairgrounds in Indianapolis. About 400 teams from more than 35 states and 14 countries competed in ten categories.\n\nThe world barbecue champion is Jordan Davis of Carmel, Indiana, known locally as the Smoking Pastor. A nickname that joins smoke to a pastor fits strangely well, for it recalls the smoke that once rose from the burnt offerings (燔祭) of ancient altars.\n\nCategory winners advance to the Final Table in spring 2027 to compete for the overall World Food Champion title. The total purse of the event exceeds $400,000.\n\nSource: [Morning Ag Clips](https://www.morningagclips.com/indianapolis-celebrates-hometown-world-chef-champion-world-barbecue-champion/), [AgriNews](https://www.agrinews-pubs.com/features/2026/11/06/indiana-chefs-win-top-honors-at-world-food-championships/)"
- },
- "sources": [
-  {
-   "name": "Morning Ag Clips",
-   "url": "https://www.morningagclips.com/indianapolis-celebrates-hometown-world-chef-champion-world-barbecue-champion/"
+  "section": "world-barbecue-news",
+  "id": "wbn-wfc",
+  "date": "2026-12-16",
+  "image": "",
+  "link": "",
+  "source": "IOBSF",
+  "category": "대회",
+  "title": {
+    "ko": "세계음식선수권 바비큐 부문, 인디애나의 '스모킹 패스터'가 가져가다",
+    "en": "World Food Championships barbecue title goes to Indiana's Smoking Pastor",
+    "ja": "世界料理選手権バーベキュー部門、インディアナの「スモッキング・パストール」が獲得",
+    "zh": "世界食品锦标赛烧烤组桂冠被印第安纳州的“烟熏牧师”摘得"
   },
-  {
-   "name": "AgriNews",
-   "url": "https://www.agrinews-pubs.com/features/2026/11/06/indiana-chefs-win-top-honors-at-world-food-championships/"
-  }
- ]
+  "summary": {
+    "ko": "2026 세계음식선수권(World Food Championships)이 10월 15일부터 18일까지 인디애나폴리스(Indianapolis)의 인디애나 주 박람회장에서 열렸다. 미국 35개 주 이상, 14개국에서 400여 팀이 10개 부문에 출전했다.",
+    "en": "The 2026 World Food Championships were held October 15 to 18 at the Indiana State Fairgrounds in Indianapolis. About 400 teams from more than 35 states and 14 countries competed in ten categories.",
+    "ja": "2026年世界料理選手権（World Food Championships）が10月15日から18日までインディアナポリス（Indianapolis）のインディアナ州立フェアグラウンズで開催された。米国35州以上、14カ国から400余りのチームが10部門に出場した。",
+    "zh": "2026年世界食品锦标赛（World Food Championships）于10月15日至18日在印第安纳波利斯（Indianapolis）的印第安纳州集市广场举行。来自美国35个以上州和14个国家的400多支队伍参加了10个组别的比赛。"
+  },
+  "body": {
+    "ko": "2026 세계음식선수권(World Food Championships)이 10월 15일부터 18일까지 인디애나폴리스(Indianapolis)의 인디애나 주 박람회장에서 열렸다. 미국 35개 주 이상, 14개국에서 400여 팀이 10개 부문에 출전했다.\n\n바비큐 부문 세계 챔피언은 인디애나주 카멀(Carmel)의 조던 데이비스(Jordan Davis)다. 현지에서는 '스모킹 패스터(Smoking Pastor)'라는 별명으로 통한다. 목회자의 이름에 연기가 붙은 별명이 묘하게 어울린다. 고대의 제단에서 피어오르던 번제(燔祭)의 연기를 떠올리게 하기 때문이다.\n\n부문별 우승자는 2027년 봄 열리는 파이널 테이블(Final Table)에 진출해 종합 세계 음식 챔피언 자리를 다툰다. 대회 전체 상금은 40만 달러를 넘는다.\n\n출처 : [Morning Ag Clips](https://www.morningagclips.com/indianapolis-celebrates-hometown-world-chef-champion-world-barbecue-champion/), [AgriNews](https://www.agrinews-pubs.com/features/2026/11/06/indiana-chefs-win-top-honors-at-world-food-championships/)",
+    "en": "The 2026 World Food Championships were held October 15 to 18 at the Indiana State Fairgrounds in Indianapolis. About 400 teams from more than 35 states and 14 countries competed in ten categories.\n\nThe world barbecue champion is Jordan Davis of Carmel, Indiana, known locally as the Smoking Pastor. A nickname that joins smoke to a pastor fits strangely well, for it recalls the smoke that once rose from the burnt offerings (燔祭) of ancient altars.\n\nCategory winners advance to the Final Table in spring 2027 to compete for the overall World Food Champion title. The total purse of the event exceeds $400,000.\n\nSource: [Morning Ag Clips](https://www.morningagclips.com/indianapolis-celebrates-hometown-world-chef-champion-world-barbecue-champion/), [AgriNews](https://www.agrinews-pubs.com/features/2026/11/06/indiana-chefs-win-top-honors-at-world-food-championships/)",
+    "ja": "2026年世界料理選手権（World Food Championships）が10月15日から18日までインディアナポリス（Indianapolis）のインディアナ州立フェアグラウンズで開催された。米国35州以上、14カ国から400余りのチームが10部門に出場した。\n\nバーベキュー部門の世界王者はインディアナ州カーメル（Carmel）のジョーダン・デイビス（Jordan Davis）である。現地では「スモッキング・パストール（Smoking Pastor）」という愛称で通っている。牧師の名前に煙が結びついたあだ名が妙に似合っている。古代の祭壇から立ち上っていた燔祭の煙を連想させるからだ。\n\n部門別優勝者は2027年春に開催されるファイナル・テーブル（Final Table）に進出し、総合世界料理王者の座を競い合う。大会全体の賞金総額は40万ドルを超える。\n\n出典：[Morning Ag Clips](https://www.morningagclips.com/indianapolis-celebrates-hometown-world-chef-champion-world-barbecue-champion/), [AgriNews](https://www.agrinews-pubs.com/features/2026/11/06/indiana-chefs-win-top-honors-at-world-food-championships/)",
+    "zh": "2026年世界食品锦标赛（World Food Championships）于10月15日至18日在印第安纳波利斯（Indianapolis）的印第安纳州集市广场举行。来自美国35个以上州和14个国家的400多支队伍参加了10个组别的比赛。\n\n烧烤组世界冠军是来自印第安纳州卡梅尔（Carmel）的乔丹·戴维斯（Jordan Davis）。当地人称他为“烟熏牧师（Smoking Pastor）”。这个将烟雾与牧师结合在一起的外号听起来分外契合，因为它会让人想起古代祭坛上曾经升起的燔祭烟雾。\n\n各组冠军将晋级2027年春季举行的决赛桌（Final Table），争夺综合世界食品冠军头衔。赛事的总奖金超过40万美元。\n\n来源：[Morning Ag Clips](https://www.morningagclips.com/indianapolis-celebrates-hometown-world-chef-champion-world-barbecue-champion/), [AgriNews](https://www.agrinews-pubs.com/features/2026/11/06/indiana-chefs-win-top-honors-at-world-food-championships/)"
+  },
+  "sources": [
+    {
+      "name": "Morning Ag Clips",
+      "url": "https://www.morningagclips.com/indianapolis-celebrates-hometown-world-chef-champion-world-barbecue-champion/"
+    },
+    {
+      "name": "AgriNews",
+      "url": "https://www.agrinews-pubs.com/features/2026/11/06/indiana-chefs-win-top-honors-at-world-food-championships/"
+    }
+  ]
 }

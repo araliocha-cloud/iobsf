@@ -1,31 +1,37 @@
 {
- "section": "world-barbecue-news",
- "id": "wbn-royal",
- "date": "2026-12-16",
- "image": "",
- "link": "",
- "source": "IOBSF",
- "category": "대회",
- "title": {
-  "ko": "아메리칸 로열, 새 캠퍼스에서 맞은 첫 가을",
-  "en": "The American Royal's first fall on its new campus"
- },
- "summary": {
-  "ko": "세계 최대 규모의 바비큐 대회로 꼽히는 아메리칸 로열 월드 시리즈 오브 바비큐(American Royal World Series of Barbecue)가 캔자스주 캔자스시티(Kansas City, Kansas)의 새 캠퍼스에 자리를 잡았다. 참가 팀들은 지난 10년 가까이 캔자스 스피드웨이(Kansas Speedway)에서 불을 피웠다.",
-  "en": "The American Royal World Series of Barbecue, counted among the largest barbecue contests in the world, has settled on its new campus in Kansas City, Kansas. For nearly ten years the teams had lit their fires at Kansas Speedway."
- },
- "body": {
-  "ko": "세계 최대 규모의 바비큐 대회로 꼽히는 아메리칸 로열 월드 시리즈 오브 바비큐(American Royal World Series of Barbecue)가 캔자스주 캔자스시티(Kansas City, Kansas)의 새 캠퍼스에 자리를 잡았다. 참가 팀들은 지난 10년 가까이 캔자스 스피드웨이(Kansas Speedway)에서 불을 피웠다.\n\n일요일에 열린 오픈 대회에는 360개 팀이 나섰다. 우승은 미주리주 리버티(Liberty, Missouri)의 스모키 베이스 바비큐(Smokey Bey's Barbecue)가 708.5600점으로 가져갔고, 팝 어 톱 쿠커스(Pop A Top Cookers)가 뒤를 이었다. 포키 버츠 BBQ(Porky Butts BBQ)는 인비테이셔널과 오픈 두 대회에서 모두 3위에 올랐다. 오픈 부문에는 11개국 22개 해외 팀이 참가했고, 크로아티아(Croatia)에서 온 아홉 살 두냐(Dunja)가 키즈 큐(Kids Que)에서 첫 우승을 맛봤다.\n\n대회 기간에는 바비큐 명예의 전당(Barbecue Hall of Fame) 2026년 헌액식도 열렸다. 캐리 브링글(Carey Bringle), 벤 랭(Ben Lang), 마크 램버트(Mark Lambert), 맬컴 리드(Malcom Reed)가 이름을 올렸다. 공로 부문에는 조지 '투츠' 캐스턴(George \"Toots\" Caston), 찰스 '찰리' 스테이미(Charles \"Charlie\" Stamey), 아서 와츠(Arthur Watts)가 헌액됐다. 대회는 자리를 옮겨도 명예의 계보는 끊기지 않는다.\n\n출처 : [The Smoke Sheet, The American Royal Settles Into Its New Home](https://bbqnewsletter.substack.com/p/american-royal-world-series-of-barbecue-2026-recap), [Kansas City Magazine](https://kansascitymag.com/the-winners-of-the-american-royal/)",
-  "en": "The American Royal World Series of Barbecue, counted among the largest barbecue contests in the world, has settled on its new campus in Kansas City, Kansas. For nearly ten years the teams had lit their fires at Kansas Speedway.\n\nSunday's Open drew 360 teams. Smokey Bey's Barbecue of Liberty, Missouri, won with 708.5600 points, followed by Pop A Top Cookers. Porky Butts BBQ finished third in both the Invitational and the Open. Twenty-two international teams from 11 countries entered the Open, and nine-year-old Dunja from Croatia won her first Kids Que.\n\nThe Barbecue Hall of Fame 2026 induction was held during the contest. Carey Bringle, Ben Lang, Mark Lambert and Malcom Reed were inducted, and George \"Toots\" Caston, Charles \"Charlie\" Stamey and Arthur Watts entered as legacy inductees. The contest has moved, but the line of honor runs unbroken.\n\nSource: [The Smoke Sheet, The American Royal Settles Into Its New Home](https://bbqnewsletter.substack.com/p/american-royal-world-series-of-barbecue-2026-recap), [Kansas City Magazine](https://kansascitymag.com/the-winners-of-the-american-royal/)"
- },
- "sources": [
-  {
-   "name": "The Smoke Sheet, The American Royal Settles Into Its New Home",
-   "url": "https://bbqnewsletter.substack.com/p/american-royal-world-series-of-barbecue-2026-recap"
+  "section": "world-barbecue-news",
+  "id": "wbn-royal",
+  "date": "2026-12-16",
+  "image": "",
+  "link": "",
+  "source": "IOBSF",
+  "category": "대회",
+  "title": {
+    "ko": "아메리칸 로열, 새 캠퍼스에서 맞은 첫 가을",
+    "en": "The American Royal's first fall on its new campus",
+    "ja": "アメリカン・ロイヤル、新キャンパスで迎えた初めての秋",
+    "zh": "美利坚皇家大赛在新校区迎来首个秋天"
   },
-  {
-   "name": "Kansas City Magazine",
-   "url": "https://kansascitymag.com/the-winners-of-the-american-royal/"
-  }
- ]
+  "summary": {
+    "ko": "세계 최대 규모의 바비큐 대회로 꼽히는 아메리칸 로열 월드 시리즈 오브 바비큐(American Royal World Series of Barbecue)가 캔자스주 캔자스시티(Kansas City, Kansas)의 새 캠퍼스에 자리를 잡았다. 참가 팀들은 지난 10년 가까이 캔자스 스피드웨이(Kansas Speedway)에서 불을 피웠다.",
+    "en": "The American Royal World Series of Barbecue, counted among the largest barbecue contests in the world, has settled on its new campus in Kansas City, Kansas. For nearly ten years the teams had lit their fires at Kansas Speedway.",
+    "ja": "世界最大規模のバーベキュー大会に数えられるアメリカン・ロイヤル・ワールド・シリーズ・オブ・バーベキュー（American Royal World Series of Barbecue）が、カンザス州カンザスシティ（Kansas City, Kansas）の新キャンパスに拠点を構えた。参加チームは過去10年近く、カンザス・スピードウェイ（Kansas Speedway）で火を焚いてきた。",
+    "zh": "被视为世界最大规模烧烤比赛的美利坚皇家世界烧烤大赛（American Royal World Series of Barbecue）已在堪萨斯州堪萨斯城（Kansas City, Kansas）的新校区落户。过去近十年来，参赛队伍一直在堪萨斯赛道（Kansas Speedway）点燃炉火。"
+  },
+  "body": {
+    "ko": "세계 최대 규모의 바비큐 대회로 꼽히는 아메리칸 로열 월드 시리즈 오브 바비큐(American Royal World Series of Barbecue)가 캔자스주 캔자스시티(Kansas City, Kansas)의 새 캠퍼스에 자리를 잡았다. 참가 팀들은 지난 10년 가까이 캔자스 스피드웨이(Kansas Speedway)에서 불을 피웠다.\n\n일요일에 열린 오픈 대회에는 360개 팀이 나섰다. 우승은 미주리주 리버티(Liberty, Missouri)의 스모키 베이스 바비큐(Smokey Bey's Barbecue)가 708.5600점으로 가져갔고, 팝 어 톱 쿠커스(Pop A Top Cookers)가 뒤를 이었다. 포키 버츠 BBQ(Porky Butts BBQ)는 인비테이셔널과 오픈 두 대회에서 모두 3위에 올랐다. 오픈 부문에는 11개국 22개 해외 팀이 참가했고, 크로아티아(Croatia)에서 온 아홉 살 두냐(Dunja)가 키즈 큐(Kids Que)에서 첫 우승을 맛봤다.\n\n대회 기간에는 바비큐 명예의 전당(Barbecue Hall of Fame) 2026년 헌액식도 열렸다. 캐리 브링글(Carey Bringle), 벤 랭(Ben Lang), 마크 램버트(Mark Lambert), 맬컴 리드(Malcom Reed)가 이름을 올렸다. 공로 부문에는 조지 '투츠' 캐스턴(George \"Toots\" Caston), 찰스 '찰리' 스테이미(Charles \"Charlie\" Stamey), 아서 와츠(Arthur Watts)가 헌액됐다. 대회는 자리를 옮겨도 명예의 계보는 끊기지 않는다.\n\n출처 : [The Smoke Sheet, The American Royal Settles Into Its New Home](https://bbqnewsletter.substack.com/p/american-royal-world-series-of-barbecue-2026-recap), [Kansas City Magazine](https://kansascitymag.com/the-winners-of-the-american-royal/)",
+    "en": "The American Royal World Series of Barbecue, counted among the largest barbecue contests in the world, has settled on its new campus in Kansas City, Kansas. For nearly ten years the teams had lit their fires at Kansas Speedway.\n\nSunday's Open drew 360 teams. Smokey Bey's Barbecue of Liberty, Missouri, won with 708.5600 points, followed by Pop A Top Cookers. Porky Butts BBQ finished third in both the Invitational and the Open. Twenty-two international teams from 11 countries entered the Open, and nine-year-old Dunja from Croatia won her first Kids Que.\n\nThe Barbecue Hall of Fame 2026 induction was held during the contest. Carey Bringle, Ben Lang, Mark Lambert and Malcom Reed were inducted, and George \"Toots\" Caston, Charles \"Charlie\" Stamey and Arthur Watts entered as legacy inductees. The contest has moved, but the line of honor runs unbroken.\n\nSource: [The Smoke Sheet, The American Royal Settles Into Its New Home](https://bbqnewsletter.substack.com/p/american-royal-world-series-of-barbecue-2026-recap), [Kansas City Magazine](https://kansascitymag.com/the-winners-of-the-american-royal/)",
+    "ja": "世界最大規模のバーベキュー大会に数えられるアメリカン・ロイヤル・ワールド・シリーズ・オブ・バーベキュー（American Royal World Series of Barbecue）が、カンザス州カンザスシティ（Kansas City, Kansas）の新キャンパスに拠点を構えた。参加チームは過去10年近く、カンザス・スピードウェイ（Kansas Speedway）で火を焚いてきた。\n\n日曜日に行われたオープン大会には360チームが参戦した。優勝はミズーリ州リバティ（Liberty, Missouri）のスモキ・ベイズ・バーベキュー（Smokey Bey's Barbecue）が708.5600点で獲得し、ポップ・ア・トップ・クッカーズ（Pop A Top Cookers）がそれに続いた。ポーキー・バッツ・BBQ（Porky Butts BBQ）はインビテーショナルとオープンの両大会でともに3位に入った。オープン部門には11カ国から22の海外チームが参加し、クロアチア（Croatia）から来た9歳のドゥニャ（Dunja）がキッズ・キュー（Kids Que）で初優勝を味わった。\n\n大会期間中にはバーベキュー名誉の殿堂（Barbecue Hall of Fame）2026年殿堂入り式典も開催された。キャリー・ブリングル（Carey Bringle）、ベン・ラン（Ben Lang）、マーク・ランバート（Mark Lambert）、マルコム・リード（Malcom Reed）が名を連ねた。功労部門にはジョージ・“トゥッツ”・カストン（George \"Toots\" Caston）、チャールズ・“チャーリー”・ステイミー（Charles \"Charlie\" Stamey）、アーサー・ワッツ（Arthur Watts）が選出された。大会は場所を移しても名誉の系譜は途切れない。\n\n出典：[The Smoke Sheet, The American Royal Settles Into Its New Home](https://bbqnewsletter.substack.com/p/american-royal-world-series-of-barbecue-2026-recap), [Kansas City Magazine](https://kansascitymag.com/the-winners-of-the-american-royal/)",
+    "zh": "被视为世界最大规模烧烤比赛的美利坚皇家世界烧烤大赛（American Royal World Series of Barbecue）已在堪萨斯州堪萨斯城（Kansas City, Kansas）的新校区落户。过去近十年来，参赛队伍一直在堪萨斯赛道（Kansas Speedway）点燃炉火。\n\n周日举行的公开赛吸引了360支队伍参赛。来自密苏里州利伯蒂（Liberty, Missouri）的斯莫基贝伊斯烧烤（Smokey Bey's Barbecue）以708.5600分夺得冠军，爆顶炊具队（Pop A Top Cookers）紧随其后。小猪屁股烧烤（Porky Butts BBQ）在邀请赛和公开赛两项比赛中均获得第三名。公开赛有来自11个国家的22支国际队伍参加，来自克罗地亚（Croatia）的九岁女孩杜尼亚（Dunja）在少儿烧烤（Kids Que）中赢得了她的首个冠军。\n\n比赛期间还举行了烧烤名人堂（Barbecue Hall of Fame）2026年的入选仪式。凯里·布林格（Carey Bringle）、本·朗（Ben Lang）、马克·兰伯特（Mark Lambert）和马尔科姆·里德（Malcom Reed）榜上有名。在功勋类别中，乔治·“图茨”·卡斯顿（George \"Toots\" Caston）、查尔斯·“查理”·斯泰米（Charles \"Charlie\" Stamey）和亚瑟·瓦茨（Arthur Watts）得以入选。比赛虽然换了场地，但荣誉的脉络从未中断。\n\n来源：[The Smoke Sheet, The American Royal Settles Into Its New Home](https://bbqnewsletter.substack.com/p/american-royal-world-series-of-barbecue-2026-recap), [Kansas City Magazine](https://kansascitymag.com/the-winners-of-the-american-royal/)"
+  },
+  "sources": [
+    {
+      "name": "The Smoke Sheet, The American Royal Settles Into Its New Home",
+      "url": "https://bbqnewsletter.substack.com/p/american-royal-world-series-of-barbecue-2026-recap"
+    },
+    {
+      "name": "Kansas City Magazine",
+      "url": "https://kansascitymag.com/the-winners-of-the-american-royal/"
+    }
+  ]
 }
