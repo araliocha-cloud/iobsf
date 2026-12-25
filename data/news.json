@@ -133,6 +133,32 @@
       },
       "posts": [
         {
+          "id": "wbn-lamberts2",
+          "date": "2026-12-25",
+          "image": "",
+          "link": "",
+          "source": "IOBSF",
+          "category": "산업",
+          "title": {
+            "ko": "오스틴 '램버츠 다운타운 바비큐', 연말 휴업 뒤 2027년 봄 '램버츠 2.0'으로 재개장",
+            "en": "Austin's Lamberts Downtown Barbecue closes at year's end, returns in spring 2027 as Lamberts 2.0"
+          },
+          "summary": {
+            "ko": "오스틴의 램버츠 다운타운 바비큐가 12월 31일 영업을 마치고 몇 달 문을 닫는다. 셰프 닉 어븐이 새 메뉴를 포함한 개편을 이끌고, 2027년 봄 '램버츠 2.0'으로 다시 문을 연다.",
+            "en": "Lamberts Downtown Barbecue in Austin closes after December 31 for a few months. Chef Nick Erven leads a revamp with a new menu, and it reopens in spring 2027 as Lamberts 2.0."
+          },
+          "body": {
+            "ko": "미국 텍사스 오스틴(Austin) 도심의 바비큐 식당 램버츠 다운타운 바비큐(Lamberts Downtown Barbecue)가 2026년 12월 31일 영업을 끝으로 몇 달 동안 문을 닫는다. 오스틴 비즈니스 저널(Austin Business Journal)이 12월 24일 전한 소식이다.\n\n램버츠는 문을 연 지 약 20년 된 식당이다. 운영사는 MML 호스피탤리티(MML Hospitality)다. 휴업 기간에는 셰프 닉 어븐(Nick Erven)이 새 메뉴를 포함한 개편을 이끈다.\n\n식당은 2027년 봄 '램버츠 2.0(Lamberts 2.0)'이라는 이름으로 다시 문을 열 예정이다. 매체는 MML 호스피탤리티가 다른 사업도 여럿 준비하고 있다고 덧붙였다.\n\n출처 : [Austin Business Journal](https://www.bizjournals.com/austin/news/2026/12/24/lamberts-downtown-barbecue-austin-changes.html)",
+            "en": "Lamberts Downtown Barbecue in Austin, Texas, will close after service on December 31, 2026, for a few months, the Austin Business Journal reported on December 24.\n\nThe restaurant has been open for about 20 years and is run by MML Hospitality. During the closure, chef Nick Erven will lead a revamp that includes a new menu.\n\nIt is set to reopen in spring 2027 as \"Lamberts 2.0.\" The paper added that MML Hospitality has several other projects in the works.\n\nSource: [Austin Business Journal](https://www.bizjournals.com/austin/news/2026/12/24/lamberts-downtown-barbecue-austin-changes.html)"
+          },
+          "sources": [
+            {
+              "name": "Austin Business Journal",
+              "url": "https://www.bizjournals.com/austin/news/2026/12/24/lamberts-downtown-barbecue-austin-changes.html"
+            }
+          ]
+        },
+        {
           "id": "wbn-paris-expo2027",
           "date": "2026-12-25",
           "image": "",
