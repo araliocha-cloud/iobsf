@@ -5,10 +5,18 @@
   "home": "https://iobsf.org/fire.html#world-barbecue-news",
   "license": "Free to republish with credit to IOBSF and a link to iobsf.org",
   "header": {
-    "image": "https://iobsf.org/assets/img/wbn-header.jpg?v=20261225c",
+    "image": "https://iobsf.org/assets/img/wbn-header.jpg?v=20261225d",
+    "images": {
+      "ko": "https://iobsf.org/assets/img/wbn-header.jpg?v=20261225d",
+      "en": "https://iobsf.org/assets/img/wbn-header-en.jpg?v=20261225d",
+      "ja": "https://iobsf.org/assets/img/wbn-header-ja.jpg?v=20261225d",
+      "zh": "https://iobsf.org/assets/img/wbn-header-zh.jpg?v=20261225d"
+    },
     "lede": {
-      "ko": "불은 국경을 가리지 않는다. 처음부터 그렇게 시작되었기 때문이다. 아프리카 사바나에서 아시아 들판을 지나 미국 동부 캐롤라이나까지 생존은 번져 나갔다. 이제 스포츠바비큐의 시대로 프로바비큐어라는 새로운 직업으로 돌아온다. 열과 연기의 흐름 속에서 인간의 생존과 인류의 번영을 이야기한다. 이 기록은 스포츠바비큐와 프로바비큐어를 통해 바비큐의 인문학적 근거를 바탕으로 문화와 산업, 연구의 소식을 전한다.",
-      "en": "Fire knows no borders, for that is how it began. From the African savanna across the fields of Asia to the Carolinas of the American East, survival spread. Now it returns in the age of Sports Barbecue, as a new profession called the Pro Barbecuer. In the flow of heat and smoke, we tell of human survival and the flourishing of humankind. Through Sports Barbecue and the Pro Barbecuer, and on the humanistic ground of barbecue, this record brings news of culture, industry and research."
+      "ko": "불은 애초 국경이 없다. 태초의 불은 그렇게 시작되었기 때문이다. 아프리카 사바나에서 아시아 들판을 지나 미국 동부 캐롤라이나까지 인간 생존의 숭고한 역사는 번져 나갔다. 이제 바비큐는 스포츠가 되어 프로바비큐어라는 제사장의 모습으로 돌아온다. 열과 연기의 흐름 속에서 인간의 생존과 인류의 번영을 이야기한다. 이 기록은 스포츠바비큐와 프로바비큐어를 통해 바비큐 인문학 관점으로 문화와 산업, 연구의 소식을 전한다.",
+      "en": "Fire had no borders to begin with, for that is how the primal fire began. From the African savanna, across the fields of Asia to the Carolinas of the American East, the sublime history of human survival spread. Now barbecue has become a sport, and returns in the figure of a priest called the Pro Barbecuer. In the flow of heat and smoke, we tell of human survival and the flourishing of humankind. Through Sports Barbecue and the Pro Barbecuer, this record brings news of culture, industry and research from the viewpoint of Barbecue Humanities.",
+      "ja": "火にはもとより国境がない。太初の火は、そのように始まったからである。アフリカのサバンナからアジアの野を越え、アメリカ東部のカロライナまで、人間の生存の崇高な歴史は広がっていった。いまバーベキューはスポーツとなり、プロバーベキュアーという祭司の姿で帰ってくる。熱と煙の流れの中で、人間の生存と人類の繁栄を語る。この記録はスポーツバーベキューとプロバーベキュアーを通じ、バーベキュー人文学の視点から文化と産業、研究の消息を伝える。",
+      "zh": "火本无国界。因为太初之火便是如此开始的。从非洲稀树草原出发，穿过亚洲的原野，直至美国东部的卡罗来纳，人类生存的崇高历史蔓延开来。如今烧烤已成为运动，以职业烧烤师这一祭司的身姿归来。在热与烟的流动中，讲述人的生存与人类的繁荣。本记录通过运动烧烤与职业烧烤师，以烧烤人文学的视角，传递文化、产业与研究的消息。"
     }
   },
   "updated": "2026-12-25",
