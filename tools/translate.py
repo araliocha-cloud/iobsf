@@ -427,6 +427,8 @@ def translate_news(f):
         vals = {x: (r.get(x) or "").strip() for x in parts}
         why = ("no title" if not vals["title"] else "body short %d/%d" % (len(vals["body"]), len(ko["body"])) if len(vals["body"]) < len(ko["body"]) * 0.3
                else "Hangul " + ",".join(sum((HANGUL.findall(v) for v in vals.values()), [])[:6]) if any(stray(v, k) for v in vals.values()) else "")
+        if not why and k == "zh" and any(re.search(r"[\u3040-\u30ff]", v) for v in vals.values()):
+            why = "Japanese kana in Chinese"
         if why:
             say("check by hand:", f.name, k, why, "; tried again on the next run")
             continue
