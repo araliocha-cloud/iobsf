@@ -382,7 +382,7 @@ NEWS_RULES = """You translate news articles of World Barbecue News, published by
 - Foreign names of people, teams, companies, events and places: render them as they are usually written in the target language and keep the original in brackets where the Korean does.
 - A barbecue contest's judge is 審判 in Japanese and 裁判 in Chinese; judging is 審判 / 裁判 as well; judging rules are 審判規定 / 裁判规则. Never write 審査員, 審査, 评委 or 评审.
 - 세계 바비큐 뉴스 is 世界バーベキューニュース in Japanese and 世界烧烤新闻 in Chinese.
-- The body ends with a source line such as "출처 : [Name](url), [Name](url)". Write it as "出典：[Name](url)" in Japanese and "来源：[Name](url)" in Chinese. Keep every link, its name and its address unchanged. Keep any other Markdown links unchanged.
+- The body ends with a source line such as "출처 : [Name](url), [Name](url)". Write it as "出典：[Name](url)" in Japanese and "来源：[Name](url)" in Chinese. Keep every link address unchanged. In a link name, keep English and other foreign words as they are, but translate any Korean words in it (for example 게시 = 掲載 / 发布, 보도자료 = プレスリリース / 新闻稿, 이사회 안건 = 理事会議案 / 理事会议案).
 - No Hangul in the output. No em-dashes to introduce explanations. Do not use the middle dot (·) as a separator.
 - Return JSON only: {{"ja": {{"title": "", "summary": "", "body": ""}}, "zh": {{"title": "", "summary": "", "body": ""}}}} with only the languages asked for.
 
@@ -425,8 +425,10 @@ def translate_news(f):
     for k in want:
         r = res.get(k) or {}
         vals = {x: (r.get(x) or "").strip() for x in parts}
-        if not vals["title"] or len(vals["body"]) < len(ko["body"]) * 0.3 or any(stray(v, k) for v in vals.values()):
-            say("check by hand:", f.name, k, "translation incomplete or with Hangul; tried again on the next run")
+        why = ("no title" if not vals["title"] else "body short %d/%d" % (len(vals["body"]), len(ko["body"])) if len(vals["body"]) < len(ko["body"]) * 0.3
+               else "Hangul " + ",".join(sum((HANGUL.findall(v) for v in vals.values()), [])[:6]) if any(stray(v, k) for v in vals.values()) else "")
+        if why:
+            say("check by hand:", f.name, k, why, "; tried again on the next run")
             continue
         for x in parts:
             if ko[x]:
