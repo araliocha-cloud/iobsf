@@ -913,7 +913,7 @@
   /* WBT: World Barbecue Tour, its six branches written from the admin */
   function paras(o) {
     /* a "## " block is a subtitle; a paragraph's closing source credit is set small */
-    var SRC = /\s*((?:원문 보기 :|출처 :|Source:|原文 ?[:：])\s*\[[\s\S]*)$/;
+    var SRC = /\s*((?:원문 보기 :|출처 :|Source:|原文 ?[:：]|出典 ?[:：]|来源 ?[:：])\s*\[[\s\S]*)$/;
     var one = function (t, tag) { return String(t || "").split(/\n\s*\n/).filter(function (x) { return x.trim(); }).map(function (x) {
       x = x.trim();
       if (/^##\s+/.test(x)) return '<h3 class="post-sub">' + inline(x.replace(/^##\s+/, "")) + "</h3>";

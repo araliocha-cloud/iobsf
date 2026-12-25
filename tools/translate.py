@@ -372,6 +372,75 @@ def translate_post(f, folder):
     return changed
 
 
+# ---------- World Barbecue News: short articles whose title, summary and body are {ko, en, ...} ----------
+NEWS_SECTIONS = ("world-barbecue-news",)
+NEWS_LANGS = {"ja": "Japanese", "zh": "Simplified Chinese"}
+NEWS_RULES = """You translate news articles of World Barbecue News, published by IOBSF, from Korean into Japanese and Simplified Chinese.
+- Translate the title, the summary and the whole body. Never summarise, shorten, skip or add anything. Keep every paragraph; keep blank lines between paragraphs.
+- Facts must stay exactly as in the Korean: names, dates, numbers, prices, places, quotations. Do not add facts. Use the English version only to check how a foreign name is spelled.
+- Register: clean, declarative news prose. Japanese in plain form (である調, だ・である), Chinese in standard news style.
+- Foreign names of people, teams, companies, events and places: render them as they are usually written in the target language and keep the original in brackets where the Korean does.
+- A barbecue contest's judge is 審判 in Japanese and 裁判 in Chinese; judging is 審判 / 裁判 as well; judging rules are 審判規定 / 裁判规则. Never write 審査員, 審査, 评委 or 评审.
+- 세계 바비큐 뉴스 is 世界バーベキューニュース in Japanese and 世界烧烤新闻 in Chinese.
+- The body ends with a source line such as "출처 : [Name](url), [Name](url)". Write it as "出典：[Name](url)" in Japanese and "来源：[Name](url)" in Chinese. Keep every link, its name and its address unchanged. Keep any other Markdown links unchanged.
+- No Hangul in the output. No em-dashes to introduce explanations. Do not use the middle dot (·) as a separator.
+- Return JSON only: {{"ja": {{"title": "", "summary": "", "body": ""}}, "zh": {{"title": "", "summary": "", "body": ""}}}} with only the languages asked for.
+
+{glossary}"""
+
+
+def translate_news(f):
+    post = json.loads(f.read_text(encoding="utf-8"))
+    if post.get("section") not in NEWS_SECTIONS:
+        return False
+    parts = ("title", "summary", "body")
+    ko = {x: ((post.get(x) or {}).get("ko") or "") for x in parts}
+    if not ko["title"].strip():
+        return False
+    sf = STATE / f"news__{f.name}"
+    st = json.loads(sf.read_text(encoding="utf-8")) if sf.exists() else {}
+    src = sha(json.dumps(ko, ensure_ascii=False))
+    want = []
+    for k in NEWS_LANGS:
+        cur = json.dumps({x: (post.get(x) or {}).get(k) or "" for x in parts}, ensure_ascii=False)
+        has = any((post.get(x) or {}).get(k) for x in parts)
+        if has and st.get(k) != sha(cur):
+            continue  # edited by hand: never overwritten
+        if has and st.get(k + "_src") == src:
+            continue
+        want.append(k)
+    if not want:
+        return False
+    en = {x: ((post.get(x) or {}).get("en") or "") for x in parts}
+    ask = ("Languages asked for: " + ", ".join(want) + "\n\nKorean:\n" + json.dumps(ko, ensure_ascii=False) +
+           "\n\nEnglish version (for the spelling of names only):\n" + json.dumps(en, ensure_ascii=False))
+    try:
+        res = json.loads(gemini(NEWS_RULES.format(glossary=GLOSSARY), ask, as_json=True))
+    except Stop:
+        raise
+    except Exception as e:
+        say("error in", f.name, "news:", str(e)[:200], "(tried again on the next run)")
+        return False
+    done = False
+    for k in want:
+        r = res.get(k) or {}
+        vals = {x: (r.get(x) or "").strip() for x in parts}
+        if not vals["title"] or len(vals["body"]) < len(ko["body"]) * 0.3 or any(stray(v, k) for v in vals.values()):
+            say("check by hand:", f.name, k, "translation incomplete or with Hangul; tried again on the next run")
+            continue
+        for x in parts:
+            if ko[x]:
+                post.setdefault(x, {})[k] = vals[x]
+        st[k] = sha(json.dumps({x: (post.get(x) or {}).get(k) or "" for x in parts}, ensure_ascii=False))
+        st[k + "_src"] = src
+        done = True
+        say("translated", f.name, k)
+    if done:
+        f.write_text(json.dumps(post, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        sf.write_text(json.dumps(st, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return done
+
+
 def main():
     if not KEY:
         print("GEMINI_API_KEY is not set; nothing translated")
@@ -387,6 +456,16 @@ def main():
             break
         except Exception as e:
             say("error in", f.name, ":", e)
+    # news articles, newest first
+    if calls < MAX_CALLS and MODELS:
+        for f in sorted((ROOT / "content" / "news").glob("*.json"), key=lambda p: p.name, reverse=True):
+            try:
+                translate_news(f)
+            except Stop as e:
+                say("stopped:", e, "(the rest follows on the next run)")
+                break
+            except Exception as e:
+                say("error in", f.name, ":", e)
     say("calls", calls)
     (STATE / "_last_run.txt").write_text(time.strftime("%Y-%m-%d %H:%M UTC\n", time.gmtime()) + "\n".join(REPORT) + "\n", encoding="utf-8")
 
