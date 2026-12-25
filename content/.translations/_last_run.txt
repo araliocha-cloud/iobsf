@@ -1,7 +1,2 @@
-2026-12-25 12:16 UTC
-translated 20261219070000.json ja
-limit gemini-flash-latest 429 GenerateRequestsPerDayPerProjectPerModel-FreeTier retry in 71061s
-check by hand: 20261218110000.json ja Hangul 랜턴,더,리버 ; tried again on the next run
-error in 20261217064500.json news: Extra data: line 2 column 1 (char 1465) (tried again on the next run)
-translated 20261216135500.json zh
-calls 4
+2026-12-25 12:18 UTC
+calls 0
