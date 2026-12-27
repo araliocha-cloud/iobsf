@@ -141,6 +141,32 @@
       },
       "posts": [
         {
+          "id": "wbn-briscoe-ranch",
+          "date": "2026-12-27",
+          "image": "",
+          "link": "",
+          "source": "IOBSF",
+          "category": "대회",
+          "title": {
+            "ko": "텍사스 우발디 브리스코 랜치 쿡오프, 97개 팀 가운데 리오 밸리 미트 BBQ가 1.1점 차 우승",
+            "en": "Rio Valley Meat BBQ edges 96 teams by 1.1 points at Uvalde's Briscoe Ranch cook-off"
+          },
+          "summary": {
+            "ko": "12월 11~12일 텍사스 우발디에서 열린 브리스코 랜치 BBQ 쿡오프에서 웨슬라코의 리오 밸리 미트 BBQ가 786.54점으로 97개 팀 가운데 정상에 올랐다. 2위 LC BBQ와의 차이는 1.1점이었다.",
+            "en": "Rio Valley Meat BBQ of Weslaco topped 97 teams with 786.54 points at the Briscoe Ranch BBQ Cook-off in Uvalde, Texas, on December 11-12, 1.1 points ahead of LC BBQ."
+          },
+          "body": {
+            "ko": "미국 텍사스주 우발디(Uvalde)의 우발디 카운티 페어플렉스(Uvalde County Fairplex)에서 12월 11일과 12일 열린 '2026 브리스코 랜치 BBQ 쿡오프 앳 더 크로스로즈(Briscoe Ranch BBQ Cook-off at the Crossroads)'에서 웨슬라코(Weslaco)의 리오 밸리 미트 BBQ(Rio Valley Meat BBQ)가 종합 우승했다. 지역 신문 우발디 리더 뉴스(Uvalde Leader-News)가 12월 27일 전했다.\n\n출전 팀은 97개였다. 프레드 로블레스(Fred Robles)가 이끄는 리오 밸리 미트 BBQ는 786.54점을 얻어, 785.44점의 밴데라(Bandera) LC BBQ를 1.1점 차로 따돌렸다. 3위는 지역 팀인 우발디의 더티 스모크(Dirty Smoke)였다. CB 바르보사(CB Barboza)와 크리스털 바르보사(Crystal Barboza)의 팀이다.\n\n같은 집안의 다음 세대도 불 앞에 섰다. 더티 스모크의 아델 바르보사(Adele Barboza)는 챔피언스 바비큐 얼라이언스(Champions Barbecue Alliance)의 퓨처(Future) 부문에서 3위에 올랐다.\n\n출처 : [Uvalde Leader-News](https://uvaldeleadernews.com/articles/rio-valley-meat-bbq-wins-briscoe-ranch-cook-off)",
+            "en": "Rio Valley Meat BBQ of Weslaco won the 2026 Briscoe Ranch BBQ Cook-off at the Crossroads, held December 11-12 at the Uvalde County Fairplex in Uvalde, Texas, the Uvalde Leader-News reported on December 27.\n\nThe field numbered 97 teams. Led by Fred Robles, Rio Valley Meat BBQ scored 786.54 points, 1.1 points ahead of LC BBQ of Bandera on 785.44. Third overall went to the local team Dirty Smoke of Uvalde, run by CB and Crystal Barboza.\n\nThe next generation was at the fire too. Adele Barboza of Dirty Smoke placed third in the Champions Barbecue Alliance's Future category.\n\nSource: [Uvalde Leader-News](https://uvaldeleadernews.com/articles/rio-valley-meat-bbq-wins-briscoe-ranch-cook-off)"
+          },
+          "sources": [
+            {
+              "name": "Uvalde Leader-News",
+              "url": "https://uvaldeleadernews.com/articles/rio-valley-meat-bbq-wins-briscoe-ranch-cook-off"
+            }
+          ]
+        },
+        {
           "id": "wbn-adriatic-hearths",
           "date": "2026-12-27",
           "image": "",
