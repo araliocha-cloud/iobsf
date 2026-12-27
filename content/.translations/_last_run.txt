@@ -1,6 +1,4 @@
-2026-12-27 00:19 UTC
-translated 20261227091100.json ja
-translated 20261227091100.json zh
-translated 20261227091000.json ja
-translated 20261227091000.json zh
-calls 2
+2026-12-27 09:54 UTC
+translated 20261227190000.json ja
+translated 20261227190000.json zh
+calls 1
