@@ -1,2 +1,14 @@
-2026-12-29 01:55 UTC
-calls 0
+2026-12-29 15:11 UTC
+limit gemini-flash-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later retry in None
+limit gemini-flash-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later retry in None
+limit gemini-flash-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later retry in None
+translated 20261230000200.json ja
+translated 20261230000200.json zh
+limit gemini-flash-lite-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later retry in None
+translated 20261230000100.json ja
+check by hand: 20261230000100.json zh Japanese kana in Chinese ; tried again on the next run
+limit gemini-flash-lite-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later retry in None
+limit gemini-flash-lite-latest 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later retry in None
+translated 20261230000000.json ja
+check by hand: 20261230000000.json zh Japanese kana in Chinese ; tried again on the next run
+calls 3
