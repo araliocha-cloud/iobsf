@@ -22,6 +22,34 @@
   "updated": "2026-12-31",
   "items": [
     {
+      "id": "wbn-argishtikhinili",
+      "date": "2026-12-31",
+      "category": "연구",
+      "title": {
+        "ko": "아르메니아 우라르투 도시 아르기슈티히닐리서 2,700년 전 대형 빵집, 원통형 화덕 3기 발굴",
+        "en": "2,700-year-old bakery with three cylindrical ovens excavated at Urartian Argishtikhinili, Armenia"
+      },
+      "summary": {
+        "ko": "아르메니아 아르기슈티히닐리에서 약 2,700년 전 원통형 빵 화덕 세 기와 탄화 곡물이 나온 대형 빵집 터가 발굴됐다. 화덕은 오늘날 라바시를 굽는 톤디르를 닮았다.",
+        "en": "An Armenian and Polish team has excavated a 2,700-year-old bakery with three cylindrical ovens and charred grain at Argishtikhinili. The ovens resemble the tondir still used for lavash."
+      },
+      "body": {
+        "ko": "아르메니아 아라라트 평원(Ararat Valley)의 고대 우라르투(Urartu) 도시 아르기슈티히닐리(Argishtikhinili)에서 약 2,700년 전 대형 빵집 터가 발굴됐다. 아르메니아와 폴란드 공동 조사단이 2026년 5~6월 발굴했으며, 미국 고고학 잡지 아키올로지(Archaeology)가 12월 28일, 아키올로지 뉴스(Archaeology News)가 12월 23일 보도했다.\n\n도시는 노르 아르마비르(Nor Armavir) 가까운 다브티 블루르(Davti Blur) 언덕에 있으며, 기원전 774년 무렵 아르기슈티 1세(Argishti I)가 세웠다. 조사단은 가로 6.5미터, 세로 5.5미터 크기의 방에서 원통형 빵 화덕 세 기를 찾았다. 방의 구조로 보아 아직 파지 않은 쪽에 네 번째 화덕이 있을 수 있다.\n\n화덕 둘레에서는 탄화한 밀과 보리, 기장과 렌틸콩이 나왔다. 빵과 함께 죽 같은 곡물 음식을 만들었다는 뜻이다. 맷돌과 대형 저장 항아리도 출토됐으며, 일부 항아리는 용량이 1,000리터를 넘는다. 연료로는 똥과 나무를 썼다.\n\n아르메니아의 하스믹 시모냔(Hasmik Simonyan)은 화덕이 지금도 라바시(lavash)를 굽는 전통 화덕 톤디르(tondir)를 닮았다고 밝혔다. 바르샤바 대학교(University of Warsaw)의 마테우시 이스크라(Mateusz Iskra)는 빵집의 규모로 보아 많은 주민이나 군 수비대를 위해 음식을 만들었을 수 있다고 설명했다. 조사단은 12월 바르샤바 학술대회에서 결과를 발표했다.\n\n출처 : [Archaeology](https://archaeology.org/news/2026/12/28/large-bakery-excavated-in-armenia/), [Archaeology News](https://archaeologymag.com/2026/12/2700-year-old-bakery-ovens-urartian-city-armenia/)",
+        "en": "A large bakery about 2,700 years old has been excavated at Argishtikhinili, an ancient Urartian city in Armenia's Ararat Valley. An Armenian and Polish team dug the site in May and June 2026, Archaeology magazine reported on December 28 and Archaeology News on December 23.\n\nThe city lies on Davti Blur hill near Nor Armavir and was founded around 774 BCE by King Argishti I. The team found three cylindrical bread ovens in a room measuring 6.5 by 5.5 metres. The layout suggests a fourth may lie in the unexcavated part of the room.\n\nCharred wheat and barley, as well as millet and lentils, were found around the ovens, pointing to porridge and other grain dishes alongside bread. Grinding stones and large storage vessels were also recovered, some holding more than 1,000 litres. Dung and wood were used as fuel.\n\nHasmik Simonyan said the ovens resemble the tondir, the traditional oven in which lavash is still baked. Mateusz Iskra of the University of Warsaw said the bakery's size may mean it cooked for many residents or a military garrison. The team presented the results at a conference in Warsaw in December.\n\nSource: [Archaeology](https://archaeology.org/news/2026/12/28/large-bakery-excavated-in-armenia/), [Archaeology News](https://archaeologymag.com/2026/12/2700-year-old-bakery-ovens-urartian-city-armenia/)"
+      },
+      "sources": [
+        {
+          "name": "Archaeology",
+          "url": "https://archaeology.org/news/2026/12/28/large-bakery-excavated-in-armenia/"
+        },
+        {
+          "name": "Archaeology News",
+          "url": "https://archaeologymag.com/2026/12/2700-year-old-bakery-ovens-urartian-city-armenia/"
+        }
+      ],
+      "image": ""
+    },
+    {
       "id": "wbn-meat-house",
       "date": "2026-12-31",
       "category": "대회",
