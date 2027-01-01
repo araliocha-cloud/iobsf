@@ -19,8 +19,56 @@
       "zh": "火本无国界。因为太初之火便是如此开始的。从非洲稀树草原出发，穿过亚洲的原野，直至美国东部的卡罗来纳，人类生存的崇高历史蔓延开来。如今烧烤已成为运动，以职业烧烤师这一祭司的身姿归来。在热与烟的流动中，讲述人的生存与人类的繁荣。本记录通过运动烧烤与职业烧烤师，以烧烤人文学的视角，传递文化、产业与研究的消息。"
     }
   },
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
+    {
+      "id": "wbn-smoked-nambour2027",
+      "date": "2027-01-01",
+      "category": "대회",
+      "title": {
+        "ko": "호주 선샤인코스트 '스모크드 페스티벌' 2027년 3월 19~20일 남버서 첫 개최",
+        "en": "Smoked Festival makes Sunshine Coast debut in Nambour on March 19-20, 2027"
+      },
+      "summary": {
+        "ko": "록햄프턴에서 1만 5,000명을 모은 바비큐 축제 스모크드 페스티벌이 2027년 3월 19~20일 선샤인코스트 남버 쇼그라운드로 확장한다.",
+        "en": "The Smoked Festival, which drew 15,000 people in Rockhampton, expands to the Nambour Showgrounds on the Sunshine Coast on March 19-20, 2027."
+      },
+      "body": {
+        "ko": "호주 퀸즐랜드주 선샤인코스트의 남버(Nambour) 쇼그라운드에서 2027년 3월 19일과 20일 바비큐, 음악, 생활문화 축제 '스모크드 페스티벌(Smoked Festival)'이 처음 열린다. 지역지 선샤인 밸리 가제트(Sunshine Valley Gazette)가 보도했다.\n\n축제는 캐프리콘 이벤츠(Capricorn Events)가 연다. 록햄프턴(Rockhampton)에서 열린 첫 축제에는 이틀 동안 1만 5,000명이 찾았고, 선샤인코스트 행사는 이 축제의 첫 확장이다. 프로그램에는 로우 앤 슬로(low-and-slow) 핏마스터, 여러 무대의 공연, 수제 맥주, 요리 시연, 경연, 장터, 가족 행사가 들어간다.\n\n주최 측은 쇼그라운드의 시설과 남버가 선샤인코스트 생활권 한가운데 있다는 점을 장소 선정 이유로 들었다. 입장권은 2026년 10월 2일부터 판매됐다. 참가 핏마스터 명단, 경연의 공인 기관과 종목, 상금은 보도에 나오지 않았다.\n\n출처 : [Sunshine Valley Gazette](https://www.sunshinevalleygazette.com.au/blog/smoked-festival-nambour-2027)",
+        "en": "The Smoked Festival, a barbecue, music and lifestyle event, will make its Sunshine Coast debut at the Nambour Showgrounds in Queensland, Australia, on March 19 and 20, 2027, the Sunshine Valley Gazette reported.\n\nThe festival is presented by Capricorn Events. Its inaugural Rockhampton event drew 15,000 people over two days, and the Sunshine Coast edition is its first expansion. The program includes low-and-slow pitmasters, live music on multiple stages, craft beer, cooking demonstrations, competitions, markets and family entertainment.\n\nOrganisers cited the Showgrounds' facilities and Nambour's central position in the Sunshine Coast catchment. Tickets went on sale on October 2, 2026. The report did not name pitmasters or give the competition's sanctioning body, categories or prizes.\n\nSource: [Sunshine Valley Gazette](https://www.sunshinevalleygazette.com.au/blog/smoked-festival-nambour-2027)"
+      },
+      "sources": [
+        {
+          "name": "Sunshine Valley Gazette",
+          "url": "https://www.sunshinevalleygazette.com.au/blog/smoked-festival-nambour-2027"
+        }
+      ],
+      "image": ""
+    },
+    {
+      "id": "wbn-cholila2027",
+      "date": "2027-01-01",
+      "category": "대회",
+      "title": {
+        "ko": "아르헨티나 촐릴라 '전국 아사도 축제' 2027년 2월 5~7일",
+        "en": "Argentina's Fiesta Nacional del Asado in Cholila set for February 5-7, 2027"
+      },
+      "summary": {
+        "ko": "아르헨티나 추부트주 촐릴라의 전국 아사도 축제가 2027년 2월 5일부터 7일까지 열린다.",
+        "en": "Cholila's Fiesta Nacional del Asado in Chubut, Argentina, will run February 5-7, 2027."
+      },
+      "body": {
+        "ko": "아르헨티나 추부트(Chubut)주 촐릴라(Cholila)에서 '전국 아사도 축제(Fiesta Nacional del Asado)' 2027년 행사가 2월 5일부터 7일까지 열린다. 현지 매체 촐릴라 온라인(Cholila Online)이 12월 27일 보도했다.\n\n보도는 인근 도시 에스켈(Esquel), 트레벨린(Trevelin), 엘볼손(El Bolsón)에서 촐릴라로 가는 교통편도 함께 안내했다. 회차, 입장료, 출연진, 준비하는 고기의 양은 보도에 나오지 않았다.\n\n출처 : [Cholila Online](https://cholilaonline.ar/2026/12/fiesta-nacional-del-asado-2027.html)",
+        "en": "The 2027 Fiesta Nacional del Asado will be held in Cholila, in Argentina's Chubut province, from February 5 to 7, Cholila Online reported on December 27.\n\nThe report also listed transport options to Cholila from the nearby towns of Esquel, Trevelin and El Bolsón. It did not give the edition number, admission, the lineup or the amount of meat to be prepared.\n\nSource: [Cholila Online](https://cholilaonline.ar/2026/12/fiesta-nacional-del-asado-2027.html)"
+      },
+      "sources": [
+        {
+          "name": "Cholila Online",
+          "url": "https://cholilaonline.ar/2026/12/fiesta-nacional-del-asado-2027.html"
+        }
+      ],
+      "image": ""
+    },
     {
       "id": "wbn-jimmy-jam-11",
       "date": "2026-12-31",
