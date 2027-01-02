@@ -1044,7 +1044,12 @@
         '<h3 class="pf-head">' + esc(a.officers_label.en) + bi({ ko: a.officers_label.ko, ja: a.officers_label.ja, zh: a.officers_label.zh }, "span") + "</h3>" +
         '<table class="table officers"><tbody>' + a.officers.map(function (o) {
           return "<tr><td>" + bi(o.role) + "</td><td>" + (o.name ? esc(o.name) : bi(o.vacant || { en: "Vacant", ko: "공석" }, "span", "pending", true)) + '</td><td class="entry-by">' + (o.nation ? bi(nat[o.nation] || { en: o.nation }, "span", "", true) : "") + "</td></tr>";
-        }).join("") + "</tbody></table>");
+        }).join("") + "</tbody></table>" +
+        (a.members_docs ? '<h3 class="pf-head">' + esc(a.members_docs.label.en) + bi({ ko: a.members_docs.label.ko, ja: a.members_docs.label.ja, zh: a.members_docs.label.zh }, "span") + "</h3>" +
+          bi(a.members_docs.note, "div", "prose member-intro") +
+          '<ul class="bylaw-docs">' + a.members_docs.files.map(function (x) {
+            return '<li><a href="' + esc(x.href) + '" target="_blank" rel="noopener" lang="' + esc(x.lang) + '">' + esc(x.title) + " (PDF)</a></li>";
+          }).join("") + "</ul>" : ""));
     });
     load("history").then(function (hi) {
       var tl = function (list) { return '<ol class="timeline">' + list.slice().sort(function (a, b) { return a.year - b.year; }).map(function (x) {

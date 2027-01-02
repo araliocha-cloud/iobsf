@@ -189,5 +189,41 @@
       "name": "Cha Young-Jun, An Se-Hong",
       "nation": "KR"
     }
-  ]
+  ],
+  "members_docs": {
+    "label": {
+      "en": "Full Bylaws (Members Only)",
+      "ko": "정관 전문 (회원 전용)",
+      "ja": "定款全文（会員限定）",
+      "zh": "章程全文（仅限会员）"
+    },
+    "note": {
+      "en": "The full Bylaws may be viewed only by Federation officers, National Headquarters Presidents and National Headquarters Secretariat Directors. Sign in with the Google account registered with the Federation Secretariat to open them.",
+      "ko": "정관 전문은 연맹 임원, 각국 본부 회장과 각국 본부 사무국장만 열람할 수 있다. 연맹사무국에 등록한 구글 계정으로 로그인해야 열린다.",
+      "ja": "定款全文は、連盟役員、各国本部会長及び各国本部事務局長のみ閲覧できる。連盟事務局に登録したGoogleアカウントでログインすると開く。",
+      "zh": "章程全文仅限联盟高级职员、各国总部会长及各国总部秘书处处长查阅。请使用在联盟秘书处登记的Google账户登录后打开。"
+    },
+    "files": [
+      {
+        "lang": "ko",
+        "title": "한국어",
+        "href": "https://drive.google.com/file/d/1o9EccisRBFeUgIIEdKjlqSpPEBkbFXQ2/view"
+      },
+      {
+        "lang": "en",
+        "title": "English",
+        "href": "https://drive.google.com/file/d/1PgFCAseUMj3ZiS9ib4lnH5Zk7pLVu4Ya/view"
+      },
+      {
+        "lang": "zh",
+        "title": "中文",
+        "href": "https://drive.google.com/file/d/1ggwBVwYD3-DDiOj8cjuIdg_ZAjEfdwe5/view"
+      },
+      {
+        "lang": "ja",
+        "title": "日本語",
+        "href": "https://drive.google.com/file/d/1nzmLDIIRrdCPh_KKF2QNxxhIJAEGprLF/view"
+      }
+    ]
+  }
 }

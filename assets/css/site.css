@@ -2385,3 +2385,8 @@ main .wbt-card .wbt-card-d :is(.p, .s) { font-weight: 400; }
   html .lang-switch button[data-lang="ja"]::after { content: "JA"; font-size: 14px; }
   html .lang-switch button[data-lang="zh"]::after { content: "ZH"; font-size: 14px; }
 }
+
+/* members-only bylaws links (federation page) */
+.bylaw-docs{list-style:none;margin:1rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}
+.bylaw-docs li a{display:inline-block;padding:.55rem 1.1rem;border:1px solid currentColor;border-radius:2px;text-decoration:none}
+.bylaw-docs li a:hover{opacity:.75}
