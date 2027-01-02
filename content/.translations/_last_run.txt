@@ -1,2 +1,4 @@
-2027-01-02 10:45 UTC
-calls 0
+2027-01-02 12:31 UTC
+translated 20270102213000.json ja
+translated 20270102213000.json zh
+calls 1
